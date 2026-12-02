@@ -79,7 +79,7 @@ function Mascote({ quem, t, falando }) {
   );
 }
 function CenaMotion({ quem, k, t, falando }) {
-  const entra = Math.min(1, k / 0.14);
+  const entra = Math.min(1, k / 0.06);
   return (
     <AbsoluteFill style={{ background: 'radial-gradient(circle at 50% 35%, #34245a, #1a1230 75%)', opacity: entra, transform: `scale(${1.08 - 0.08 * entra})` }}>
       <AbsoluteFill style={{ backgroundImage: 'radial-gradient(rgba(255,255,255,.07) 2px, transparent 2px)', backgroundSize: '56px 56px', backgroundPosition: `${t * 12}px ${t * 6}px` }} />
@@ -335,7 +335,8 @@ export const Esquete3D = ({ esquete }) => {
   const emojiPos = fala.emoji && local > 0.05 && local < fala.duracao + 0.3 ? naTela(somar(cabeca(fala.quem), [0, 0.62, 0]), camPos, camAlvo, width, height) : null;
   const kEmoji = local - 0.05;
   // inserto da fala atual
-  const insertoFala = falas.findLast((f) => f.inserto && t >= f.inicio && t <= f.inicio + (f.ocupa ?? f.duracao) + 0.25);
+  // o inserto sai quando a próxima fala entra (não invade a cena seguinte)
+  const insertoFala = falas.findLast((f, i) => f.inserto && t >= f.inicio && t <= Math.min(f.inicio + (f.ocupa ?? f.duracao) + 0.25, (falas[i + 1]?.inicio ?? 1e9) - 0.04));
   // flash branco no carimbo/número
   const flash = kImp < 0.12 ? (0.12 - kImp) * 4 : 0;
   // legenda palavra a palavra (a palavra da vez fica amarela)
@@ -347,8 +348,17 @@ export const Esquete3D = ({ esquete }) => {
   const blocoLegenda = fala.palavras?.length ? palavrasLegenda.slice(iniBloco, iniBloco + 3) : palavrasLegenda;
 
   // cena MOTION (2D, estilo explicador): cobre o 3D enquanto a fala marcada com "cena": "motion" está no ar
-  const iMotion = falas.findIndex((f, i) => f.cena === 'motion' && t >= f.inicio - 0.06 && t < (falas[i + 1]?.inicio ?? f.inicio + (f.ocupa ?? f.duracao) + 0.3) - 0.06);
+  // entra 0,12 s antes da fala e sai 0,04 s depois da próxima começar: cobre o corte da câmera 3D (que acontece 0,05 s antes da fala)
+  const iMotion = falas.findIndex((f, i) => f.cena === 'motion' && t >= f.inicio - 0.12 && t < (falas[i + 1]?.inicio ?? f.inicio + (f.ocupa ?? f.duracao) + 0.3) - 0.04);
   const motion = iMotion >= 0 ? falas[iMotion] : null;
+  // falas motion seguidas são UM bloco: entra uma vez só e não pisca o 3D entre elas
+  let iIni = iMotion, iFim = iMotion;
+  while (iIni > 0 && falas[iIni - 1].cena === 'motion') iIni--;
+  while (iMotion >= 0 && falas[iFim + 1]?.cena === 'motion') iFim++;
+  const kBloco = motion ? t - falas[iIni].inicio + 0.12 : 0;
+  const fimBloco = motion ? (falas[iFim + 1]?.inicio ?? 1e9) - 0.04 : 0;
+  // o 3D volta a ser desenhado 0,2 s antes do bloco acabar (escondido), pra não sair um quadro escuro na volta
+  const esconde3D = motion && kBloco > 0.2 && t < fimBloco - 0.2;
 
   // ---------- sons ----------
   const sons = (() => {
@@ -390,7 +400,7 @@ export const Esquete3D = ({ esquete }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: '#17122e' }}>
       {/* cena motion cobrindo a tela toda: não precisa desenhar o 3D por baixo (render bem mais rápido) */}
-      {motion && t - motion.inicio > 0.2 ? null : (
+      {esconde3D ? null : (
       <ThreeCanvas width={width} height={height} shadows camera={{ fov: FOV }}>
         {escritorio ? <LuzesEscritorio /> : <Luzes />}
         <Camera pos={camPos} alvo={camAlvo} roll={roll} />
@@ -437,7 +447,7 @@ export const Esquete3D = ({ esquete }) => {
       ))}
       {esquete.trilha ? <Audio src={staticFile(esquete.trilha.arquivo)} volume={volMusica} loop /> : null}
 
-      {motion && !fimCard ? <CenaMotion quem={motion.quem} k={t - motion.inicio + 0.06} t={t} falando={noAr && fala.quem === motion.quem} /> : null}
+      {motion && !fimCard ? <CenaMotion quem={motion.quem} k={kBloco} t={t} falando={noAr && fala.quem === motion.quem} /> : null}
 
       {/* inserto (a história virando coisa na tela) */}
       {insertoFala && !fimCard ? (
