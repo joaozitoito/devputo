@@ -1,0 +1,157 @@
+{
+  "id": "inv-202611220615-tia-gta6-no-notebook",
+  "titulo": "Minha tia quer GTA 6 no notebook",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "212 GIGAS. 'apaga as FOTOS do primo', {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "'você mexe com computador, instala pro seu primo'. EU ODEIO DOMINGO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "tia",
+            "texto": "você mexe com computador né"
+          },
+          {
+            "de": "tia",
+            "texto": "instala o gta 6 pro seu primo"
+          },
+          {
+            "de": "eu",
+            "texto": "tia..."
+          }
+        ]
+      }
+    },
+    {
+      "texto": "falei que só saiu pra PS5 e Xbox. 'então BAIXA DO XBOX'",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "4 GB livres, o jogo pede 212. 'apaga as FOTOS do primo', {porra}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "disco cheio",
+        "mensagem": "4 gb livres / 212 gb pedidos",
+        "botoes": [
+          "ok",
+          "apagar o primo"
+        ],
+        "repetir": 3
+      }
+    },
+    {
+      "texto": "'o vizinho achou um site'. abri: CRACK, CASSINO, {caralho}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "sprite",
+        "icone": "caveira",
+        "texto": "gta6_pc_full_crack.exe"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "chega, {porra}. vou vender ovo na feira. ovo não pede GTA",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "a verdade: NÃO EXISTE GTA 6 pra PC. esse site é GOLPE",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      },
+      "pausa_antes": 0.6,
+      "sfx": "riser",
+      "tremida": true
+    },
+    {
+      "texto": "é comprar a chave de um prédio que NEM EXISTE",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "texto"
+      }
+    },
+    {
+      "texto": "anota que eu NÃO repito: só loja oficial. crack é vírus",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "dica",
+        "marca": "v",
+        "itens": [
+          "só loja oficial ou site do fabricante",
+          "sem versão oficial = instalador falso",
+          "'desative o antivírus' = fuja",
+          "jogo gigante em poucos mb = não é o jogo"
+        ]
+      }
+    },
+    {
+      "texto": "consertei a impressora, era papel. domingo seguinte ela: 'e o GTA, quanto pede?'",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "vírus evitado +1"
+      }
+    }
+  ],
+  "checagem_loop": "consertei a impressora, era papel. domingo seguinte ela: 'e o GTA, quanto pede?' 212 GIGAS. 'apaga as FOTOS do primo', {porra}",
+  "legenda_post": "GTA 6 não tem versão de PC. o site do vizinho tem. pensa no porquê.\nqual foi o pedido mais absurdo que a família já te fez por você 'mexer com computador'?",
+  "capa": {
+    "texto": "TIA QUER GTA 6 NO NOTEBOOK",
+    "destaque": [
+      "TIA",
+      "NOTEBOOK"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#gta6",
+    "#programacao",
+    "#devhumor",
+    "#programador",
+    "#golpe",
+    "#segurancadigital",
+    "#humor"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "o vizinho achou GTA 6 pra PC, {porra}",
+      "ultima_fala": "consertei a impressora, voltei pro almoço e"
+    },
+    {
+      "gancho": "a tia apagou as FOTOS DO PRIMO pro GTA 6",
+      "ultima_fala": "fui embora tranquilo. uma hora depois, a"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220615-tia-gta6-no-notebook.json"
+}

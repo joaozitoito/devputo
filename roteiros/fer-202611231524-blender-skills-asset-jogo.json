@@ -1,0 +1,236 @@
+{
+  "id": "fer-202611231524-blender-skills-asset-jogo",
+  "titulo": "28 skills de Blender pra IA e meu herói ainda é um cubo",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "MEU HERÓI AINDA É UM CUBO, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "abri o Blender, apertei UMA tecla... sumiu meia tela",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "blender",
+        "mensagem": "metade da tela sumiu",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "o tutorial? QUATRO horas. de 2019.",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 4,
+        "rotulo": "horas de tutorial de 2019",
+        "prefixo": "",
+        "sufixo": "h",
+        "icone": "caveira"
+      }
+    },
+    {
+      "texto": "aí me mandam 28 receitas de Blender... pra IA",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "EL4CTEO/blender-skills",
+        "estrelas": 2761,
+        "descricao": "28 skills de Blender pra agentes de IA",
+        "linguagem": "Python",
+        "comando": "/plugin marketplace add EL4CTEO/blender-skills\n/plugin install blender-agent-skills@blender-agent-skills"
+      }
+    },
+    {
+      "texto": "tipo receita com foto: o bolo para de afundar",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "demo",
+        "ferramenta": "blender-skills",
+        "pedido": "faz um cavaleiro low poly pro meu jogo",
+        "fala_claude": "bora, seguindo as skills etapa por etapa",
+        "passos": [
+          {
+            "tool": "blender-skills.modeling",
+            "args": "cavaleiro low poly"
+          },
+          {
+            "tool": "blender-skills.uvs",
+            "args": "abrir UVs"
+          },
+          {
+            "tool": "blender-skills.export",
+            "args": "roblox"
+          }
+        ],
+        "resultado": {
+          "tipo": "lista",
+          "titulo": "etapas com regra escrita",
+          "itens": [
+            "modelagem",
+            "UV",
+            "material PBR",
+            "exportar pro Roblox"
+          ]
+        }
+      }
+    },
+    {
+      "texto": "e o README jura que acha até braço VOANDO",
+      "emocao": "surtando",
+      "pausa_antes": 0.5,
+      "cena": {
+        "tipo": "demo",
+        "ferramenta": "blender-skills",
+        "pedido": "meu cavaleiro tá esquisito, confere aí",
+        "fala_claude": "rodando a checagem de QA",
+        "passos": [
+          {
+            "tool": "blender-skills.qa",
+            "args": "cavaleiro.blend"
+          }
+        ],
+        "resultado": {
+          "tipo": "tabela",
+          "titulo": "problemas achados",
+          "linhas": [
+            [
+              "problema",
+              "onde"
+            ],
+            [
+              "parte flutuando",
+              "braço esquerdo"
+            ],
+            [
+              "normal invertida",
+              "capacete"
+            ],
+            [
+              "z-fighting",
+              "escudo"
+            ]
+          ]
+        }
+      },
+      "tremida": true
+    },
+    {
+      "texto": "só tem um porém: Blender 5.2 pra cima. o meu? JURÁSSICO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "pegadinhas",
+        "itens": [
+          "blender 5.2 ou mais novo",
+          "mcp de blender: opcional e separado",
+          "fora do claude code: git clone"
+        ]
+      }
+    },
+    {
+      "texto": "se nem assim rolar, vou vender OVO. ovo já vem modelado",
+      "emocao": "puto",
+      "pausa_antes": 0.4,
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil",
+      "tremida": true
+    },
+    {
+      "texto": "é pra dev de jogo sem dom, tipo eu. artista? não",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    },
+    {
+      "texto": "ah, e ctrl+A na escala antes de exportar. senão: GIGANTE",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      }
+    },
+    {
+      "texto": "apliquei, exportei, abri o jogo e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "relogio",
+        "de": "21:00",
+        "ate": "00:14",
+        "rotulo": "três horas depois"
+      }
+    }
+  ],
+  "checagem_loop": "apliquei, exportei, abri o jogo e MEU HERÓI AINDA É UM CUBO, {porra}",
+  "legenda_post": "comenta \"OVO\" que eu te mando as 28 skills de Blender pra IA e como instalar na DM.\n28 receitas pra IA mexer no Blender e meu cavaleiro ainda tem cara de caixa de sapato.\nvocê deixaria a IA modelar teu boneco ou prefere sofrer no tutorial de 2019?",
+  "capa": {
+    "texto": "28 SKILLS E MEU HERÓI É UM CUBO",
+    "destaque": [
+      "CUBO"
+    ],
+    "numero": "28 SKILLS",
+    "versus": [
+      "28 SKILLS DE IA",
+      "1 CUBO TRISTE"
+    ],
+    "objeto": "🧊",
+    "selo": "28 SKILLS",
+    "rodape": "IA NO BLENDER",
+    "particulas": [
+      "🐛",
+      "🔥",
+      "🥚"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#blender",
+    "#claudecode",
+    "#gamedev",
+    "#robloxdev",
+    "#programacao",
+    "#ia"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "APERTEI UMA TECLA E O BLENDER COMEU MEIA TELA",
+      "ultima_fala": "apliquei a escala, voltei pro Blender e"
+    },
+    {
+      "gancho": "MEU CAVALEIRO TÁ COM O BRAÇO VOANDO, {porra}",
+      "ultima_fala": "exportei pro Roblox, dei play e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611231524-blender-skills-asset-jogo.json",
+  "editor_dialogo": [
+    "fala 2: troquei o 'e' por reticências, pra tecla errada e a tela sumindo saírem como causa e efeito",
+    "fala 3: 'o tutorial?' vira a próxima coisa que ele tenta depois do Blender dar pau, e o 2019 sai numa frase separada pra soar como desabafo",
+    "fala 4: 'mandaram' virou 'mandam' e as reticências antes de 'pra IA' dão a pausa de desconfiança",
+    "fala 5: entrou o 'tipo', então a fala explica a anterior em vez de soar como manchete solta",
+    "fala 6: 'segundo o README' (cara de relatório) virou 'o README jura', que é desconfiado e falado. O fato continua sendo do README",
+    "fala 7: 'pegadinha:' virou 'só tem um porém:', que corta a empolgação da fala anterior",
+    "fala 8: 'se der ruim' virou 'se nem assim rolar', que puxa o Blender jurássico da fala anterior. Pus pausa_antes 0.4 antes da piada do ovo",
+    "fala 9: entrou o 'tipo eu', o narrador se coloca no público e a fala não soa mais como ficha técnica"
+  ]
+}

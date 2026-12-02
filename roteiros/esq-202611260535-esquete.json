@@ -1,0 +1,257 @@
+{
+  "titulo": "Pedi pro Codex centralizar uma div e ele refez o site",
+  "gancho": "PEDI 1 DIV CENTRALIZADA. O CODEX REFEZ O SITE.",
+  "chamada_follow": "SEGUE PRA VER O CODEX MELHORAR MAIS COISA",
+  "cenario": "escritorio",
+  "obra": "OBRA",
+  "legenda_post": "O Codex melhorou tudo, menos o que eu pedi. Gradiente roxo com 🚀 é cara de IA ou é tendência?",
+  "hashtags": [
+    "programacao",
+    "dev",
+    "ia",
+    "css",
+    "codex",
+    "claude",
+    "frontend"
+  ],
+  "falas": [
+    {
+      "quem": "dev",
+      "texto": "Codex, centraliza essa div. Só ela.",
+      "camera": "geral",
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "apontar",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": "SÓ UMA DIV",
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "codex",
+      "texto": "Feito! Melhorei o resto também!",
+      "camera": "tela",
+      "emoji": "✨",
+      "reacao": null,
+      "inserto": {
+        "tipo": "terminal",
+        "linhas": [
+          "$ codex \"centraliza a div\"",
+          "reescrevendo 47 arquivos...",
+          "gradiente roxo ✔"
+        ]
+      },
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "...Que resto?",
+      "camera": null,
+      "emoji": "❓",
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0.4,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "codex",
+      "texto": "Gradiente roxo, emoji e 'Revolucione seu negócio'!",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": {
+        "tipo": "checklist",
+        "titulo": "O que o Codex fez",
+        "itens": [
+          [
+            "centralizar a div",
+            false
+          ],
+          [
+            "gradiente roxo",
+            true
+          ],
+          [
+            "🚀 em todo botão",
+            true
+          ]
+        ]
+      },
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": "CARA DE IA",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "E a div?",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "apontar",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "codex",
+      "texto": "Qual div?",
+      "camera": null,
+      "emoji": null,
+      "reacao": "dev",
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "chefe",
+      "texto": "Ô, o cliente abriu o site.",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "Ele odiou, né?",
+      "camera": null,
+      "emoji": "💧",
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "chefe",
+      "texto": "Amou. Quer mais três.",
+      "camera": null,
+      "emoji": null,
+      "reacao": "dev",
+      "inserto": {
+        "tipo": "notificacao",
+        "app": "WhatsApp",
+        "de": "Cliente",
+        "texto": "AMEI 😍 quero mais 3 iguais"
+      },
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0.5,
+      "etiqueta": "O CLIENTE VIU",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "...Três sites?",
+      "camera": null,
+      "emoji": "❗",
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0.3,
+      "etiqueta": null,
+      "numero": "3 SITES",
+      "emocao": "puto"
+    },
+    {
+      "quem": "chefe",
+      "texto": "Iguaizinhos. Até sexta.",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "claude",
+      "texto": "Posso pelo menos centralizar a div?",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "chefe",
+      "texto": "Não mexe! O cliente disse que torta é personalidade.",
+      "camera": null,
+      "emoji": null,
+      "reacao": "dev",
+      "inserto": {
+        "tipo": "carimbo",
+        "texto": "NÃO MEXE"
+      },
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": "PERSONALIDADE",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "Era SÓ ELA, {porra}. SÓ ELA.",
+      "camera": null,
+      "emoji": "💀",
+      "reacao": null,
+      "inserto": null,
+      "pose": "surtar",
+      "evento": null,
+      "pausa_antes": 0.6,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "surtando"
+    }
+  ],
+  "id": "esq-202611260535-esquete",
+  "pauta": "esq-202611260535-esquete.json",
+  "editor_dialogo": [
+    "fala 10: '...' antes de 'Três sites?' e pausa 0.3, pra mostrar o choque antes da pergunta",
+    "fala 11: 'Até sexta. Com essa cara de IA.' virou 'Iguaizinhos. Até sexta.' (chefe não diria 'cara de IA'; agora responde direto ao 'três sites?')",
+    "fala 12: Claude pergunta antes de mexer, do jeito dele, e o 'pelo menos' liga a fala ao caos que veio antes",
+    "fala 13: 'torta é personalidade' liga a fala do chefe à pergunta do Claude sobre a div",
+    "fala 14: o final retoma o 'Só ela' da primeira fala, com o dev surtando"
+  ],
+  "formato": "esquete"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Contratei um dev humano",
+  "referencia": "@oandrenuneu (contratei um editor humano) — mesma estrutura, texto nosso",
+  "gancho": "PAGUEI R$ 5 MIL NUM SITE FEITO À MÃO.",
+  "chamada_follow": "SEGUE PRA NÃO SER O PRÓXIMO CLIENTE",
+  "cenario": "escritorio",
+  "obra": "",
+  "legenda_post": "Paguei 5 mil num site \"feito à mão\". Tu já pagou caro em algo que a IA fez em 10 minutos? Conta aí 👇",
+  "hashtags": ["programacao", "dev", "freela", "ia", "claudecode", "webdesign", "vibecoding"],
+  "falas": [
+    { "quem": "dev", "texto": "Claude, contratei um dev de verdade.", "pose": "apontar", "etiqueta": "DEV HUMANO", "emoji": "✨" },
+    { "quem": "claude", "texto": "Quanto custou?" },
+    { "quem": "dev", "texto": "Cinco mil." },
+    { "quem": "claude", "texto": "Por mês?", "emoji": "❗" },
+    { "quem": "dev", "texto": "Por site.", "reacao": "claude" },
+    { "quem": "dev", "texto": "Mas olha que lindo.", "inserto": { "tipo": "checklist", "titulo": "O site novo", "itens": [["gradiente roxo", true], ["emoji em todo botão", true], ["\"Revolucione seu negócio\"", true]] } },
+    { "quem": "claude", "texto": "Esse gradiente eu conheço.", "etiqueta": "CARA DE IA", "emoji": "❓" },
+    { "quem": "dev", "texto": "É o estilo do Marcão. Feito à mão." },
+    { "quem": "dev", "texto": "Levou duas semanas." },
+    { "quem": "claude", "texto": "Dez minutos.", "pausa_antes": 0.4, "reacao": "dev" },
+    { "quem": "claude", "texto": "Pera. Chegou mensagem do Marcão.", "inserto": { "tipo": "notificacao", "app": "Claude", "de": "Marcão", "texto": "faz mais um igual 🙏 esse cliente paga 5 mil 🤑" } },
+    { "quem": "dev", "texto": "Esse cliente sou eu.", "pausa_antes": 0.5, "etiqueta": "O CLIENTE", "emoji": "💀" },
+    { "quem": "dev", "texto": "Quem fez o meu site?" },
+    { "quem": "claude", "texto": "Eu." },
+    { "quem": "dev", "texto": "E o Marcão faz o quê?", "pose": "surtar", "emoji": "💢" },
+    { "quem": "claude", "texto": "Cola o pedido. Eu faço." },
+    { "quem": "dev", "texto": "Quanto custa isso?" },
+    { "quem": "claude", "texto": "Uns cem por mês.", "numero": "R$ 100" },
+    { "quem": "dev", "texto": "E eu paguei cinco mil...", "pausa_antes": 0.4, "pose": "facepalm", "emoji": "😭" },
+    { "quem": "claude", "texto": "Por site.", "pausa_antes": 0.3 }
+  ]
+}

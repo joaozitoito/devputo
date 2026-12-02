@@ -1,0 +1,182 @@
+{
+  "id": "inv-202611220113-gta6-212gb-ssd-estudante",
+  "titulo": "Eu tentando liberar 212 GB pro GTA 6 (que nem saiu pro PC)",
+  "tipo": "vitoria",
+  "falas": [
+    {
+      "texto": "sobrou NOVE GB pro GTA 6, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "pede até 212 GB. e nem SAIU pro PC ainda",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "barra",
+        "rotulo": "ssd livre",
+        "de": 100,
+        "ate": 2
+      }
+    },
+    {
+      "texto": "esvaziei a lixeira: 300 MB. desinstalei jogo MORTO: 4 GB",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "lixeira: 300 mb",
+          "jogo morto: 4 gb",
+          "apagar downloads",
+          "perguntar pra ia"
+        ]
+      }
+    },
+    {
+      "texto": "apaguei a pasta Downloads INTEIRA. me arrependi no MESMO segundo",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "prantos"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "perguntei pra IA. ela mandou comprar OUTRO SSD. valeu, {caralho}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "como libero espaço?"
+          },
+          {
+            "de": "ia",
+            "texto": "compre outro ssd :)"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "três horas depois, vou vender ovo. ovo não pede 212 GB",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "o culpado? quarenta node_modules de trabalho ABANDONADO da faculdade",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 40,
+        "rotulo": "node_modules esquecidos",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "caveira"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser",
+      "tremida": true
+    },
+    {
+      "texto": "é a caixa de peças que cada projeto baixa e ESQUECE",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      }
+    },
+    {
+      "texto": "anota que eu NÃO repito: npx npkill na pasta dos projetos",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "terminal",
+        "linhas": [
+          {
+            "texto": "$ npx npkill",
+            "tipo": "+"
+          },
+          {
+            "texto": "~/faculdade/tcc-final/node_modules    1.8 GB",
+            "tipo": " "
+          },
+          {
+            "texto": "~/faculdade/trab-web/node_modules     2.3 GB",
+            "tipo": "-"
+          },
+          {
+            "texto": "~/faculdade/app-grupo/node_modules    3.1 GB",
+            "tipo": "-"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "espaço apaga. npm install devolve. docker system prune no resto",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "terminal",
+        "linhas": [
+          {
+            "texto": "$ npm install          # traz de volta quando precisar",
+            "tipo": " "
+          },
+          {
+            "texto": "$ docker system df     # mostra o lixo do docker",
+            "tipo": " "
+          },
+          {
+            "texto": "$ docker system prune  # limpa o que tá parado",
+            "tipo": "+"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "liberei cem giga pro dia que lançar. rodei npm install e",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "LEVEL UP",
+        "subtitulo": "ssd pronto. gta no pc: ???"
+      }
+    }
+  ],
+  "checagem_loop": "liberei cem giga pro dia que lançar. rodei npm install e sobrou NOVE GB pro GTA 6, {porra}",
+  "legenda_post": "o gta 6 nem saiu pro pc e eu já tô limpando o ssd.\nquantos node_modules esquecidos você acha que tem aí?",
+  "hashtags": [
+    "#gta6",
+    "#programacao",
+    "#devhumor",
+    "#nodejs",
+    "#vidadeprogramador",
+    "#faculdade"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "o GTA 6 pede 212 GB e eu tenho NOVE",
+      "ultima_fala": "liberei cem giga, rodei npm install de saudade e descobri que"
+    },
+    {
+      "gancho": "apaguei meus DOWNLOADS por causa do GTA 6",
+      "ultima_fala": "rodei npm install em tudo, o ssd lotou de novo e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220113-gta6-212gb-ssd-estudante.json"
+}

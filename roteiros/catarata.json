@@ -1,0 +1,82 @@
+{
+  "id": "catarata",
+  "titulo": "O jogo com catarata (GlobalShadows desligado pelo Rojo)",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "ABRI MEU JOGO E ELE TÁ COM CATARATA, {porra}",
+      "cena": { "tipo": "gravacao", "arquivo": "catarata-jogo-branco.mp4", "descricao": "entrando no jogo com tudo esbranquiçado" },
+      "tremida": true
+    },
+    {
+      "texto": "mexi no Lighting e... não funcionou essa {merda}",
+      "cena": { "tipo": "gravacao", "arquivo": "studio-lighting.mp4", "descricao": "Properties do Lighting, mexendo no Brightness" }
+    },
+    {
+      "texto": "desliguei o Bloom e milagrosamente... continuou bugado",
+      "cena": { "tipo": "gravacao", "arquivo": "studio-bloom.mp4", "descricao": "desmarcando o Bloom no Lighting" }
+    },
+    {
+      "texto": "output? vazio. nenhum erro. o roblox acha que tá tudo LINDO",
+      "cena": { "tipo": "expressao", "arquivo": "surtando" },
+      "tremida": true
+    },
+    {
+      "texto": "quebrei uma noz de raiva e... MUDOU?",
+      "cena": { "tipo": "gravacao", "arquivo": "noz-quebrando.mp4", "descricao": "quebrando uma noz no jogo esbranquiçado" }
+    },
+    {
+      "texto": "não. foi só o brilho da explosão. eu tô ficando maluco",
+      "cena": { "tipo": "expressao", "arquivo": "puto" }
+    },
+    {
+      "texto": "fui dormir com o jogo branco. sonhei que era pedreiro. fui feliz",
+      "cena": { "tipo": "expressao", "arquivo": "cansado" }
+    },
+    {
+      "texto": "acordei. pedi socorro pra IA. o problema era UMA LINHA",
+      "cena": { "tipo": "expressao", "arquivo": "soisso" },
+      "pausa_antes": 0.5
+    },
+    {
+      "texto": "o Rojo desliga as sombras sozinho. sem GlobalShadows tudo fica chapado e lavado",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "src/server/MapBuilder.luau",
+        "linhas": [
+          { "texto": "local function buildLighting()", "tipo": " " },
+          { "texto": "\tLighting.GlobalShadows = true", "tipo": "+" },
+          { "texto": "\tLighting.ClockTime = 14.5", "tipo": " " },
+          { "texto": "\tLighting.GeographicLatitude = 35", "tipo": " " },
+          { "texto": "\tLighting.Brightness = 2.8", "tipo": " " }
+        ]
+      }
+    },
+    {
+      "texto": "funcionou. eu chorei. de verdade",
+      "cena": { "tipo": "expressao", "arquivo": "prantos" }
+    },
+    {
+      "texto": "dica pra você não sofrer igual eu: usou Rojo, liga o GlobalShadows no script",
+      "cena": { "tipo": "gravacao", "arquivo": "jogo-normal.mp4", "descricao": "jogo com sombra, normal, quebrando uma noz" }
+    },
+    {
+      "texto": "corrigi. publiquei. fui dormir em paz. acordei e",
+      "cena": { "tipo": "expressao", "arquivo": "desconfiado" }
+    }
+  ],
+  "checagem_loop": "corrigi. publiquei. fui dormir em paz. acordei e ABRI MEU JOGO E ELE TÁ COM CATARATA, P*RRA",
+  "legenda_post": "o rojo desliga as sombras do seu jogo e não te avisa. passei a noite com o jogo branco por causa de UMA LINHA 💀 qual foi o bug mais idiota que já te tirou o sono?",
+  "hashtags": ["#robloxdev", "#robloxstudio", "#rojo", "#luau", "#gamedev", "#programacao", "#devbr", "#humordev"],
+  "ganchos_alternativos": [
+    { "gancho": "MEU JOGO TÁ SEM SOMBRA E EU SEM PACIÊNCIA", "ultima_fala": "corrigi. abri o jogo de novo. e adivinha." },
+    { "gancho": "UMA LINHA. UMA. LINHA. DE. CÓDIGO.", "ultima_fala": "lição aprendida. agora vou testar o próximo jogo. vamos ver se é" }
+  ],
+  "gravacoes_necessarias": [
+    "catarata-jogo-branco.mp4: numa cópia do place, comente a linha do GlobalShadows e grave a entrada no jogo",
+    "studio-lighting.mp4: Properties do Lighting, mexendo no Brightness",
+    "studio-bloom.mp4: desmarcando o Bloom",
+    "noz-quebrando.mp4: quebrando uma noz com o jogo ainda branco",
+    "jogo-normal.mp4: linha de volta, jogo com sombra, quebrando uma noz"
+  ]
+}

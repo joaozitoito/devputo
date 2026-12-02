@@ -1,0 +1,185 @@
+{
+  "id": "fer-202611260408-browse-agente-no-seu-chrome",
+  "titulo": "O Claude me fez de estagiário até eu dar meu Chrome logado",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "O CLAUDE ME FEZ DE ESTAGIÁRIO, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "o navegador dele não tem login. PRINT 47",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 47,
+        "rotulo": "prints colados pra IA",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "caveira"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "vou vender COCO na praia. coco não pede senha",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? vender coco na praia"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "aí me mandaram o browse. 1.096 estrelas",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "anomalyco/browse",
+        "estrelas": 1096,
+        "descricao": "teu agente de IA usando teu navegador: tuas abas, teus logins",
+        "linguagem": "TypeScript",
+        "comando": "curl -fsSL https://opencode.ai/browse/install | bash"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "a IA usa teu Chrome logado",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "demo",
+        "ferramenta": "browse",
+        "pedido": "confere a tela de pedidos que só abre logado",
+        "fala_claude": "abrindo numa aba agrupada no teu Chrome",
+        "passos": [
+          {
+            "tool": "browse.abrir_aba",
+            "args": "/painel/pedidos"
+          },
+          {
+            "tool": "browse.ler_pagina",
+            "args": "tabela de pedidos"
+          },
+          {
+            "tool": "browse.print",
+            "args": "tela inteira"
+          }
+        ],
+        "resultado": {
+          "tipo": "lista",
+          "titulo": "o que ele viu",
+          "itens": [
+            "tela abriu logada",
+            "botão exportar cortado no celular",
+            "zero print colado por mim"
+          ]
+        }
+      }
+    },
+    {
+      "texto": "no código do celular, ela te DEVOLVE a aba",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "demo",
+        "ferramenta": "browse",
+        "pedido": "entra no painel admin novo",
+        "fala_claude": "pediu código no celular. sua vez",
+        "passos": [
+          {
+            "tool": "browse.devolver_aba",
+            "args": "login com 2FA"
+          }
+        ],
+        "resultado": {
+          "tipo": "texto",
+          "titulo": "esperando você",
+          "texto": "digita o código e clica em Continue"
+        }
+      }
+    },
+    {
+      "texto": "e o MEU BANCO tá logado nesse Chrome, {caralho}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "anota: perfil SÓ pra dev. sem banco",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "marca": "v",
+        "titulo": "serve pra testar tela logada, se:",
+        "itens": [
+          "perfil só de dev",
+          "sem banco nem e-mail pessoal",
+          "sem senha importante salva",
+          "você olhando o que ele faz"
+        ]
+      }
+    },
+    {
+      "texto": "abri o perfil novo, sem login, caiu na tela de senha e adivinha",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    }
+  ],
+  "checagem_loop": "abri o perfil novo, sem login, caiu na tela de senha e adivinha... O CLAUDE ME FEZ DE ESTAGIÁRIO, {porra}",
+  "legenda_post": "comenta \"COCO\" que eu te mando como instalar o browse na DM\nfui estagiário de IA por 47 prints. a solução foi dar meu Chrome logado pra ela 🙃\nvocê deixaria a IA mexer no teu navegador com o banco aberto?",
+  "capa": {
+    "texto": "DEI MEU CHROME LOGADO PRA IA?",
+    "destaque": [
+      "CHROME LOGADO"
+    ],
+    "numero": "47 PRINTS",
+    "versus": [
+      "47 PRINTS",
+      "1 EXTENSÃO"
+    ],
+    "objeto": "🖥️",
+    "selo": "47 PRINTS",
+    "rodape": "E O BANCO ABERTO",
+    "particulas": [
+      "🔑",
+      "🤖",
+      "💸"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#claudecode",
+    "#ia",
+    "#mcp",
+    "#programacao",
+    "#devputo",
+    "#chrome",
+    "#agentesdeia"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "COLEI O PRINT 47 PRA IA, {porra}",
+      "ultima_fala": "fechei o perfil de dev sem querer e"
+    },
+    {
+      "gancho": "A IA TRAVOU NA TELA DE LOGIN DE NOVO",
+      "ultima_fala": "abri o agente num navegador limpo e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611260408-browse-agente-no-seu-chrome.json"
+}

@@ -1,0 +1,200 @@
+{
+  "id": "inv-202611221605-tokens-acabando-40-min",
+  "titulo": "Meu limite do Claude acabou em 40 minutos",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "o limite da IA ACABOU em QUARENTA MINUTOS",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "esperei resetar. CINCO HORAS encarando o relógio, {bosta}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "relogio",
+        "de": "09:40",
+        "ate": "14:40",
+        "rotulo": "esperando o limite voltar"
+      }
+    },
+    {
+      "texto": "pedi pra economizar. ela mandou TRÊS PARÁGRAFOS sobre economia",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "resposta da ia",
+        "mensagem": "parágrafo 1 de 3: vou economizar",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      }
+    },
+    {
+      "texto": "aí rodei o ccusage, o extrato bancário da IA",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      },
+      "pausa_antes": 0.4,
+      "sfx": "riser"
+    },
+    {
+      "texto": "cada comando do terminal, o texto INTEIRO ia pra IA",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 4812345,
+        "rotulo": "tokens jogados fora",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "moeda"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "e ela escrevia textão e código que NINGUÉM pediu, {porra}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "botao.js",
+        "linhas": [
+          {
+            "texto": "<button>ok</button>",
+            "tipo": "-"
+          },
+          {
+            "texto": "class BotaoFactoryProviderManager {",
+            "tipo": "+"
+          },
+          {
+            "texto": "  constructor(estrategiaDeClique) {",
+            "tipo": "+"
+          },
+          {
+            "texto": "    this.camadaDeAbstracao = new Camada()",
+            "tipo": "+"
+          },
+          {
+            "texto": "  }",
+            "tipo": "+"
+          },
+          {
+            "texto": "  // ... mais 340 linhas",
+            "tipo": "+"
+          },
+          {
+            "texto": "}",
+            "tipo": "+"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "torneira pingando, luz acesa, e eu culpando o BANHO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      }
+    },
+    {
+      "texto": "PELO AMOR DE DEUS. vou vender ovo na feira",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "anota porque NÃO repito: mede antes de cortar",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "terminal",
+        "linhas": [
+          {
+            "texto": "npx ccusage@latest",
+            "tipo": "+"
+          }
+        ]
+      },
+      "pausa_antes": 0.5
+    },
+    {
+      "texto": "depois, ferramenta grátis filtrando o terminal e calando a IA",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "o combo",
+        "itens": [
+          "ccusage: mede o gasto",
+          "rtk: filtra o terminal",
+          "caveman: ia curta e grossa",
+          "+ 2 segredos"
+        ],
+        "marca": "v"
+      }
+    },
+    {
+      "texto": "dura o dia TODO. paguei caro um mês À TOA",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "LEVEL UP",
+        "subtitulo": "limite durou o dia inteiro"
+      }
+    },
+    {
+      "texto": "dormi feliz, abri o terminal no outro dia e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "texto"
+      }
+    }
+  ],
+  "checagem_loop": "dormi feliz, abri o terminal no outro dia e o limite da IA acabou em quarenta minutos",
+  "legenda_post": "comenta \"OVO\" que eu te mando as 5 ferramentas grátis com o passo a passo na DM\n40 minutos de IA e eu achando que o problema era o plano. era a torneira pingando.\nqual foi o seu recorde de limite estourado?",
+  "capa": {
+    "texto": "IA ACABOU EM 40 MINUTOS",
+    "destaque": [
+      "40",
+      "ACABOU"
+    ],
+    "expressao": "prantos"
+  },
+  "hashtags": [
+    "#claudecode",
+    "#programacao",
+    "#ia",
+    "#devhumor",
+    "#programador",
+    "#inteligenciaartificial"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "O CLAUDE ME BLOQUEOU EM 40 MINUTOS",
+      "ultima_fala": "dormi tranquilo, voltei no outro dia e"
+    },
+    {
+      "gancho": "A IA GASTOU MEU MÊS ANTES DO ALMOÇO",
+      "ultima_fala": "comemorei, abri o terminal de manhã e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611221605-tokens-acabando-40-min.json"
+}

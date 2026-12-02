@@ -1,0 +1,165 @@
+{
+  "id": "inv-202611220540-vaquinha-gta6-centavo",
+  "titulo": "Eu dividindo o GTA 6 com dois amigos e o centavo fantasma",
+  "tipo": "vitoria",
+  "falas": [
+    {
+      "texto": "quem ROUBOU meu centavo do GTA 6, {porra}?",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "ladrão de 1 centavo",
+        "mensagem": "r$ 449,90 ÷ 3 = r$ 449,91",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "tremida": true
+    },
+    {
+      "texto": "449,90 pra três amigos. 149,97 cada",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "sprite",
+        "icone": "moeda",
+        "texto": "r$ 149,97 cada"
+      }
+    },
+    {
+      "texto": "todo mundo pagou e SOBROU um centavo",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "alerta",
+        "mensagem": "sobrou 1 centavo",
+        "botoes": [
+          "ok",
+          "fingir que não viu"
+        ],
+        "repetir": 4
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "o chato do grupo: quem ROUBOU meu centavo?",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "zap_explodindo"
+      }
+    },
+    {
+      "texto": "pra cima sobra. pra baixo falta. a IA: arredonda melhor",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "arredondar pra cima",
+          "arredondar pra baixo",
+          "toFixed e rezar",
+          "perguntar pra IA"
+        ]
+      }
+    },
+    {
+      "texto": "tudo isso pra ganhar em REAL, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "o erro: dividir dinheiro igual pizza e ESQUECER a lasca",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "anota: centavos inteiros. o resto, alguém paga",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "vaquinha.js",
+        "linhas": [
+          {
+            "texto": "const parte = (449.90 / 3).toFixed(2)",
+            "tipo": "-"
+          },
+          {
+            "texto": "const total = 44990 // em centavos",
+            "tipo": "+"
+          },
+          {
+            "texto": "const base = Math.floor(total / 3) // 14996",
+            "tipo": "+"
+          },
+          {
+            "texto": "const resto = total % 3 // 2",
+            "tipo": "+"
+          },
+          {
+            "texto": "const partes = [base + 1, base + 1, base]",
+            "tipo": "+"
+          },
+          {
+            "texto": "// 14997 + 14997 + 14996 = 44990",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "fechou 449,90 cravado. dormi feliz. de manhã, o chato no grupo",
+      "emocao": "aliviado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "LEVEL UP",
+        "subtitulo": "44990 / 44990"
+      }
+    }
+  ],
+  "checagem_loop": "fechou 449,90 cravado. dormi feliz. de manhã, o chato no grupo: quem ROUBOU meu centavo do GTA 6, {porra}?",
+  "legenda_post": "fiz um site pra rachar o GTA 6 e virei suspeito de roubar UM centavo 🪙\nguarda dinheiro em centavo inteiro e decide antes quem paga a sobra.\nquem no seu grupo cobraria esse centavo?",
+  "capa": {
+    "texto": "GTA 6 ÷ 3 = LADRÃO DE 1 CENTAVO",
+    "destaque": [
+      "LADRÃO",
+      "CENTAVO"
+    ],
+    "expressao": "zap_explodindo"
+  },
+  "hashtags": [
+    "#gta6",
+    "#programacao",
+    "#javascript",
+    "#devhumor",
+    "#vidadeprogramador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "RACHEI O GTA 6 E SOBROU UM CENTAVO",
+      "ultima_fala": "fechou cravado. aí no grupo novo eu"
+    },
+    {
+      "gancho": "MEU AMIGO ME ACUSOU DE ROUBAR UM CENTAVO",
+      "ultima_fala": "corrigi tudo. abri o grupo no dia seguinte e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220540-vaquinha-gta6-centavo.json"
+}

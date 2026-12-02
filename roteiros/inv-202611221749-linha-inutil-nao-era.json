@@ -1,0 +1,168 @@
+{
+  "id": "inv-202611221749-linha-inutil-nao-era",
+  "titulo": "Apaguei a linha inútil. Não era inútil",
+  "tipo": "vitoria",
+  "falas": [
+    {
+      "texto": "METADE dos clientes não consegue mais PAGAR, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "achei a função naoMexer, com um timer de ZERO segundos. APAGUEI",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "checkout.js",
+        "linhas": [
+          {
+            "texto": "// não sei por que funciona",
+            "tipo": " "
+          },
+          {
+            "texto": "function naoMexer() {",
+            "tipo": " "
+          },
+          {
+            "texto": "  setTimeout(ligarBotaoPagar, 0);",
+            "tipo": "-"
+          },
+          {
+            "texto": "}",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "desfiz de memória. perguntei no grupo. NINGUÉM sabe quem fez essa {merda}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "desfazer de memória",
+          "perguntar no grupo",
+          "console.log em tudo",
+          "culpar o navegador"
+        ]
+      }
+    },
+    {
+      "texto": "espalhei aviso no código inteiro. culpei até o NAVEGADOR do cliente",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 847,
+        "rotulo": "avisos no console",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "bug"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "QUE ÓDIO. vou vender ovo na feira. ovo não dá bug",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "aí o git blame, que mostra quem escreveu cada linha, falou",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "commit antigo",
+        "mensagem": "não apagar: espera o botão existir",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 1
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "o zero esperava o botão existir. tijolo torto segurando a JANELA",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      }
+    },
+    {
+      "texto": "anota, NÃO vou repetir: blame e teste antes de limpar",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "antes de limpar",
+        "marca": "v",
+        "itens": [
+          "git blame: ler o commit da linha",
+          "teste do comportamento atual",
+          "DOMContentLoaded + comentário"
+        ]
+      }
+    },
+    {
+      "texto": "troquei pelo aviso de página pronta e comentei o porquê. FUNCIONOU",
+      "emocao": "aliviado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "LEVEL UP",
+        "subtitulo": "teste passou. por enquanto"
+      }
+    },
+    {
+      "texto": "fiquei tão feliz que fui limpar outro código antigo e",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    }
+  ],
+  "checagem_loop": "fiquei tão feliz que fui limpar outro código antigo e METADE dos clientes não consegue mais PAGAR, {porra}",
+  "legenda_post": "apaguei uma linha que não fazia nada. ela fazia TUDO.\nantes de limpar código antigo: git blame, teste e comentário explicando o porquê.\nqual foi a linha inútil mais cara que você já apagou?",
+  "capa": {
+    "texto": "APAGUEI UMA LINHA INÚTIL",
+    "destaque": [
+      "INÚTIL"
+    ],
+    "expressao": "prantos"
+  },
+  "hashtags": [
+    "#programacao",
+    "#devhumor",
+    "#javascript",
+    "#estagio",
+    "#codigolegado",
+    "#vidadeprogramador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "o botão de PAGAR morreu pra metade do site",
+      "ultima_fala": "fiquei tão feliz que limpei outro código antigo e no outro dia"
+    },
+    {
+      "gancho": "APAGUEI UMA LINHA e o chefe me ligou às sete",
+      "ultima_fala": "achei outra linha inútil, apaguei, fui dormir tranquilo e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611221749-linha-inutil-nao-era.json"
+}

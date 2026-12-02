@@ -1,0 +1,6 @@
+Cole aqui transcrições de esquetes virais que você quer que o roteirista estude (um .txt por vídeo).
+Formato: uma fala por linha, "quem: texto". Ex.:
+dev: Codex, sobe pro GitHub.
+codex: Feito!
+O roteirista usa só a ESTRUTURA (como a história anda), nunca copia as frases.
+Os nossos vídeos que passam da mediana de views entram sozinhos em referencias/aprovadas/.

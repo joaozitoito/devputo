@@ -1,0 +1,193 @@
+{
+  "id": "inv-202611240624-freela-50-foto-12mb",
+  "titulo": "Freela de 50 reais, site de 312 MB",
+  "tipo": "vitoria",
+  "falas": [
+    {
+      "texto": "MEU SITE DE 50 REAIS PESA 312 MEGA",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "o cliente: não abre no 4G. só pago quando abrir",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "dono da loja de bolo",
+            "texto": "não abre"
+          },
+          {
+            "de": "dono da loja de bolo",
+            "texto": "oi?"
+          },
+          {
+            "de": "dono da loja de bolo",
+            "texto": "pago quando abrir"
+          },
+          {
+            "de": "eu",
+            "texto": "..."
+          }
+        ]
+      }
+    },
+    {
+      "texto": "culpei o 4G dele. paguei hospedagem do MEU bolso",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "culpar o 4g",
+          "hospedagem melhor",
+          "pedir pra ia otimizar",
+          "tela de aguarde"
+        ]
+      }
+    },
+    {
+      "texto": "pedi pra IA otimizar. ela trocou a FONTE, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "botei um 'aguarde' girando pra disfarçar. NADA",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "barra",
+        "rotulo": "paciência do cliente",
+        "de": 100,
+        "ate": 2
+      }
+    },
+    {
+      "texto": "tudo isso por 50 REAIS. vou vender ovo",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "cada foto: 12 mega. pra um quadradinho de celular",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 312,
+        "rotulo": "baixados pra abrir a página",
+        "prefixo": "",
+        "sufixo": " MB",
+        "icone": "caveira"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "é imprimir o cardápio da lanchonete em tamanho OUTDOOR",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      }
+    },
+    {
+      "texto": "anota: foto do tamanho que aparece. salva em WebP, levinho",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "marca": "v",
+        "titulo": "antes de subir foto",
+        "itens": [
+          "tamanho de exibição",
+          "webp ou avif",
+          "loading lazy",
+          "width e height",
+          "testar no 4g lento"
+        ]
+      }
+    },
+    {
+      "texto": "abriu em UM segundo. 12 mega viraram 180 KB",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "index.html",
+        "linhas": [
+          {
+            "texto": "<img src=\"bolo.jpg\">",
+            "tipo": "-"
+          },
+          {
+            "texto": "<img src=\"bolo.webp\"",
+            "tipo": "+"
+          },
+          {
+            "texto": "  width=\"300\" height=\"300\"",
+            "tipo": "+"
+          },
+          {
+            "texto": "  loading=\"lazy\">",
+            "tipo": "+"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "pix caiu. aí o cliente subiu mais 30 fotos e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "sprite",
+        "icone": "moeda",
+        "texto": "pix: r$ 50"
+      }
+    }
+  ],
+  "checagem_loop": "pix caiu. aí o cliente subiu mais 30 fotos e MEU SITE DE 50 REAIS PESA 312 MEGA",
+  "legenda_post": "freela de 50 reais, site de 312 mega e um cliente que só paga quando abrir no 4G.\na IA trocou a fonte. a fonte.\nqual foi o freela mais barato e mais sofrido que você já pegou?",
+  "capa": {
+    "texto": "FREELA DE R$ 50, SITE DE 312 MB",
+    "destaque": [
+      "R$ 50",
+      "312 MB"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#webdev",
+    "#freela",
+    "#devhumor",
+    "#html",
+    "#programador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "O CLIENTE SÓ PAGA QUANDO O SITE ABRIR",
+      "ultima_fala": "pix caiu. dormi feliz. no outro dia o cliente avisou:"
+    },
+    {
+      "gancho": "UMA FOTO DE BOLO COM 12 MEGA, {porra}",
+      "ultima_fala": "pix caiu. aí o cliente mandou mais 30 fotos, e cada uma era"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611240624-freela-50-foto-12mb.json"
+}

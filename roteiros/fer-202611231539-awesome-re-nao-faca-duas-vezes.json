@@ -1,0 +1,178 @@
+{
+  "id": "fer-202611231539-awesome-re-nao-faca-duas-vezes",
+  "titulo": "Dois dias pra ligar uma lâmpada (alguém já tinha feito)",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "perdi DOIS DIAS pra ligar uma LÂMPADA, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "fim de semana espionando o que o app manda",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "relogio",
+        "de": "19:00",
+        "ate": "04:12",
+        "rotulo": "domingo"
+      }
+    },
+    {
+      "texto": "app oficial bloqueia. porta pro meu código? NÃO TEM, {caralho}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "app oficial",
+          "procurar api",
+          "ler o tráfego de rede"
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "segunda descubro: um cara resolveu em 2019. TRÊS estrelas",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 3,
+        "rotulo": "estrelas do repo de 2019",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "caveira"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser",
+      "tremida": true
+    },
+    {
+      "texto": "vou vender coco na praia. paga mais que meu estágio",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "aí me mandaram esse repo. 17.661 coisas já desmontadas",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "alexgaoth/awesome-reverse-engineered",
+        "estrelas": 1536,
+        "descricao": "17.661 projetos que existem por engenharia reversa",
+        "linguagem": "Python",
+        "comando": "npx skills add alexgaoth/awesome-reverse-engineered"
+      }
+    },
+    {
+      "texto": "é perguntar pro vizinho antes de comprar a furadeira",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "conversa",
+        "nome_ia": "IA",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "alguém já hackeou minha lâmpada?"
+          },
+          {
+            "de": "ia",
+            "texto": "sim. em 2019. com 3 estrelas."
+          },
+          {
+            "de": "eu",
+            "texto": "e por que ninguém me avisou"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "segundo o README, 3.517 tão PARADOS. pode vir quebrado",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "projeto parado",
+        "mensagem": "3.517 projetos parados",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "tremida": true
+    },
+    {
+      "texto": "dica: busca 'produto api' no github e ordena por RECENTE",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "marca": "v",
+        "titulo": "antes de sofrer",
+        "itens": [
+          "nome do produto + api",
+          "unofficial ou client",
+          "ordenar por recente"
+        ]
+      }
+    },
+    {
+      "texto": "serve pra quem automatiza casa. comenta COCO que eu mando",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      }
+    },
+    {
+      "texto": "aí comprei uma lâmpada de OUTRA marca. e adivinha",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      }
+    }
+  ],
+  "checagem_loop": "aí comprei uma lâmpada de OUTRA marca. e adivinha… perdi DOIS DIAS pra ligar uma LÂMPADA, {porra}",
+  "legenda_post": "comenta \"COCO\" que eu te mando o índice com 17 mil projetos de engenharia reversa na DM\ndois dias desmontando o app de uma lâmpada. o cara de 2019 já tinha resolvido.\nqual foi a coisa mais idiota que você reinventou do zero?",
+  "capa": {
+    "texto": "2 DIAS PRA LIGAR UMA LÂMPADA",
+    "destaque": [
+      "2 DIAS"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#dev",
+    "#github",
+    "#opensource",
+    "#engenhariareversa",
+    "#casainteligente",
+    "#humordev"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "um repo de TRÊS estrelas apagou meu fim de semana",
+      "ultima_fala": "aí eu esqueci tudo, abri o github e"
+    },
+    {
+      "gancho": "48 HORAS hackeando uma lâmpada de 30 reais",
+      "ultima_fala": "aí eu ignorei a dica e passei"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611231539-awesome-re-nao-faca-duas-vezes.json"
+}

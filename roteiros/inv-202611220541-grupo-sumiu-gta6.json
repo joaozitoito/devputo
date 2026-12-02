@@ -1,0 +1,199 @@
+{
+  "id": "inv-202611220541-grupo-sumiu-gta6",
+  "titulo": "Meu grupo desde que o GTA 6 saiu",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "meu colega trocou o TRABALHO pelo GTA 6, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "desde o dia 19 ele só responde: já já",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "cadê sua parte?"
+          },
+          {
+            "de": "colega",
+            "texto": "tô em vice city, já já"
+          },
+          {
+            "de": "eu",
+            "texto": "vence segunda"
+          },
+          {
+            "de": "colega",
+            "texto": "já já"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "domingo, 23h: fiz tudo. no PC dele. sem subir NADA",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "relogio",
+        "de": "19:00",
+        "ate": "23:00",
+        "rotulo": "domingo"
+      }
+    },
+    {
+      "texto": "o git, o histórico do grupo, EXPLODIU",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "git",
+        "mensagem": "conflict (content): merge conflict",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 4
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "mandei áudio de 4 minutos. ganhei um zip no zap",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "áudio de 4 minutos",
+          "zip no zap",
+          "colar por cima",
+          "aceitar tudo sem ler"
+        ]
+      }
+    },
+    {
+      "texto": "colei por cima, aceitei tudo. sumiu TUDO, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "prantos"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "vou vender ovo. ovo não dá CONFLITO",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? vender ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "o culpado? quatro pessoas no MESMO arquivo, ninguém subindo nada",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      },
+      "pausa_antes": 0.6
+    },
+    {
+      "texto": "quatro pessoas, quatro folhas, uma redação, juntadas no último minuto",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "texto"
+      }
+    },
+    {
+      "texto": "anota, NÃO vou repetir: cada um na sua branch, sua cópia",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "terminal",
+        "linhas": [
+          {
+            "texto": "git switch -c minha-parte",
+            "tipo": "+"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "puxa as novidades antes e sobe pequeno TODO dia",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "terminal",
+        "linhas": [
+          {
+            "texto": "git pull origin main",
+            "tipo": "+"
+          },
+          {
+            "texto": "git add .",
+            "tipo": " "
+          },
+          {
+            "texto": "git commit -m \"tela de login\"",
+            "tipo": "+"
+          },
+          {
+            "texto": "git push -u origin minha-parte",
+            "tipo": "+"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "entreguei 23:59. segunda, novo trabalho, MESMO grupo. e adivinha:",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    }
+  ],
+  "checagem_loop": "entreguei 23:59. segunda, novo trabalho, MESMO grupo. e adivinha: meu colega trocou o TRABALHO pelo GTA 6, {porra}",
+  "legenda_post": "o GTA 6 saiu dia 19 e levou meu grupo junto.\nconflito pequeno se resolve em 1 minuto. conflito de uma semana custa a madrugada.\nqual é o integrante fantasma do seu grupo?",
+  "capa": {
+    "texto": "GTA 6 SEQUESTROU MEU GRUPO",
+    "destaque": [
+      "SEQUESTROU"
+    ],
+    "expressao": "puto"
+  },
+  "hashtags": [
+    "#gta6",
+    "#programacao",
+    "#git",
+    "#faculdade",
+    "#trabalhoemgrupo",
+    "#devhumor",
+    "#ads"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "O GTA 6 SEQUESTROU MEU GRUPO DA FACULDADE",
+      "ultima_fala": "entreguei 23:59, respirei, abri o grupo novo e"
+    },
+    {
+      "gancho": "meu colega mandou o TRABALHO zipado no zap",
+      "ultima_fala": "juro que aprendi. próximo trabalho, domingo 23h, e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220541-grupo-sumiu-gta6.json"
+}

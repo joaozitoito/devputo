@@ -1,0 +1,3 @@
+Coloque aqui artes promocionais oficiais (png/jpg/webp), ex.: gta6-capa.jpg, gta6-vice-city.jpg.
+Use nomes descritivos: o roteirista escolhe pelo nome do arquivo.
+O estudio so usa as artes que estiverem aqui; ele nao baixa nem gera arte de terceiros.

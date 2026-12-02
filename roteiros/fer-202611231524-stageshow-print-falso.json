@@ -1,0 +1,156 @@
+{
+  "id": "fer-202611231524-stageshow-print-falso",
+  "titulo": "PM quer print premium de tela cinza (Stageshow)",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "print PREMIUM de tela cinza com TRÊS botões",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "madrugada no figma. continua cara de REPARTIÇÃO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "relogio",
+        "de": "23:40",
+        "ate": "04:12",
+        "rotulo": "véspera da black friday"
+      }
+    },
+    {
+      "texto": "aí me mandaram esse repo. 4041 estrelas",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "benjitaylor/skills",
+        "estrelas": 4041,
+        "descricao": "skill que ensina o agente de IA a fazer UI de produto com cara de produto real",
+        "linguagem": "TypeScript",
+        "comando": "npx skills add benjitaylor/skills --skill stageshow"
+      }
+    },
+    {
+      "texto": "diz que ensina a IA a fingir produto BONITO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "conversa",
+        "nome_ia": "IA",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "faz meu sistema parecer a apple"
+          },
+          {
+            "de": "ia",
+            "texto": "defina sistema"
+          },
+          {
+            "de": "eu",
+            "texto": "três botões cinza"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "foto de hambúrguer: o lanche é o MESMO",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    },
+    {
+      "texto": "serve pra quem não tem designer. pede IA e REACT",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "requisitos",
+        "mensagem": "precisa de agente de código + react",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 2
+      }
+    },
+    {
+      "texto": "e a tela cinza continua CINZA, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "comenta COCO. vou vender coco, que não precisa de PRINT",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? vender coco na praia"
+      },
+      "tremida": true,
+      "pausa_antes": 0.4,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "fechei o figma, fui dormir, e de manhã o PM pediu o quê",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "pm",
+            "texto": "bom dia!!"
+          },
+          {
+            "de": "pm",
+            "texto": "cadê os prints premium?"
+          }
+        ]
+      }
+    }
+  ],
+  "checagem_loop": "fechei o figma, fui dormir, e de manhã o PM pediu o quê... print PREMIUM de tela cinza com TRÊS botões",
+  "legenda_post": "comenta \"COCO\" que eu te mando o comando pra instalar o Stageshow na DM.\nsegundo o README, a IA aprende a deixar teu produto bonito no print. o produto continua igual.\nvocê confia em print de landing page?",
+  "capa": {
+    "texto": "PRINT PREMIUM DE TELA CINZA",
+    "destaque": [
+      "PREMIUM",
+      "CINZA"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#devhumor",
+    "#ia",
+    "#claudecode",
+    "#blackfriday",
+    "#landingpage",
+    "#react"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "3 BOTÕES CINZA e o PM quer APPLE",
+      "ultima_fala": "fechei o figma, fui dormir e de manhã eram"
+    },
+    {
+      "gancho": "a landing da BLACK FRIDAY é um formulário",
+      "ultima_fala": "fechei o figma, abri o site e adivinha:"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611231524-stageshow-print-falso.json"
+}

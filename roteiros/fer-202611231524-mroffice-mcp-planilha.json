@@ -1,0 +1,163 @@
+{
+  "id": "fer-202611231524-mroffice-mcp-planilha",
+  "titulo": "IA que mexe no Excel do chefe (MR Office MCP)",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "quatro anos de faculdade pra MESCLAR CÉLULA, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "\"você é de TI, né? monta o amigo secreto\"",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "tech lead",
+            "texto": "você é de ti, né?"
+          },
+          {
+            "de": "tech lead",
+            "texto": "monta a planilha do amigo secreto"
+          },
+          {
+            "de": "eu",
+            "texto": "eu programo..."
+          }
+        ]
+      }
+    },
+    {
+      "texto": "a IA mandou tabela. colei. virou UMA COLUNA",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "conversa",
+        "nome_ia": "ChatGPT",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "faz a planilha do amigo secreto"
+          },
+          {
+            "de": "ia",
+            "texto": "claro! aqui está sua tabela organizada ✨"
+          },
+          {
+            "de": "eu",
+            "texto": "colei e virou uma coluna só"
+          }
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "vou vender marmita. marmita não tem célula mesclada",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? vender marmita"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "aí me mandaram esse repo. 2.719 estrelas",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "XinaTian/MROffice",
+        "estrelas": 2719,
+        "descricao": "editores de escritório + servidor MCP pra IA editar word, excel e powerpoint de verdade",
+        "linguagem": "TypeScript",
+        "comando": "claude mcp add mroffice -- npx -y mroffice-mcp"
+      }
+    },
+    {
+      "texto": "promete dar pra IA a chave do teu excel",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      },
+      "pausa_antes": 0.4
+    },
+    {
+      "texto": "online pede login. licença AGPL complica pra quem VENDE",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "pegadinha",
+        "mensagem": "versão online: login obrigatório. licença agpl",
+        "botoes": [
+          "ler",
+          "chorar"
+        ],
+        "repetir": 2
+      },
+      "tremida": true
+    },
+    {
+      "texto": "sem a ferramenta? pede CSV, não tabela",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "dica",
+        "marca": "v",
+        "itens": [
+          "pedir csv, não tabela",
+          "excel abre direto",
+          "uma coluna por campo"
+        ]
+      }
+    },
+    {
+      "texto": "aí o chefe pediu outra planilha. sabe quanto eu estudei pra isso?",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      }
+    }
+  ],
+  "checagem_loop": "aí o chefe pediu outra planilha. sabe quanto eu estudei pra isso? quatro anos de faculdade pra MESCLAR CÉLULA, {porra}",
+  "legenda_post": "comenta \"MARMITA\" que eu te mando o passo a passo pra tua IA mexer no Excel na DM.\n5 semestres de faculdade e o meu maior deploy foi a planilha do amigo secreto.\nqual foi a tarefa mais nada a ver que já te deram só porque você é \"de TI\"?",
+  "capa": {
+    "texto": "5 SEMESTRES PRA MESCLAR 1 CÉLULA",
+    "destaque": [
+      "5",
+      "1"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#devhumor",
+    "#ia",
+    "#excel",
+    "#mcp",
+    "#claudecode",
+    "#vidadeprogramador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "\"VOCÊ É DE TI\" E LÁ VOU EU FAZER POWERPOINT",
+      "ultima_fala": "aí o chefe chegou na minha mesa e falou"
+    },
+    {
+      "gancho": "A IA COLOU A PLANILHA INTEIRA NUMA COLUNA SÓ",
+      "ultima_fala": "aí pedi a planilha da retrospectiva pra IA e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611231524-mroffice-mcp-planilha.json"
+}

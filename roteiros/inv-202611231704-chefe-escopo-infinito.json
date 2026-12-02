@@ -1,0 +1,202 @@
+{
+  "id": "inv-202611231704-chefe-escopo-infinito",
+  "titulo": "Cobrei 1.500. O chefe ofereceu 500",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "cobrei 1.500. o chefe ofereceu QUINHENTOS, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "três madrugadas no site. 'mas você já trabalha AQUI'",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "relogio",
+        "de": "22:00",
+        "ate": "04:37",
+        "rotulo": "madrugada 3 de 3"
+      }
+    },
+    {
+      "texto": "é comer pizza grande e pagar preço de BROTO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "texto"
+      }
+    },
+    {
+      "texto": "refiz mais simples. aí veio o 'só um detalhezinho'",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "chefe",
+            "texto": "aumenta a logo"
+          },
+          {
+            "de": "chefe",
+            "texto": "põe um carrossel"
+          },
+          {
+            "de": "chefe",
+            "texto": "e um chat com ia?"
+          },
+          {
+            "de": "eu",
+            "texto": "..."
+          }
+        ]
+      }
+    },
+    {
+      "texto": "falei 'é a última'. vieram mais VINTE E TRÊS",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 47,
+        "rotulo": "alterações",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "caveira"
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "contrato às 3h? 'depois eu leio'. pagamento? SEMANA QUE VEM",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "refazer mais simples",
+          "'essa é a última'",
+          "contrato feito pela ia às 3h",
+          "deploy na sexta 17h58"
+        ]
+      }
+    },
+    {
+      "texto": "vou vender OVO. ovo ninguém paga semana que vem",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "o culpado? nada foi combinado POR ESCRITO, {caralho}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      },
+      "pausa_antes": 0.5
+    },
+    {
+      "texto": "anota, que eu NÃO repito: preço antes da primeira tela",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "proposta.txt",
+        "linhas": [
+          {
+            "texto": "proposta: site institucional",
+            "tipo": " "
+          },
+          {
+            "texto": "preço: r$ 1.500 (fechado antes de começar)",
+            "tipo": "+"
+          },
+          {
+            "texto": "páginas: home, sobre, serviços, contato",
+            "tipo": "+"
+          },
+          {
+            "texto": "revisões incluídas: 2",
+            "tipo": "+"
+          },
+          {
+            "texto": "pagamento: 50% entrada, 50% entrega",
+            "tipo": "+"
+          },
+          {
+            "texto": "fora desta lista = orçamento novo",
+            "tipo": "+"
+          },
+          {
+            "texto": "\"depois a gente vê o valor\"",
+            "tipo": "-"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "o que entra, duas revisões, 50% antes de começar",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "marca": "v",
+        "titulo": "antes de abrir o figma",
+        "itens": [
+          "preço fechado",
+          "lista do que entra",
+          "2 revisões",
+          "50% de entrada",
+          "publica só depois de pagar"
+        ]
+      }
+    },
+    {
+      "texto": "aí ele pediu um app novo, eu",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      }
+    }
+  ],
+  "checagem_loop": "aí ele pediu um app novo, eu cobrei 1.500. o chefe ofereceu QUINHENTOS, {porra}",
+  "legenda_post": "três madrugadas, 47 alterações e um 'semana que vem'.\npreço e escopo por escrito ANTES de abrir o figma. vale pro chefe, pro amigo e principalmente pro primo.\nqual foi o maior desconto que já te pediram num freela?",
+  "capa": {
+    "texto": "COBREI 1.500, ELE OFERECEU 500",
+    "destaque": [
+      "1.500",
+      "500"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#freelancer",
+    "#webdesign",
+    "#devhumor",
+    "#programador",
+    "#vidadeprogramador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "PEDIDO NÚMERO 47 E NADA DE PAGAMENTO",
+      "ultima_fala": "falei 'essa é a última', e chegou o"
+    },
+    {
+      "gancho": "TRÊS MADRUGADAS PRO CHEFE ME OFERECER 500",
+      "ultima_fala": "aí ele pediu um app novo, e foram"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611231704-chefe-escopo-infinito.json"
+}

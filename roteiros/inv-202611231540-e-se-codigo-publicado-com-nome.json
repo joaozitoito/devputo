@@ -1,0 +1,147 @@
+{
+  "id": "inv-202611231540-e-se-codigo-publicado-com-nome",
+  "titulo": "E se todo código meu aparecesse com meu nome?",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "minha MÃE leu meu código no ALMOÇO, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "dia 1: meu save de código 'asdasd' virou MEME",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 400,
+        "rotulo": "likes no commit asdasd",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "coracao"
+      }
+    },
+    {
+      "texto": "dia 3: minha mãe leu meu comentário no ALMOÇO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "mãe",
+            "texto": "'não sei por que funciona, não mexe'"
+          },
+          {
+            "de": "mãe",
+            "texto": "filho???"
+          },
+          {
+            "de": "eu",
+            "texto": "é técnica avançada"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "semana 1: cliente de R$ 150 pediu REEMBOLSO",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "cliente",
+        "mensagem": "o que é 'todo: arrumar depois'?",
+        "botoes": [
+          "reembolsar",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "um mês: único elogio? código COPIADO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "prantos"
+      }
+    },
+    {
+      "texto": "famoso e QUEBRADO. vou vender ovo, {caralho}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "commit é bilhete na geladeira: alguém VAI ler",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "pausa_antes": 0.5
+    },
+    {
+      "texto": "escreve o que mudou e por quê. NÃO 'asdasd'",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "commit decente",
+        "marca": "v",
+        "itens": [
+          "o que mudou",
+          "por quê",
+          "git diff --staged antes do push",
+          "errou? git commit --amend"
+        ]
+      }
+    },
+    {
+      "texto": "aí ontem eu fiz um commit novo, caprichado. e adivinha quem",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "texto"
+      }
+    }
+  ],
+  "checagem_loop": "aí ontem eu fiz um commit novo, caprichado. e adivinha quem minha MÃE leu meu código no ALMOÇO, {porra}",
+  "legenda_post": "minha mãe não precisava saber que eu não sei por que meu código funciona.\nescreve o commit como se alguém fosse ler, porque alguém VAI ler.\nqual commit seu ia te matar de vergonha?",
+  "capa": {
+    "texto": "400 LIKES NO MEU ASDASD",
+    "destaque": [
+      "400",
+      "ASDASD"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#git",
+    "#devhumor",
+    "#programador",
+    "#humordev"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "e se minha MÃE lesse meu código?",
+      "ultima_fala": "toda noite eu fecho o olho e penso"
+    },
+    {
+      "gancho": "e se o CLIENTE lesse meus comentários?",
+      "ultima_fala": "toda noite eu deito no escuro e penso"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611231540-e-se-codigo-publicado-com-nome.json"
+}

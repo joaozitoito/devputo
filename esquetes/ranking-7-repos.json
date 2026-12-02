@@ -1,0 +1,199 @@
+{
+  "titulo": "7 projetos grátis do GitHub que fazem o trabalho por você",
+  "referencia": "@reidoprompt (ranking 7 projetos grátis do GitHub, 28/11/2026): mesma ordem e mesmos repositórios; texto e elenco nossos; afirmações só do README",
+  "cenario": "escritorio",
+  "obra": "RANKING",
+  "legenda_post": "7 projetos grátis do GitHub, do 7º ao 1º. Qual tu instalaria primeiro? 💬 comenta RANKING que eu te mando os 7 links + o comando de instalar de cada um no direct",
+  "hashtags": [
+    "programacao",
+    "dev",
+    "github",
+    "ia",
+    "claudecode",
+    "opensource"
+  ],
+  "funil": {
+    "palavra": "RANKING",
+    "link": "",
+    "texto_extra": "os 7 do ranking 🐙\n7. claude-animated-shorts (short 3D com Remotion): https://github.com/mromidev/claude-animated-shorts\n6. instagram-agent-skill (roteiro e legenda): https://github.com/jakeschincariol/instagram-agent-skill\n5. ffmpeg-skill (corta silêncio e legenda): https://github.com/kajisho5/ffmpeg-skill\n4. claude-seo (auditoria de SEO no Claude Code): https://github.com/agricidaniel/claude-seo\n3. agent-browser (navegador que a IA controla): https://github.com/vercel-labs/agent-browser\n2. t3code (controla o agente e aprova pelo celular): https://github.com/pingdotgg/t3code\n1. hyperframes (vídeo escrito em HTML, vira MP4): https://github.com/heygen-com/hyperframes\nlê o README de cada um antes de instalar."
+  },
+  "falas": [
+    {
+      "quem": "dev",
+      "texto": "Sete projetos grátis do GitHub. Do pior pro melhor.",
+      "camera": "geral",
+      "pose": "apontar",
+      "etiqueta": "7 PROJETOS GRÁTIS DO GITHUB",
+      "numero": null
+    },
+    {
+      "quem": "codex",
+      "texto": "Sétimo! Claude animated shorts!",
+      "camera": "close_codex",
+      "pose": "parado",
+      "etiqueta": "7. VIRA DESENHO",
+      "numero": "+3 MIL ★"
+    },
+    {
+      "quem": "claude",
+      "texto": "Tu dá a história, ele devolve um short animado em 3D.",
+      "camera": "close_claude",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "dev",
+      "texto": "Igual eu faço. Só que de graça. Ótimo.",
+      "camera": "close_dev",
+      "pose": "facepalm",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "codex",
+      "texto": "Sexto! Instagram agent skill!",
+      "camera": "close_codex",
+      "pose": "parado",
+      "etiqueta": "6. CUIDA DO INSTAGRAM",
+      "numero": "+2 MIL ★"
+    },
+    {
+      "quem": "claude",
+      "texto": "Escreve roteiro, legenda, e dá nota pro teu gancho.",
+      "camera": "close_claude",
+      "pose": "parado",
+      "etiqueta": "NOTA DO GANCHO",
+      "numero": null
+    },
+    {
+      "quem": "dev",
+      "texto": "Nota pro meu gancho? Melhor não.",
+      "camera": "close_dev",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "codex",
+      "texto": "Quinto! FFmpeg skill! Corta o silêncio e legenda sozinho!",
+      "camera": "close_codex",
+      "pose": "parado",
+      "etiqueta": "5. ARRUMA O VÍDEO",
+      "numero": "+5 MIL ★"
+    },
+    {
+      "quem": "codex",
+      "texto": "Quarto! Claude SEO!",
+      "camera": "close_codex",
+      "pose": "parado",
+      "etiqueta": "4. APARECE NO GOOGLE",
+      "numero": "+32 MIL ★"
+    },
+    {
+      "quem": "claude",
+      "texto": "Audita teu site pro Google e pras buscas com IA.",
+      "camera": "close_claude",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "codex",
+      "texto": "Terceiro! Agent browser! A IA abre o navegador e clica sozinha!",
+      "camera": "close_codex",
+      "pose": "parado",
+      "etiqueta": "3. CLICA POR VOCÊ",
+      "numero": "+52 MIL ★"
+    },
+    {
+      "quem": "dev",
+      "texto": "Clica até no botão de pagar?",
+      "camera": "close_dev",
+      "pose": "apontar",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "claude",
+      "texto": "Só se tu mandar. Não manda.",
+      "camera": "close_claude",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "codex",
+      "texto": "Segundo! T3 Code! Tu aprova o agente pelo celular!",
+      "camera": "close_codex",
+      "pose": "parado",
+      "etiqueta": "2. APROVA PELO CELULAR",
+      "numero": "+66 MIL ★"
+    },
+    {
+      "quem": "dev",
+      "texto": "Aprovar deploy do banheiro. Finalmente.",
+      "camera": "close_dev",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "codex",
+      "texto": "Primeiro lugar! HyperFrames, da HeyGen!",
+      "camera": "geral",
+      "pose": "parado",
+      "etiqueta": "1. VÍDEO ESCRITO EM HTML",
+      "numero": "+90 MIL ★"
+    },
+    {
+      "quem": "claude",
+      "texto": "Tu escreve o vídeo em HTML e ele renderiza em MP4.",
+      "camera": "close_claude",
+      "pose": "parado",
+      "etiqueta": "MP4 PRONTO",
+      "numero": null
+    },
+    {
+      "quem": "dev",
+      "texto": "...Então pra que eu sirvo?",
+      "camera": "close_dev",
+      "pose": "parado",
+      "pausa_antes": 0.5,
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "claude",
+      "texto": "Pra comentar. Quer os sete links com o comando de instalar?",
+      "camera": "close_claude",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "dev",
+      "texto": "...Quero.",
+      "camera": "close_dev",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    },
+    {
+      "quem": "claude",
+      "texto": "Comenta RANKING aqui embaixo. Chega tudo no teu direct.",
+      "camera": "close_claude",
+      "pose": "parado",
+      "etiqueta": "COMENTA RANKING",
+      "numero": null
+    },
+    {
+      "quem": "codex",
+      "texto": "E se comentar errado, eu instalo tudo errado pra ti!",
+      "camera": "geral",
+      "pose": "parado",
+      "etiqueta": null,
+      "numero": null
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "real-202611220215-eremita-do-wireframe-ao-site",
+  "titulo": "Do wireframe ridículo ao site da barbearia",
+  "tipo": "alivio",
+  "falas": [
+    {
+      "texto": "{porra}, meu site virou CARDÁPIO de restaurante CARO",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "print",
+        "arquivo": "eremita-v2.png",
+        "ajuste": "rolar"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "o começo foi PIOR: rascunho ridículo no Figma",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "print",
+        "arquivo": "eremita-wireframe.png",
+        "ajuste": "rolar"
+      }
+    },
+    {
+      "texto": "pedi pra IA 'um site bonito'. saiu CARA DE IA",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "print",
+        "arquivo": "eremita-v1.png",
+        "ajuste": "rolar"
+      }
+    },
+    {
+      "texto": "tentei de novo: chique demais. BARBEARIA, {porra}, não restaurante",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "rascunho no figma",
+          "v1: cara de ia",
+          "v2: cardápio chique"
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "vou vender ovo na feira. ovo não tem versão dois",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "pausa_antes": 0.4,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "meu pedido inteiro era 'bonito'. SÓ ISSO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "é falar pro barbeiro 'faz um bonito'. sai QUALQUER {merda}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "sprite",
+        "icone": "alerta",
+        "texto": "\"faz um bonito\""
+      }
+    },
+    {
+      "texto": "anota que eu NÃO repito: referência real e o que não quer",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "conversa",
+        "nome_ia": "Claude",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "faz um site bonito pra barbearia"
+          },
+          {
+            "de": "ia",
+            "texto": "claro! um site moderno e minimalista ✨"
+          },
+          {
+            "de": "eu",
+            "texto": "NÃO. estilo rua, grafite, tipo a fachada deles"
+          },
+          {
+            "de": "ia",
+            "texto": "agora sim. sem cara de restaurante caro 🔥"
+          }
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "uma mudança por vez. e usa o formulário que o cliente preencheu",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "marca": "v",
+        "titulo": "pra fugir da cara de ia",
+        "itens": [
+          "referência concreta",
+          "diga o que não quer",
+          "uma mudança por vez",
+          "briefing do cliente"
+        ]
+      }
+    },
+    {
+      "texto": "resultado: estilo rua, grafite, serviços passando sem parar",
+      "emocao": "aliviado",
+      "cena": {
+        "tipo": "print",
+        "arquivo": "eremita-v3.png",
+        "ajuste": "rolar"
+      }
+    },
+    {
+      "texto": "o cliente APROVOU. eu quase chorei",
+      "emocao": "aliviado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "prantos"
+      }
+    },
+    {
+      "texto": "aí, empolgado, eu pedi pra IA 'só deixa mais chique' e",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "LEVEL UP",
+        "subtitulo": "site aprovado. por enquanto"
+      }
+    }
+  ],
+  "checagem_loop": "aí, empolgado, eu pedi pra IA 'só deixa mais chique' e {porra}, meu site virou CARDÁPIO de restaurante CARO",
+  "legenda_post": "do rascunho ridículo ao site aprovado do Eremita, barbearia e estúdio de tatuagem em Pelotas. 3 versões e 1 lição: 'faz um bonito' não é briefing.\nqual foi o pedido mais vago que você já fez pra IA?",
+  "capa": {
+    "texto": "SITE COM CARA DE CARDÁPIO",
+    "destaque": [
+      "CARDÁPIO"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#webdesign",
+    "#ia",
+    "#claude",
+    "#figma",
+    "#devhumor",
+    "#programador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "A IA FEZ MEU SITE COM CARA DE IA",
+      "ultima_fala": "aí, empolgado, eu pedi pra IA 'faz uma página nova bonita' e"
+    },
+    {
+      "gancho": "MEU RASCUNHO NO FIGMA PARECIA DESENHO DE CRIANÇA",
+      "ultima_fala": "aí o cliente pediu outra página, eu comecei do zero e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "real-202611220215-eremita-do-wireframe-ao-site.json"
+}

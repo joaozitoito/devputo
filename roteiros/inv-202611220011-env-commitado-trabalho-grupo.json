@@ -1,0 +1,209 @@
+{
+  "id": "inv-202611220011-env-commitado-trabalho-grupo",
+  "titulo": "Apaguei o .env, tá tudo certo (não tá)",
+  "tipo": "alivio",
+  "falas": [
+    {
+      "texto": "a chave da IA torrou 900 REAIS, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "meu colega subiu o .env, o arquivo das SENHAS",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "texto"
+      }
+    },
+    {
+      "texto": "todo mundo me olhando. EU sou o cara do git",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "zap_explodindo"
+      }
+    },
+    {
+      "texto": "já tinha apagado. commit removendo env kkk. RESOLVIDO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": ".env",
+        "linhas": [
+          {
+            "texto": "CHAVE_DA_IA=••••••••••••",
+            "tipo": "-"
+          },
+          {
+            "texto": "$ git commit -m \"removendo env kkk\"",
+            "tipo": " "
+          },
+          {
+            "texto": "$ git push",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "apaguei de novo. deixei o projeto privado. NADA, {caralho}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "apagar o .env de novo",
+          "deixar o projeto privado",
+          "rezar"
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "forcei minha versão por cima da deles. QUASE apaguei tudo",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "git push --force",
+        "mensagem": "sobrescrever o trabalho do grupo?",
+        "botoes": [
+          "sim",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "tremida": true
+    },
+    {
+      "texto": "vou vender ovo na feira. ovo não tem histórico",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? vender ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "git é histórico de versões. apagar hoje não apaga ONTEM",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "a chave vazou no PRIMEIRO envio. já era, {merda}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 900,
+        "rotulo": "cobrança da IA",
+        "prefixo": "R$ ",
+        "sufixo": "",
+        "icone": "moeda"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "anota, NÃO repito: revoga a chave e gera outra",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "chave_revogada"
+      }
+    },
+    {
+      "texto": ".env no .gitignore, a lista que o git ignora",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": ".gitignore",
+        "linhas": [
+          {
+            "texto": ".env",
+            "tipo": "+"
+          },
+          {
+            "texto": "$ git rm --cached .env",
+            "tipo": "+"
+          },
+          {
+            "texto": "# .env.example: só os nomes, sem valor",
+            "tipo": " "
+          },
+          {
+            "texto": "CHAVE_DA_IA=",
+            "tipo": "+"
+          },
+          {
+            "texto": "# limpar histórico: opcional, NÃO troca a chave",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "chave nova, gitignore certinho. aí o colega postou print dela no Instagram e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "colega",
+            "texto": "chave nova pra galera ó"
+          },
+          {
+            "de": "colega",
+            "texto": "[print da chave]"
+          },
+          {
+            "de": "eu",
+            "texto": "..."
+          }
+        ]
+      }
+    }
+  ],
+  "checagem_loop": "chave nova, gitignore certinho. aí o colega postou print dela no Instagram e a chave da IA torrou 900 REAIS, {porra}",
+  "legenda_post": "apagar o arquivo não apaga o passado. o git lembra de TUDO.\nqual foi a pior coisa que vazou no trabalho em grupo de vocês?",
+  "capa": {
+    "texto": "A IA COBROU 900 REAIS",
+    "destaque": [
+      "900",
+      "REAIS"
+    ],
+    "expressao": "prantos"
+  },
+  "hashtags": [
+    "#programacao",
+    "#git",
+    "#devhumor",
+    "#trabalhoemgrupo",
+    "#faculdade",
+    "#segurança"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "MEU COLEGA SUBIU AS SENHAS DO GRUPO PRA INTERNET",
+      "ultima_fala": "chave nova, tudo certo. dormi feliz. acordei e"
+    },
+    {
+      "gancho": "a cota da IA ZEROU no meio da apresentação",
+      "ultima_fala": "chave nova, tudo certo. aí chegou segunda e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220011-env-commitado-trabalho-grupo.json"
+}

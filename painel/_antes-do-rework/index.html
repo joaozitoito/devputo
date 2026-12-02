@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>devputo / estúdio</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <img src="/arquivo/public/expressoes/puto.jpg" alt="" class="avatar" onerror="this.remove()">
+      <div>
+        <h1>devputo<span>/estúdio</span></h1>
+        <p class="agora" id="agora">parado</p>
+        <button class="botao" id="cancelar" data-acao="cancelar" hidden>🛑 cancelar</button>
+      </div>
+    </div>
+    <div class="controles">
+      <div class="meta">
+        <span class="rotulo">hoje</span>
+        <strong id="prontos">0</strong><span>/</span>
+        <button class="mini" data-meta="-1" aria-label="diminuir meta">−</button>
+        <strong id="meta">2</strong>
+        <button class="mini" data-meta="1" aria-label="aumentar meta">+</button>
+      </div>
+      <label class="piloto">
+        <input type="checkbox" id="autopiloto">
+        <span class="trilho"><span class="bolinha"></span></span>
+        <span class="rotulo">piloto automático</span>
+      </label>
+      <label class="piloto" title="vídeos de situação inventada vão direto pra agenda. história real e clipe continuam esperando você">
+        <input type="checkbox" id="aprovar-sozinho">
+        <span class="trilho"><span class="bolinha"></span></span>
+        <span class="rotulo">aprovar sozinho</span>
+      </label>
+    </div>
+  </header>
+
+  <section class="comando">
+    <form id="form-comando">
+      <textarea id="texto-comando" rows="2" placeholder="manda: faz um vídeo sobre merge conflict na sexta à noite…"></textarea>
+      <button type="submit" class="botao forte">produzir</button>
+    </form>
+    <div class="atalhos">
+      <button class="botao" data-acao="buscar_pautas">buscar nos commits</button>
+      <button class="botao" data-acao="inventar">inventar 3</button>
+      <button class="botao" data-acao="concorrencia">analisar concorrência</button>
+    </div>
+  </section>
+
+  <nav class="abas">
+    <button class="aba ativa" data-aba="producao">produção</button>
+    <button class="aba" data-aba="agenda">agenda <span class="contador" id="cont-agenda"></span></button>
+    <button class="aba" data-aba="metricas">métricas</button>
+    <button class="aba" data-aba="voz">voz</button>
+    <button class="aba" data-aba="imagens">imagens <span class="contador" id="cont-imagens"></span></button>
+    <button class="aba" data-aba="clipes">clipes</button>
+    <button class="aba" data-aba="concorrencia">concorrência</button>
+    <button class="aba" data-aba="log">log</button>
+  </nav>
+
+  <main>
+    <section class="painel ativo" id="aba-producao">
+      <div class="quadro" id="quadro"></div>
+    </section>
+
+    <section class="painel" id="aba-imagens">
+      <div class="explica">
+        <p>imagens que os roteiros pediram e ainda não existem. pra cada uma:</p>
+        <ol>
+          <li>abra o gemini e anexe a <a id="link-base" href="#" target="_blank">imagem base</a></li>
+          <li>cole o prompt</li>
+          <li>arraste a imagem gerada aqui. o vídeo volta pra produção sozinho</li>
+        </ol>
+      </div>
+      <div id="lista-imagens" class="lista"></div>
+    </section>
+
+    <section class="painel" id="aba-clipes">
+      <div class="explica">
+        <p>clipes em alta pra virar "deixa eu te explicar". o vídeo usa no máximo 2 trechos curtos com crédito; o resto é o devputo explicando.</p>
+        <p class="dica" id="aviso-clipes"></p>
+      </div>
+      <div class="linha-botoes">
+        <button class="botao forte" data-acao="buscar_clipes">caçar clipes em alta</button>
+      </div>
+      <form id="form-clipe" class="form-clipe">
+        <input id="link-clipe" placeholder="ou cole um link (x/twitter, tiktok, twitch, youtube…)">
+        <button class="botao" type="submit">adicionar</button>
+      </form>
+      <div id="lista-clipes" class="lista"></div>
+    </section>
+
+    <section class="painel" id="aba-agenda">
+      <p class="dica">o agendador põe cada vídeo aprovado num horário (tendência primeiro, intercalando com os gerais). agende de uma vez no app de cada rede: o tiktok e o youtube studio agendam até 10 dias à frente, e o instagram pelo meta business suite. marque cada rede e cole o link do post: é por ele que o analista lê as métricas.</p>
+      <details class="pauta-detalhes conectar-insta">
+        <summary>conectar o instagram (colar token)</summary>
+        <div class="kit-textos">
+          <p class="dica">cole cada coisa no seu campo. o estúdio grava no .env e testa na hora. os campos ficam escondidos e nada aparece no log.</p>
+          <label>token (começa com EAA ou IGAA)<input type="password" id="ig-token" autocomplete="off"></label>
+          <label>ID do app (só número, em Configurações do app → Básico)<input id="ig-app-id" autocomplete="off"></label>
+          <label>chave secreta do app (32 caracteres, mesma tela → Mostrar)<input type="password" id="ig-segredo" autocomplete="off"></label>
+          <div class="acoes"><button class="botao forte" id="ig-salvar">salvar e testar</button></div>
+        </div>
+      </details>
+      <details class="pauta-detalhes conectar-insta">
+        <summary>conectar o youtube (login do google)</summary>
+        <div class="kit-textos">
+          <p class="dica">cliente OAuth "app para computador" do google cloud. depois de salvar, o google abre pra você autorizar o canal.</p>
+          <label>ID do cliente (termina em .apps.googleusercontent.com)<input id="yt-id" autocomplete="off"></label>
+          <label>chave secreta do cliente (começa com GOCSPX-)<input type="password" id="yt-segredo" autocomplete="off"></label>
+          <div class="acoes"><button class="botao forte" id="yt-salvar">salvar e entrar com o google</button></div>
+        </div>
+      </details>
+      <div class="linha-botoes"><button class="botao forte" data-acao="instagram_agendar_tudo" title="põe todos os aprovados na agenda. o youtube sobe já agendado no studio; o insta o painel publica na hora (precisa estar aberto)">📅 agendar tudo (insta + youtube)</button><button class="botao" data-acao="instagram_testar">testar instagram</button><button class="botao" data-acao="youtube_testar">testar youtube</button></div>
+      <div class="linha-botoes"><button class="botao" data-acao="youtube_conferir" title="pergunta pro youtube como está cada vídeo que já subiu">🔄 conferir no youtube</button></div>
+      <div id="linha-tempo" class="linha-tempo"></div>
+      <div id="lista-agenda" class="lista-agenda"></div>
+    </section>
+
+    <section class="painel" id="aba-metricas">
+      <div class="duas-colunas">
+        <div class="bloco">
+          <h2>números</h2>
+          <p class="dica" id="aviso-metricas"></p>
+          <div id="tabela-metricas"></div>
+          <div class="linha-botoes"><button class="botao forte" data-acao="analista">atualizar e analisar agora</button></div>
+        </div>
+        <div class="bloco">
+          <h2>o que deu certo e o que não deu</h2>
+          <pre id="aprendizados" class="playbook">o analista começa a tirar conclusões a partir de 3 vídeos com números.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-voz">
+      <div class="duas-colunas">
+        <div class="bloco">
+          <h2>testar a voz</h2>
+          <p class="dica">escreva do jeito que vai no roteiro (com .env, git push, IA...) e ouça como sai.</p>
+          <textarea id="frase-teste" rows="3">meu colega subiu o .env pro GitHub e a IA torrou 900 reais, kkk</textarea>
+          <div class="linha-botoes">
+            <select id="emocao-teste">
+              <option>puto</option><option>surtando</option><option>cansado</option><option>aliviado</option><option>desconfiado</option><option>normal</option>
+            </select>
+            <button class="botao forte" id="ouvir">ouvir</button>
+          </div>
+          <p class="dica" id="falado-teste"></p>
+          <audio id="audio-teste" controls style="width:100%"></audio>
+        </div>
+        <div class="bloco">
+          <h2>dicionário de pronúncia</h2>
+          <p class="dica">uma por linha: <b>palavra = como fala</b>. acento agudo marca a sílaba forte (dóquer, comít). sigla em maiúsculo só vale em maiúsculo (IA ≠ ia). a legenda continua mostrando a palavra original.</p>
+          <textarea id="pronuncia" rows="16"></textarea>
+          <div class="linha-botoes"><button class="botao" id="salvar-pronuncia">salvar</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-concorrencia">
+      <div class="duas-colunas">
+        <div class="bloco">
+          <h2>links que viralizaram</h2>
+          <p class="dica">um por linha. pode ser reels, tiktok ou shorts. depois do link, escreva uma nota se quiser.</p>
+          <textarea id="links" rows="10" placeholder="https://www.tiktok.com/@alguem/video/123  gancho de pergunta, 2M views"></textarea>
+          <div class="linha-botoes">
+            <button class="botao" id="salvar-links">salvar</button>
+            <button class="botao forte" data-acao="concorrencia">analisar agora</button>
+          </div>
+          <p class="dica" id="aviso-youtube"></p>
+        </div>
+        <div class="bloco">
+          <h2>playbook <span class="data" id="playbook-em"></span></h2>
+          <pre id="playbook" class="playbook">ainda não tem playbook. rode a análise da concorrência.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-log">
+      <pre id="log" class="log"></pre>
+    </section>
+  </main>
+
+  <dialog id="player">
+    <video id="video-player" controls playsinline></video>
+    <button class="botao" id="fechar-player">fechar</button>
+  </dialog>
+
+  <div id="aviso" class="aviso" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

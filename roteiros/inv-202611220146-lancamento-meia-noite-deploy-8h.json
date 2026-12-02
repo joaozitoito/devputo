@@ -1,0 +1,186 @@
+{
+  "id": "inv-202611220146-lancamento-meia-noite-deploy-8h",
+  "titulo": "Eu no lançamento à meia-noite, deploy às 8h",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "6H40 no GTA 6, {porra}. TRABALHO às 8h",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "era só UMA horinha depois da meia-noite",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "relogio",
+        "de": "23:59",
+        "ate": "06:40",
+        "rotulo": "quarta pra quinta"
+      }
+    },
+    {
+      "texto": "7h50, zumbi, mandei tudo pro site sem olhar",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "terminal",
+        "linhas": [
+          {
+            "texto": "$ git add .",
+            "tipo": " "
+          },
+          {
+            "texto": "$ git commit -m \"arrumei\"",
+            "tipo": " "
+          },
+          {
+            "texto": "$ git push",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "9h, o chefe: por que o login tá AAAAAAA TESTE?",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "chefe",
+            "texto": "por que o login tá escrito aaaaaaa teste???"
+          }
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "jurei que no meu PC não tinha. culpei o navegador",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "desculpas",
+        "itens": [
+          "no meu pc não tinha",
+          "culpar o navegador"
+        ]
+      }
+    },
+    {
+      "texto": "desfiz a versão ERRADA e derrubei outra tela, {merda}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "vou vender ovo na feira. ovo não tem deploy",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "o culpado: git add ponto. pega TUDO da pasta",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "terminal",
+        "linhas": [
+          {
+            "texto": "$ git add .",
+            "tipo": " "
+          },
+          {
+            "texto": "login.html  (aaaaaaa teste)",
+            "tipo": "+"
+          },
+          {
+            "texto": "rascunho_final_v2.txt",
+            "tipo": "+"
+          },
+          {
+            "texto": "correcao.js",
+            "tipo": "+"
+          }
+        ]
+      },
+      "pausa_antes": 0.5
+    },
+    {
+      "texto": "é fazer a mala no escuro: vai até o controle",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      }
+    },
+    {
+      "texto": "anota: git diff --staged mostra TUDO que vai subir",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "marca": "v",
+        "titulo": "antes de subir",
+        "itens": [
+          "git diff --staged",
+          "git add -p (pedaço por pedaço)",
+          "com sono? não sobe"
+        ]
+      }
+    },
+    {
+      "texto": "com sono, NÃO sobe. jurei isso ontem, abri o GTA e",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "deploy de quinta"
+      }
+    }
+  ],
+  "checagem_loop": "com sono, NÃO sobe. jurei isso ontem, abri o GTA e 6H40 no GTA 6, {porra}. TRABALHO às 8h",
+  "legenda_post": "joguei GTA 6 até 6h40 e fiz o deploy às 7h50. o login do site ficou escrito AAAAAAA TESTE.\ngit diff --staged antes de subir, e com sono não faz deploy.\nqual foi a pior coisa que você já subiu sem olhar?",
+  "capa": {
+    "texto": "GTA ATÉ 6H40, DEPLOY ÀS 8H",
+    "destaque": [
+      "6H40",
+      "8H"
+    ],
+    "expressao": "cansado"
+  },
+  "hashtags": [
+    "#gta6",
+    "#programacao",
+    "#git",
+    "#devhumor",
+    "#programador",
+    "#deploy"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "o LOGIN do site escrito AAAAAAA TESTE",
+      "ultima_fala": "com sono, NÃO sobe. jurei isso, e no outro dia o chefe abriu"
+    },
+    {
+      "gancho": "BAIXEI 212 GB DE GTA E DERRUBEI O SITE",
+      "ultima_fala": "com sono, NÃO sobe. jurei isso, e sexta à noite eu"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220146-lancamento-meia-noite-deploy-8h.json"
+}

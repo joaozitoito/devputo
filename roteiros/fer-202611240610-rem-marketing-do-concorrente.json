@@ -1,0 +1,222 @@
+{
+  "id": "fer-202611240610-rem-marketing-do-concorrente",
+  "titulo": "REM: cola o link e espia o marketing do concorrente",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "3 usuários: eu, minha MÃE e um BOT",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 3,
+        "rotulo": "usuários do meu app",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "caveira"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "enquanto isso, o concorrente PIOR tá em todo anúncio",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "desisto. vou vender OVO, que não precisa de anúncio",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil",
+      "pausa_antes": 0.4
+    },
+    {
+      "texto": "antes, achei esse repo. o README diz:",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "dansugc/reverse-engineer-marketing",
+        "estrelas": 1084,
+        "descricao": "cola o link, vê o marketing da empresa",
+        "linguagem": "TypeScript",
+        "comando": "npx reverse-engineer-marketing linear.app"
+      }
+    },
+    {
+      "texto": "cola o link e ele fuça o lixo PÚBLICO",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "demo",
+        "ferramenta": "REM",
+        "pedido": "descobre por que o concorrente tá em todo anúncio",
+        "fala_claude": "vou rodar o REM no site dele",
+        "passos": [
+          {
+            "tool": "rem.site",
+            "args": "pixels de rastreamento"
+          },
+          {
+            "tool": "rem.sitemap",
+            "args": "páginas de SEO"
+          },
+          {
+            "tool": "rem.wayback",
+            "args": "histórico do site"
+          }
+        ],
+        "resultado": {
+          "tipo": "lista",
+          "titulo": "pistas achadas",
+          "itens": [
+            "pixel da meta escondido no site",
+            "sitemap lotado de páginas de SEO",
+            "site mudou de discurso no wayback"
+          ]
+        }
+      }
+    },
+    {
+      "texto": "o que não acha, ele ADMITE. meu chefe nunca",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "demo",
+        "ferramenta": "REM",
+        "pedido": "e os anúncios e os fundadores?",
+        "fala_claude": "sem chave, não vejo. marquei como desconhecido",
+        "passos": [
+          {
+            "tool": "rem.report",
+            "args": "juntar as evidências"
+          }
+        ],
+        "resultado": {
+          "tipo": "tabela",
+          "titulo": "máquina de marketing do concorrente",
+          "linhas": [
+            [
+              "canal",
+              "evidência"
+            ],
+            [
+              "anúncio pago",
+              "pixel da meta no site"
+            ],
+            [
+              "seo",
+              "sitemap"
+            ],
+            [
+              "posicionamento",
+              "histórico no wayback"
+            ],
+            [
+              "fundadores",
+              "desconhecido"
+            ],
+            [
+              "reddit",
+              "desconhecido"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "texto": "pra ver anúncio? chave PAGA. com que DINHEIRO, {caralho}?",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "barra",
+        "rotulo": "meu saldo pra créditos",
+        "de": 100,
+        "ate": 0
+      },
+      "tremida": true,
+      "pausa_antes": 0.4,
+      "sfx": "erro"
+    },
+    {
+      "texto": "de graça: anúncio que roda há MESES quase sempre funciona",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "de graça, sem ferramenta",
+        "marca": "v",
+        "itens": [
+          "abre a biblioteca de anúncios da meta",
+          "procura o concorrente",
+          "olha os que rodam há meses"
+        ]
+      }
+    },
+    {
+      "texto": "serve pra quem tá lançando. tipo eu, que tenho",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      }
+    }
+  ],
+  "checagem_loop": "serve pra quem tá lançando. tipo eu, que tenho 3 usuários: eu, minha MÃE e um BOT",
+  "legenda_post": "comenta \"OVO\" que eu te mando o passo a passo pra espiar o marketing do concorrente na DM\n3 usuários, e um deles é bot. o concorrente com produto pior tá em todo anúncio. segundo o README, esse repo junta as pistas públicas e admite o que não achou.\nvocê rodaria no site do concorrente ou no seu, pra chorar?",
+  "capa": {
+    "texto": "COMO O CONCORRENTE APARECE EM TUDO?",
+    "destaque": [
+      "APARECE EM TUDO"
+    ],
+    "numero": "3 USUÁRIOS",
+    "versus": [
+      "MEU: 3 USUÁRIOS",
+      "DELE: TODO ANÚNCIO"
+    ],
+    "objeto": "🕵️",
+    "selo": "3 USUÁRIOS",
+    "rodape": "COLA O LINK",
+    "particulas": [
+      "📢",
+      "💸",
+      "🥚",
+      "🔍"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#devhumor",
+    "#saas",
+    "#marketingdigital",
+    "#claudecode",
+    "#github",
+    "#ia"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "o app dele é PIOR e tá em todo anúncio",
+      "ultima_fala": "serve pra quem tá lançando. e eu descobri que"
+    },
+    {
+      "gancho": "abri o site do concorrente 40 VEZES",
+      "ultima_fala": "serve pra quem tá lançando. eu fechei o relatório e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611240610-rem-marketing-do-concorrente.json",
+  "editor_dialogo": [
+    "fala 2: virou 'enquanto isso', pra contrastar com os 3 usuários",
+    "fala 3: 'desisto.' antes do ovo, porque o ovo é reação à fala 2; pausa_antes 0.4",
+    "fala 4: 'antes, achei esse repo', que responde ao 'desisto'; mantém o README como fonte",
+    "fala 6: 'meu chefe nunca' no lugar de 'melhor que meu chefe', mais seco e falado",
+    "fala 7: 'pra ver anúncio?' continua o que a ferramenta não acha",
+    "fala 8: 'de graça:' tira o 'anota' de manual e responde ao 'com que DINHEIRO'",
+    "falas 1, 5 e 9 mantidas: o loop e a explicação já funcionavam",
+    "total: 78 palavras (original 78)"
+  ]
+}

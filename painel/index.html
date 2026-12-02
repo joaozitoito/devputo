@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>devputo / estúdio</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <img src="/arquivo/public/expressoes/puto.jpg" alt="" class="avatar" onerror="this.remove()">
+      <div>
+        <h1>devputo<span>/estúdio</span></h1>
+        <p class="agora" id="agora">parado</p>
+        <button class="botao" id="cancelar" data-acao="cancelar" hidden>🛑 cancelar</button>
+      </div>
+    </div>
+    <div class="controles">
+      <div class="meta">
+        <span class="rotulo">hoje</span>
+        <strong id="prontos">0</strong><span>/</span>
+        <button class="mini" data-meta="-1" aria-label="diminuir meta">−</button>
+        <strong id="meta">2</strong>
+        <button class="mini" data-meta="1" aria-label="aumentar meta">+</button>
+      </div>
+      <label class="piloto">
+        <input type="checkbox" id="autopiloto">
+        <span class="trilho"><span class="bolinha"></span></span>
+        <span class="rotulo">piloto automático</span>
+      </label>
+      <label class="piloto" title="vídeos de situação inventada vão direto pra agenda. história real e clipe continuam esperando você">
+        <input type="checkbox" id="aprovar-sozinho">
+        <span class="trilho"><span class="bolinha"></span></span>
+        <span class="rotulo">aprovar sozinho</span>
+      </label>
+    </div>
+  </header>
+
+  <section class="comando">
+    <form id="form-comando">
+      <textarea id="texto-comando" rows="2" placeholder="manda: faz um vídeo sobre merge conflict na sexta à noite…"></textarea>
+      <button type="submit" class="botao forte">produzir</button>
+    </form>
+    <div class="atalhos">
+      <button class="botao" data-acao="buscar_pautas">buscar nos commits</button>
+      <button class="botao" data-acao="inventar">inventar 3</button>
+        <button class="botao" data-esquete title="animação 3D: dev x Codex x Claude">esquete 3D</button>
+        <button class="botao" data-importar title="manda um mp4 do seu PC pra esteira: crítico, capa, legenda e agenda">importar vídeo</button>
+      <button class="botao" data-acao="garimpar" title="acha ferramentas de IA bombando no GitHub e vira pauta com funil">garimpar IA</button>
+      <button class="botao" data-acao="concorrencia">analisar concorrência</button>
+    </div>
+  </section>
+
+  <nav class="abas">
+    <button class="aba ativa" data-aba="escritorio">🏠 hoje</button>
+    <button class="aba" data-aba="producao">🎬 produção <span class="contador" id="cont-producao"></span></button>
+    <button class="aba" data-aba="agenda">📅 agenda <span class="contador" id="cont-agenda"></span></button>
+    <button class="aba" data-aba="funis">💬 funis</button>
+    <button class="aba" data-aba="metricas">📈 resultados</button>
+    <span class="aba-sep" aria-hidden="true"></span>
+    <button class="aba fina" data-aba="voz">voz</button>
+    <button class="aba fina" data-aba="imagens">imagens <span class="contador" id="cont-imagens"></span></button>
+    <button class="aba fina" data-aba="clipes">clipes</button>
+    <button class="aba fina" data-aba="concorrencia">concorrência</button>
+    <button class="aba fina" data-aba="ajustes">⚙️ conexões</button>
+  </nav>
+
+  <main>
+    <section class="painel ativo" id="aba-escritorio">
+      <div class="escritorio-topo">
+        <div class="meta-barra" id="meta-barra" title="vídeos prontos hoje / meta"></div>
+        <span class="dica" id="status-conexoes"></span>
+      </div>
+      <div class="escritorio">
+        <div class="sala" id="sala"></div>
+        <aside class="lateral">
+          <div class="bloco caixa-voce" id="caixa-voce">
+            <h2 id="titulo-voce">precisa de você</h2>
+            <div id="lista-voce"></div>
+          </div>
+          <div class="bloco">
+            <h2>próximos posts</h2>
+            <div id="proximos"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-producao">
+      <div class="quadro" id="quadro"></div>
+    </section>
+
+    <section class="painel" id="aba-imagens">
+      <div class="explica">
+        <p>imagens que os roteiros pediram e ainda não existem. pra cada uma:</p>
+        <ol>
+          <li>abra o gemini e anexe a <a id="link-base" href="#" target="_blank">imagem base</a></li>
+          <li>cole o prompt</li>
+          <li>arraste a imagem gerada aqui. o vídeo volta pra produção sozinho</li>
+        </ol>
+      </div>
+      <div id="lista-imagens" class="lista"></div>
+    </section>
+
+    <section class="painel" id="aba-clipes">
+      <div class="explica">
+        <p>clipes em alta pra virar "deixa eu te explicar". o vídeo usa no máximo 2 trechos curtos com crédito; o resto é o devputo explicando.</p>
+        <p class="dica" id="aviso-clipes"></p>
+      </div>
+      <div class="linha-botoes">
+        <button class="botao forte" data-acao="buscar_clipes">caçar clipes em alta</button>
+      </div>
+      <form id="form-clipe" class="form-clipe">
+        <input id="link-clipe" placeholder="ou cole um link (x/twitter, tiktok, twitch, youtube…)">
+        <button class="botao" type="submit">adicionar</button>
+      </form>
+      <div id="lista-clipes" class="lista"></div>
+    </section>
+
+    <section class="painel" id="aba-agenda">
+      <p class="dica">o agendador põe cada vídeo aprovado num horário (tendência primeiro, intercalando com os gerais). agende de uma vez no app de cada rede: o tiktok e o youtube studio agendam até 10 dias à frente, e o instagram pelo meta business suite. marque cada rede e cole o link do post: é por ele que o analista lê as métricas.</p>
+      <div class="linha-botoes"><button class="botao forte" data-acao="instagram_agendar_tudo" title="põe todos os aprovados na agenda. o youtube sobe já agendado no studio; o insta o painel publica na hora (precisa estar aberto)">📅 agendar tudo (insta + youtube)</button><button class="botao" data-acao="instagram_testar">testar instagram</button><button class="botao" data-acao="youtube_testar">testar youtube</button></div>
+      <div class="linha-botoes"><button class="botao" data-acao="youtube_conferir" title="pergunta pro youtube como está cada vídeo que já subiu">🔄 conferir no youtube</button></div>
+      <div id="linha-tempo" class="linha-tempo"></div>
+      <div id="lista-agenda" class="lista-agenda"></div>
+    </section>
+
+    <section class="painel" id="aba-metricas">
+      <div class="duas-colunas">
+        <div class="bloco">
+          <h2>números</h2>
+          <p class="dica" id="aviso-metricas"></p>
+          <div id="tabela-metricas"></div>
+          <div class="linha-botoes"><button class="botao forte" data-acao="analista">atualizar e analisar agora</button></div>
+        </div>
+        <div class="bloco">
+          <h2>o que deu certo e o que não deu</h2>
+          <pre id="aprendizados" class="playbook">o analista começa a tirar conclusões a partir de 3 vídeos com números.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-voz">
+      <div class="duas-colunas">
+        <div class="bloco">
+          <h2>motor de voz</h2>
+          <div class="linha-botoes">
+            <select id="motor-voz"><option value="chatterbox">Chatterbox (atual)</option><option value="omnivoice">OmniVoice (mais rápido)</option></select>
+            <span class="dica" id="motor-voz-dica"></span>
+          </div>
+          <hr class="divisor">
+          <h2>testar a voz</h2>
+          <p class="dica">escreva do jeito que vai no roteiro (com .env, git push, IA...) e ouça como sai.</p>
+          <textarea id="frase-teste" rows="3">meu colega subiu o .env pro GitHub e a IA torrou 900 reais, kkk</textarea>
+          <div class="linha-botoes">
+            <select id="emocao-teste">
+              <option>puto</option><option>surtando</option><option>cansado</option><option>aliviado</option><option>desconfiado</option><option>normal</option>
+            </select>
+            <button class="botao forte" id="ouvir">ouvir</button>
+          </div>
+          <p class="dica" id="falado-teste"></p>
+          <audio id="audio-teste" controls style="width:100%"></audio>
+        </div>
+        <div class="bloco">
+          <h2>dicionário de pronúncia</h2>
+          <p class="dica">uma por linha: <b>palavra = como fala</b>. acento agudo marca a sílaba forte (dóquer, comít). sigla em maiúsculo só vale em maiúsculo (IA ≠ ia). a legenda continua mostrando a palavra original.</p>
+          <textarea id="pronuncia" rows="16"></textarea>
+          <div class="linha-botoes"><button class="botao" id="salvar-pronuncia">salvar</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-ajustes">
+      <div class="bloco">
+        <h2>conexões</h2>
+        <p class="dica">configure uma vez. cada conexão mostra se está ok ao lado do nome.</p>
+      <details class="pauta-detalhes conectar-insta">
+        <summary>conectar o instagram (colar token)</summary>
+        <div class="kit-textos">
+          <p class="dica">cole cada coisa no seu campo. o estúdio grava no .env e testa na hora. os campos ficam escondidos e nada aparece no log.</p>
+          <label>token (começa com EAA ou IGAA)<input type="password" id="ig-token" autocomplete="off"></label>
+          <label>ID do app (só número, em Configurações do app → Básico)<input id="ig-app-id" autocomplete="off"></label>
+          <label>chave secreta do app (32 caracteres, mesma tela → Mostrar)<input type="password" id="ig-segredo" autocomplete="off"></label>
+          <div class="acoes"><button class="botao forte" id="ig-salvar">salvar e testar</button></div>
+        </div>
+      </details>
+      <details class="pauta-detalhes conectar-telegram">
+        <summary>gerente no telegram <span id="estado-telegram"></span></summary>
+        <div class="kit-textos">
+          <p class="dica">o gerente te chama no celular quando o estúdio precisa de você (erro, vídeo esperando, agenda vazia, lembrete de agendar) e manda um resumo às 22h. no chat do bot: /status e /resumo.</p>
+          <label>token do bot (do @BotFather)<input type="password" id="tg-token" autocomplete="off"></label>
+          <div class="acoes">
+            <button class="botao forte" id="tg-salvar">salvar</button>
+            <button class="botao" data-acao="telegram_testar">mandar status de teste</button>
+          </div>
+        </div>
+      </details>
+      <details class="pauta-detalhes conectar-insta">
+        <summary>conectar o youtube (login do google)</summary>
+        <div class="kit-textos">
+          <p class="dica">cliente OAuth "app para computador" do google cloud. depois de salvar, o google abre pra você autorizar o canal.</p>
+          <label>ID do cliente (termina em .apps.googleusercontent.com)<input id="yt-id" autocomplete="off"></label>
+          <label>chave secreta do cliente (começa com GOCSPX-)<input type="password" id="yt-segredo" autocomplete="off"></label>
+          <div class="acoes"><button class="botao forte" id="yt-salvar">salvar e entrar com o google</button></div>
+        </div>
+      </details>
+      <details class="pauta-detalhes conectar-insta">
+        <summary>conectar o tiktok (modo rascunho)</summary>
+        <div class="kit-textos">
+          <p class="dica">app em developers.tiktok.com com <b>Login Kit</b> (desktop) e <b>Content Posting API</b>. no Login Kit, cadastre este redirect URI: <code id="tt-volta">http://localhost:4321/tiktok/volta/</code>. no horário, o vídeo cai na caixa de entrada do seu tiktok e a legenda chega no telegram: você só escolhe um som em alta e posta.</p>
+          <label>client key<input id="tt-chave" autocomplete="off"></label>
+          <label>client secret<input type="password" id="tt-segredo" autocomplete="off"></label>
+          <div class="acoes"><button class="botao forte" id="tt-salvar">salvar e entrar com o tiktok</button><button class="botao" data-acao="tiktok_testar">testar tiktok</button></div>
+        </div>
+      </details>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-funis">
+      <div class="bloco">
+        <h2>funis: comenta a palavra → recebe na hora no direct → se responder, ganha a oferta</h2>
+        <div class="linha-botoes">
+          <label class="linha-check"><input type="checkbox" id="funil-pausado"> pausar todos os funis</label>
+          <button class="botao" id="funil-reprocessar" title="olha de novo os comentários dos últimos 7 dias e responde quem ficou sem resposta">reprocessar comentários</button>
+        </div>
+        <div id="funil-tabela"></div>
+      </div>
+      <div class="duas-colunas">
+        <div class="bloco">
+          <h2>textos</h2>
+          <p class="dica">{conteudo} vira o link + texto extra do funil, {nome} vira o @ da pessoa, {link} vira o link da oferta.</p>
+          <label>entrega (primeiro direct, automático)<textarea id="funil-txt-entrega" rows="5"></textarea></label>
+          <label>oferta (vai 1 vez, só pra quem responder o direct)<textarea id="funil-txt-oferta" rows="5"></textarea></label>
+          <label>link da oferta (landing do e-book ou checkout da Cakto). vazio = não oferta nada<input id="funil-oferta-link" placeholder="https://..."></label>
+          <label>reenvio (quem já recebeu e comentou de novo)<textarea id="funil-txt-reenvio" rows="2"></textarea></label>
+          <label>respostas públicas no comentário (uma por linha, sorteia)<textarea id="funil-txt-respostas_publicas" rows="4"></textarea></label>
+          <div class="linha-botoes"><button class="botao forte" id="funil-salvar-textos">salvar textos</button></div>
+        </div>
+        <div class="bloco">
+          <h2>últimos eventos</h2>
+          <ul class="lista-eventos" id="funil-eventos"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel" id="aba-concorrencia">
+      <div class="duas-colunas">
+        <div class="coluna-concorrencia">
+        <div class="bloco">
+          <h2>perfis do nicho no instagram</h2>
+          <p class="dica">os @ dos perfis de humor dev/TI que você quer estudar, um por linha. precisam ser contas profissionais (criador ou empresa); a maioria é. o estúdio puxa os posts, likes, comentários e capas deles pela API oficial.</p>
+          <textarea id="concorrentes-perfis" rows="6" placeholder="@perfil1&#10;@perfil2"></textarea>
+          <label>hashtags do nicho <span class="dica">(até 4)</span><input id="concorrentes-hashtags" placeholder="programador, memesdeprogramacao, devlife"></label>
+          <div class="linha-botoes">
+            <button class="botao" id="salvar-concorrentes">salvar</button>
+            <button class="botao forte" data-acao="concorrencia">analisar agora</button>
+          </div>
+        </div>
+        <div class="bloco">
+          <h2>links que viralizaram</h2>
+          <p class="dica">um por linha. pode ser reels, tiktok ou shorts. depois do link, escreva uma nota se quiser.</p>
+          <textarea id="links" rows="10" placeholder="https://www.tiktok.com/@alguem/video/123  gancho de pergunta, 2M views"></textarea>
+          <div class="linha-botoes">
+            <button class="botao" id="salvar-links">salvar</button>
+            <button class="botao forte" data-acao="concorrencia">analisar agora</button>
+          </div>
+          <p class="dica" id="aviso-youtube"></p>
+        </div>
+        </div>
+        <div class="bloco">
+          <h2>playbook <span class="data" id="playbook-em"></span></h2>
+          <pre id="playbook" class="playbook">ainda não tem playbook. rode a análise da concorrência.</pre>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- gaveta de cada agente (abre clicando na mesa) -->
+  <div class="escurecer" id="escurecer" hidden></div>
+  <aside class="gaveta" id="gaveta" hidden aria-label="gaveta do agente">
+    <header class="gaveta-cabeca">
+      <span id="gaveta-icone"></span>
+      <div><h2 id="gaveta-nome" class="pixel"></h2><p class="dica" id="gaveta-desc"></p></div>
+      <button class="botao" id="fechar-gaveta" aria-label="fechar">✕</button>
+    </header>
+    <div class="gaveta-painel" data-painel="pauteiro">
+      <p class="dica" id="pauteiro-info"></p>
+      <div class="linha-botoes">
+        <button class="botao forte" data-acao="buscar_pautas">buscar nos commits</button>
+        <button class="botao" data-acao="inventar">inventar 3</button>
+        <button class="botao" data-esquete title="animação 3D: dev x Codex x Claude">esquete 3D</button>
+        <button class="botao" data-importar title="manda um mp4 do seu PC pra esteira: crítico, capa, legenda e agenda">importar vídeo</button>
+        <button class="botao" data-acao="garimpar">garimpar IA</button>
+      </div>
+      <p class="dica">ou manda o tema direto na caixa "produzir" lá em cima.</p>
+    </div>
+    <div class="gaveta-painel" data-painel="espiao">
+      <div class="linha-botoes">
+        <button class="botao forte" data-acao="concorrencia">analisar concorrência</button>
+        <button class="botao" data-acao="buscar_clipes">caçar clipes em alta</button>
+      </div>
+      <div class="linha-botoes">
+        <button class="botao" data-aba="concorrencia">ver playbook e links</button>
+        <button class="botao" data-aba="clipes">ver clipes</button>
+      </div>
+    </div>
+    <div class="gaveta-painel" data-painel="roteirista"><div id="roteirista-lista"></div></div>
+    <div class="gaveta-painel" data-painel="dublador">
+      <p class="dica">teste frases e ensine palavras que ele fala errado.</p>
+      <div class="linha-botoes"><button class="botao forte" data-aba="voz">abrir a voz</button></div>
+    </div>
+    <div class="gaveta-painel" data-painel="ilustrador">
+      <p class="dica">quando um roteiro pede uma expressão que ainda não existe, ela aparece em imagens com o prompt pronto pro gemini.</p>
+      <div class="linha-botoes"><button class="botao forte" data-aba="imagens">abrir imagens</button></div>
+    </div>
+    <div class="gaveta-painel" data-painel="editor"><div id="editor-lista"></div></div>
+    <div class="gaveta-painel" data-painel="postador">
+      <p class="dica" id="postador-info"></p>
+      <p>instagram <span id="con-insta" class="chip"></span> · youtube <span id="con-yt" class="chip"></span></p>
+      <div class="linha-botoes">
+        <button class="botao forte" data-acao="espalhar_hoje" title="distribui os aprovados que ainda não saíram no insta por igual no resto de hoje">espalhar no resto de hoje</button>
+        <button class="botao" data-acao="youtube_conferir">conferir no youtube</button>
+        <button class="botao" data-aba="agenda">abrir a agenda</button>
+      </div>
+      <div id="postador-fila"></div>
+    </div>
+    <div class="gaveta-painel" data-painel="critico">
+      <p class="dica" id="critico-info"></p>
+      <div id="critico-lista"></div>
+    </div>
+    <div class="gaveta-painel" data-painel="gerente">
+      <p>telegram <span id="con-tg" class="chip"></span></p>
+      <p class="dica">te chama quando tem erro, vídeo esperando ou agenda vazia, e manda um resumo às 22h. no chat do bot, /ajuda lista os comandos.</p>
+      <details class="pauta-detalhes conectar-telegram">
+        <summary>trocar o token do bot</summary>
+        <div class="kit-textos">
+          <label>token do bot (do @BotFather)<input type="password" id="tg-token-gaveta" autocomplete="off"></label>
+          <div class="acoes"><button class="botao forte" id="tg-salvar-gaveta">salvar</button></div>
+        </div>
+      </details>
+      <div class="linha-botoes"><button class="botao" data-acao="telegram_testar">mandar status de teste</button></div>
+    </div>
+    <div class="gaveta-painel" data-painel="analista">
+      <p class="dica" id="analista-info"></p>
+      <div class="linha-botoes">
+        <button class="botao forte" data-acao="analista">ler os números agora</button>
+        <button class="botao" data-aba="metricas">ver métricas</button>
+      </div>
+      <div id="analista-regras"></div>
+      <pre class="playbook" id="analista-aprendizados"></pre>
+    </div>
+  </aside>
+
+  <!-- rádio: o log, embaixo -->
+  <section class="radio" id="radio">
+    <button class="radio-barra" id="radio-barra" aria-expanded="false"><span>📻 rádio do estúdio</span><span id="radio-seta">▲ abrir</span></button>
+    <pre id="log" class="log"></pre>
+  </section>
+
+  <dialog id="player">
+    <video id="video-player" controls playsinline></video>
+    <button class="botao" id="fechar-player">fechar</button>
+  </dialog>
+
+  <!-- refazer: aplica a crítica e/ou as suas instruções antes de renderizar -->
+  <dialog id="refazer" class="refazer">
+    <h2 id="refazer-titulo">renderizar de novo</h2>
+    <p class="dica" id="refazer-explica"></p>
+    <div id="refazer-critica"></div>
+    <label class="linha-check"><input type="checkbox" id="refazer-aplicar" checked> aplicar o que o crítico apontou</label>
+    <label>instruções pro novo render <span class="dica">(opcional)</span>
+      <textarea id="refazer-instrucoes" rows="4" placeholder="ex.: troca o gancho por algo sobre o estágio; tira a fala 4; deixa ele mais puto no final"></textarea>
+    </label>
+    <div class="linha-botoes">
+      <button class="botao forte" id="refazer-ok">refazer</button>
+      <button class="botao" id="refazer-cancelar">cancelar</button>
+    </div>
+  </dialog>
+
+  <!-- importar: um mp4 feito fora entra na esteira (crítico, capa, legenda, agenda) -->
+  <dialog id="importar" class="refazer">
+    <h2>importar vídeo</h2>
+    <p class="dica">o vídeo entra em "pra aprovar": o Claude escreve legenda, hashtags e texto da capa, o thumbmaker faz a capa e o crítico assiste. depois é só aprovar que ele vai pra agenda.</p>
+    <label>vídeo (mp4)<input type="file" id="importar-arquivo" accept="video/mp4"></label>
+    <label>título <span class="dica">(opcional)</span><input id="importar-titulo" placeholder="ex.: dev manda o Codex pro caralho"></label>
+    <label>o que acontece no vídeo <span class="dica">(opcional, ajuda a legenda e o crítico)</span>
+      <textarea id="importar-descricao" rows="3" placeholder="ex.: esquete 3D: o Codex faz uma ponte de papelão que cai, o Claude pergunta tudo e faz uma ponte linda, o dev chuta o Codex no final"></textarea>
+    </label>
+    <div class="linha-botoes">
+      <button class="botao forte" id="importar-ok">importar</button>
+      <button class="botao" id="importar-cancelar">cancelar</button>
+    </div>
+  </dialog>
+
+  <div id="aviso" class="aviso" role="status"></div>
+  <script src="/app.js"></script>
+  <script src="/escritorio.js"></script>
+</body>
+</html>

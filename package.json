@@ -1,0 +1,32 @@
+{
+  "name": "devputo-estudio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Estúdio automático do devputo: lê os repositórios, escreve o roteiro, narra com TTS e renderiza o vídeo vertical.",
+  "scripts": {
+    "pautas": "node estudio/ler-repos.mjs",
+    "inventar": "node estudio/inventar.mjs",
+    "roteiro": "node estudio/roteiro.mjs",
+    "imagem": "node estudio/imagens.mjs",
+    "video": "node estudio/video.mjs",
+    "concorrencia": "node estudio/concorrencia.mjs",
+    "clipes": "node estudio/clipes.mjs",
+    "painel": "node estudio/servidor.mjs",
+    "studio": "remotion studio remotion/index.jsx",
+    "analista": "node estudio/analista.mjs",
+    "capa": "node estudio/capa.mjs",
+    "garimpo": "node estudio/garimpo.mjs",
+    "critico": "node estudio/critico.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "@remotion/three": "^4.0.545",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "three": "^0.187.0"
+  }
+}

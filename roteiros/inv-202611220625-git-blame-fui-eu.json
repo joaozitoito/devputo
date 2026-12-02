@@ -1,0 +1,190 @@
+{
+  "id": "inv-202611220625-git-blame-fui-eu",
+  "titulo": "Xinguei o autor do código. Era eu",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "XINGUEI O AUTOR DO CÓDIGO. ERA EU",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "abri um projeto velho pra arrumar UM botão",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 300,
+        "rotulo": "linhas numa função só",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "caveira"
+      }
+    },
+    {
+      "texto": "função fazCoisa2. variáveis x, xx e xxFinal. QUE ÓDIO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "projeto-da-faculdade/app.js",
+        "linhas": [
+          {
+            "texto": "function fazCoisa2(x) {",
+            "tipo": " "
+          },
+          {
+            "texto": "  // não mexe",
+            "tipo": " "
+          },
+          {
+            "texto": "  let xx = x * 0.9",
+            "tipo": " "
+          },
+          {
+            "texto": "  let xxFinal = xx + (xx > 50 ? 7 : 0)",
+            "tipo": " "
+          },
+          {
+            "texto": "  // ... mais 296 linhas",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "comentário: não mexe. NÃO MEXE O QUÊ, {caralho}?",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "perguntei pra IA. ela inventou o que o código faz",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "ler tudo",
+          "perguntar pra IA",
+          "mexer mesmo assim",
+          "ler o readme"
+        ]
+      }
+    },
+    {
+      "texto": "mexi assim mesmo. o botão funcionou e OUTRA tela quebrou, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "erro",
+        "mensagem": "tela de login quebrou",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 4
+      },
+      "tremida": true
+    },
+    {
+      "texto": "o README, manual do projeto, dizia: projeto da faculdade",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      }
+    },
+    {
+      "texto": "rodei o git blame, que dedura quem escreveu cada linha",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "autor: você mesmo"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "era eu. um ano atrás, três da manhã. vou vender OVO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "anota aí: código sem contexto é pote sem etiqueta",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "texto"
+      }
+    },
+    {
+      "texto": "nome que diz o que é, função pequena, comenta o PORQUÊ",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "marca": "v",
+        "titulo": "pro você do futuro",
+        "itens": [
+          "precoComDesconto, não xx",
+          "uma função, uma tarefa",
+          "comentar o porquê",
+          "git log -p no arquivo"
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "escrevi tudo bonitinho, voltei um ano depois e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    }
+  ],
+  "checagem_loop": "escrevi tudo bonitinho, voltei um ano depois e XINGUEI O AUTOR DO CÓDIGO. ERA EU",
+  "legenda_post": "passei 5 minutos xingando o autor dessa função. o git blame me entregou: era eu, às 3 da manhã.\ncomenta o porquê, não o quê. e escreve mensagem de commit decente, que o você do futuro vai ler.\nqual o pior nome de variável que você já achou no SEU código?",
+  "capa": {
+    "texto": "XINGUEI O AUTOR. ERA EU",
+    "destaque": [
+      "ERA",
+      "EU"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#devhumor",
+    "#git",
+    "#cleancode",
+    "#vidadeprogramador",
+    "#ads"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "QUEM ESCREVEU ESSA {BOSTA}? FUI EU",
+      "ultima_fala": "escrevi tudo bonitinho, abri um ano depois e pensei"
+    },
+    {
+      "gancho": "UMA FUNÇÃO DE 300 LINHAS CHAMADA fazCoisa2",
+      "ultima_fala": "jurei que nunca mais, abri outro projeto meu e achei"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220625-git-blame-fui-eu.json"
+}

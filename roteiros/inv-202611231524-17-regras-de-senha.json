@@ -1,0 +1,145 @@
+{
+  "id": "inv-202611231524-17-regras-de-senha",
+  "titulo": "Fiz 17 regras de senha. Nem eu entro",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "o cliente me ligou SEIS VEZES. SEIS.",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "zap_explodindo"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "freela de 150 reais. fiz 17 regras de senha.",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 17,
+        "rotulo": "regras de senha",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "alerta"
+      }
+    },
+    {
+      "texto": "tem que ter NÚMERO PRIMO. e proibido colar.",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "senha inválida",
+        "mensagem": "a senha deve conter um número primo",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "tremida": true,
+      "sfx": "erro"
+    },
+    {
+      "texto": "áudio de 4 minutos. post-it no monitor. NADA.",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "áudio de 4 minutos",
+          "post-it no monitor",
+          "e-mail que cai no spam",
+          "tirar uma regra por dia"
+        ]
+      }
+    },
+    {
+      "texto": "aí nem EU entro no meu painel, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "conta bloqueada por 24h"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "vou vender ovo. a única senha é bom dia",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "17 fechaduras na porta. a chave fica no tapete.",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      },
+      "pausa_antes": 0.5
+    },
+    {
+      "texto": "anota: senha LONGA, deixa colar, bloqueia 123456.",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "senha que presta",
+        "marca": "v",
+        "itens": [
+          "frase longa",
+          "deixa colar",
+          "sem troca forçada",
+          "bloqueia 123456",
+          "gerenciador + 2 etapas"
+        ]
+      }
+    },
+    {
+      "texto": "pronto. aí criei só mais uma regrinha e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      }
+    }
+  ],
+  "checagem_loop": "pronto. aí criei só mais uma regrinha e o cliente me ligou SEIS VEZES. SEIS.",
+  "legenda_post": "17 regras de senha por 150 reais e o único trancado do lado de fora fui eu. senha boa é LONGA (uma frase com várias palavras), deixa colar, não força trocar toda semana e barra as senhas óbvias tipo 123456. e você: usa gerenciador de senhas e ativa a verificação em duas etapas. qual foi a regra de senha mais absurda que te pediram?",
+  "capa": {
+    "texto": "17 REGRAS DE SENHA. NEM EU ENTRO",
+    "destaque": [
+      "17",
+      "NEM EU"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#devhumor",
+    "#seguranca",
+    "#senha",
+    "#freela",
+    "#vidadeprogramador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "17 REGRAS DE SENHA. NEM EU ENTRO",
+      "ultima_fala": "pronto. arrumei tudo, e pra parecer profissional criei"
+    },
+    {
+      "gancho": "MINHA SENHA PRECISA TER NÚMERO PRIMO",
+      "ultima_fala": "pronto. aí o cliente pediu mais segurança e agora"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611231524-17-regras-de-senha.json"
+}

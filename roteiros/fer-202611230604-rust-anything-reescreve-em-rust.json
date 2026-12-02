@@ -1,0 +1,144 @@
+{
+  "id": "fer-202611230604-rust-anything-reescreve-em-rust",
+  "titulo": "O dev novo quer reescrever tudo em Rust",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "o dev novo quer reescrever em RUST, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "última reescrita: seis meses, TRÊS coisas quebradas",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "erro",
+        "mensagem": "funcionalidade que ninguém sabia que existia parou",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "sfx": "erro"
+    },
+    {
+      "texto": "aí me mandaram esse repo: 8.152 estrelas",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "erkamyaman/rust-anything",
+        "estrelas": 8152,
+        "descricao": "reescreve em Rust e prova que ficou igual",
+        "linguagem": "Rust",
+        "comando": null
+      }
+    },
+    {
+      "texto": "promete filmar o app antes da reforma, cômodo por cômodo",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "o que promete",
+        "itens": [
+          "gravar o original",
+          "portar um pedaço",
+          "conferir com a gravação"
+        ],
+        "marca": "v"
+      }
+    },
+    {
+      "texto": "mas o Rust quem escreve é VOCÊ",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true,
+      "pausa_antes": 0.4
+    },
+    {
+      "texto": "e o que ninguém filmou quebra CALADO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "barra",
+        "rotulo": "água quente do chuveiro",
+        "de": 100,
+        "ate": 0
+      }
+    },
+    {
+      "texto": "vou virar motorista de aplicativo. carro não COMPILA",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? motorista de aplicativo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "serve pra UM pedaço lento. dica: grava antes e mede",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "antes de reescrever",
+        "itens": [
+          "testar com entrada real",
+          "string vazia e emoji",
+          "medir onde tá lento"
+        ],
+        "marca": "v"
+      }
+    },
+    {
+      "texto": "às vezes o lento é o banco. falei isso na daily e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      }
+    }
+  ],
+  "checagem_loop": "às vezes o lento é o banco. falei isso na daily e o dev novo quer reescrever em RUST, {porra}",
+  "legenda_post": "comenta \"CORRIDA\" que eu te mando por onde começar no rust-anything na DM\nele grava o que teu app faz e confere cada pedaço reescrito. o Rust continua sendo problema teu.\nvocê reescreveria em Rust ou ia medir primeiro?",
+  "capa": {
+    "texto": "REESCREVEU EM RUST, QUEBROU 3",
+    "destaque": [
+      "RUST",
+      "3"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#rust",
+    "#programacao",
+    "#devhumor",
+    "#github",
+    "#ia"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "SEIS MESES REESCREVENDO E QUEBROU TRÊS COISAS",
+      "ultima_fala": "às vezes o lento é o banco. e da última vez foram"
+    },
+    {
+      "gancho": "alguém falou RUST na daily e eu suei",
+      "ultima_fala": "às vezes o lento é o banco. aí amanhã"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611230604-rust-anything-reescreve-em-rust.json"
+}

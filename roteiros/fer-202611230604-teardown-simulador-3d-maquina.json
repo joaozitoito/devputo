@@ -1,0 +1,150 @@
+{
+  "id": "fer-202611230604-teardown-simulador-3d-maquina",
+  "titulo": "14 abas e zero ideia de motor (teardown)",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "14 ABAS ABERTAS, ZERO ideia de motor, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "três vídeos épicos. vou abrir barraca de PASTEL",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? barraca de pastel"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "pedi pra IA. ela mandou 47 parágrafos. QUE ÓDIO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "conversa",
+        "nome_ia": "Claude",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "me explica como funciona um motor"
+          },
+          {
+            "de": "ia",
+            "texto": "claro! vamos por partes. parte 1 de 47..."
+          },
+          {
+            "de": "eu",
+            "texto": "eu pedi um motor, não um livro"
+          }
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "aí me mandaram esse repo. 4.042 estrelas",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "repo",
+        "repo": "elvarofficial/teardown",
+        "estrelas": 4042,
+        "descricao": "skill do Claude Code que vira qualquer máquina num simulador 3D desmontável",
+        "linguagem": "JavaScript",
+        "comando": "npx skills add elvarofficial/teardown -g -a claude-code"
+      },
+      "pausa_antes": 0.5
+    },
+    {
+      "texto": "promete motor 3D desmontável, tipo livrinho infantil que mexe",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "sprite",
+        "icone": "fogo",
+        "texto": "motor 3d que desmonta"
+      }
+    },
+    {
+      "texto": "'números reais'? DE ONDE? confere antes de ensinar",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "e precisa de Claude Code e Node 20. CLARO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "requisitos",
+        "mensagem": "precisa de claude code e node 20+",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 2
+      }
+    },
+    {
+      "texto": "dica: desmonta por FUNÇÃO. o que entra, sai, transforma",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "entender qualquer coisa",
+        "marca": "v",
+        "itens": [
+          "o que entra",
+          "o que sai",
+          "o que muda no meio"
+        ]
+      }
+    },
+    {
+      "texto": "aí o sobrinho perguntou da MOTO. sabe quantas abas eu abri?",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      }
+    }
+  ],
+  "checagem_loop": "aí o sobrinho perguntou da MOTO. sabe quantas abas eu abri? 14 ABAS ABERTAS, ZERO ideia de motor, {porra}",
+  "legenda_post": "comenta \"PASTEL\" que eu te mando o passo a passo pra instalar o simulador de motor na DM.\n4.042 estrelas pra me explicar um motor que 47 parágrafos não explicaram. confere os números antes de ensinar alguém, hein.\nqual máquina você nunca entendeu como funciona?",
+  "capa": {
+    "texto": "14 ABAS, ZERO MOTOR",
+    "destaque": [
+      "14",
+      "ZERO"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#claudecode",
+    "#ia",
+    "#devhumor",
+    "#threejs",
+    "#github"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "A IA ME MANDOU 47 PARÁGRAFOS SOBRE MOTOR",
+      "ultima_fala": "aí o sobrinho perguntou da moto e"
+    },
+    {
+      "gancho": "O SOBRINHO PERGUNTOU DO MOTOR. EU TRAVEI",
+      "ultima_fala": "aprendi o motor, fui dormir tranquilo e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611230604-teardown-simulador-3d-maquina.json"
+}

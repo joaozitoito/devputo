@@ -1,0 +1,155 @@
+{
+  "id": "fer-202611230604-unslop-ui-cara-de-ia",
+  "titulo": "unslop: dashboard com cara de IA",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "cliente olhou e cuspiu: CARA DE IA, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "pedi pra IA deixar bonito. veio MAIS roxo",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "conversa",
+        "nome_ia": "IA",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "deixa o dashboard bonito"
+          },
+          {
+            "de": "ia",
+            "texto": "claro! adicionei gradiente roxo e brilho ✨🚀"
+          },
+          {
+            "de": "eu",
+            "texto": "tira o roxo"
+          },
+          {
+            "de": "ia",
+            "texto": "pronto! agora é roxo mais escuro ✨"
+          }
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "chega, {caralho}. vou virar PEDREIRO. parede não tem gradiente",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "cansado"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "aí me mandaram esse repo",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "repo",
+        "repo": "heydamir/unslop",
+        "estrelas": 20405,
+        "descricao": "skill que tira a cara de IA da sua interface",
+        "linguagem": "JavaScript",
+        "comando": "claude plugin install unslop --marketplace heydamir/unslop"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "promete arrancar a fita de led roxa da tela",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "o que ele caça",
+        "itens": [
+          "gradiente roxo",
+          "brilho em tudo",
+          "emoji no botão",
+          "título gritando"
+        ]
+      }
+    },
+    {
+      "texto": "remédio pra IA é OUTRA IA? {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "e só roda com Claude Code, Codex ou Antigravity",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "requisito",
+        "mensagem": "precisa de um agente de código rodando",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      }
+    },
+    {
+      "texto": "serve pra dev solo. marca séria? DESIGNER. com que dinheiro?",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "pedi pra IA consertar, mandei de novo e o",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "barra",
+        "rotulo": "paciência do cliente",
+        "de": 100,
+        "ate": 3
+      }
+    }
+  ],
+  "checagem_loop": "pedi pra IA consertar, mandei de novo e o cliente olhou e cuspiu: CARA DE IA, {porra}",
+  "legenda_post": "comenta \"TIJOLO\" que eu te mando o passo a passo pra instalar o unslop na DM.\nque a cura pra tela com cara de IA seja outra IA eu acho muito engraçado.\ne aí, o seu projeto também tem gradiente roxo escondido?",
+  "capa": {
+    "texto": "MEU DASHBOARD TEM CARA DE IA",
+    "destaque": [
+      "CARA",
+      "IA"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#claudecode",
+    "#vibecoding",
+    "#webdesign",
+    "#devhumor",
+    "#ia"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "VINTE MIL ESTRELAS pra tirar o roxo da tela",
+      "ultima_fala": "fui procurar uma solução no github e achei"
+    },
+    {
+      "gancho": "a IA botou EMOJI até no botão de sair",
+      "ultima_fala": "pedi pra IA consertar, abri a tela e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "fer-202611230604-unslop-ui-cara-de-ia.json"
+}

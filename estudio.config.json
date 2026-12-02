@@ -1,0 +1,155 @@
+{
+  "repos": [
+    {
+      "nome": "Nutcracker Simulator",
+      "caminho": "C:/Users/joao/Desktop/nutcracker-simulator",
+      "tipo": "roblox",
+      "pode_mostrar_codigo": true
+    },
+    {
+      "nome": "MeuSaldo (front)",
+      "caminho": "C:/Users/SEU_USUARIO/projetos/controle_financeiro",
+      "tipo": "web",
+      "pode_mostrar_codigo": true
+    }
+  ],
+  "dias": 14,
+  "max_pautas": 5,
+  "meta_diaria": 5,
+  "painel": {
+    "porta": 4321,
+    "acesso_pela_rede_local": false
+  },
+  "concorrencia": {
+    "canais_youtube": [],
+    "buscas": [
+      "programação humor",
+      "programador meme",
+      "bug programação",
+      "roblox studio dev"
+    ],
+    "dias_busca": 30,
+    "regiao": "BR",
+    "analisar_top": 15,
+    "duracao_maxima_s": 180,
+    "atualizar_a_cada_dias": 7,
+    "instagram": [
+      "clubedasskills",
+      "eudavicezar_",
+      "imersaoexponencia",
+      "brunoplayhard",
+      "vitor.menoli"
+    ],
+    "hashtags_instagram": [
+      "programador",
+      "memesdeprogramacao",
+      "devlife",
+      "programacao"
+    ]
+  },
+  "clipes": {
+    "jogos_twitch": [
+      "Grand Theft Auto VI",
+      "Roblox",
+      "Minecraft"
+    ],
+    "buscas_youtube": [
+      "GTA 6",
+      "GTA 6 bug",
+      "programação"
+    ],
+    "em_alta_jogos_br": true,
+    "horas": 48,
+    "idioma": "pt",
+    "max_trechos": 2,
+    "max_segundos_trecho": 6
+  },
+  "fundos": {
+    "usar": "sem_gravacao"
+  },
+  "python": "C:/Users/joao/AppData/Local/Programs/Python/Python312/python.exe",
+  "voz": "pt-BR-AntonioNeural",
+  "velocidade": "+8%",
+  "voz_motor": "edge",
+  "voz_gemini": "Fenrir",
+  "modelo_tts": "gemini-2.5-flash-preview-tts",
+  "modelo_claude": "claude-sonnet-5-5",
+  "modelo_imagem": "gemini-3.1-flash-image",
+  "imagem_base": "puto",
+  "expressoes_novas": false,
+  "qualidade_crf": 26,
+  "postagem": {
+    "horarios": [
+      "08:00",
+      "11:00",
+      "15:00",
+      "18:00",
+      "21:00"
+    ],
+    "plataformas": [
+      "instagram",
+      "youtube"
+    ],
+    "plataformas_inativas": [
+      "tiktok"
+    ]
+  },
+  "marca_dagua": {
+    "usar": true,
+    "texto": "@devputo"
+  },
+  "garimpo": {
+    "usar": true,
+    "por_rodada": 2,
+    "dias": 45,
+    "buscas": [
+      "mcp server",
+      "claude code",
+      "claude skills",
+      "ai coding agent",
+      "cursor rules",
+      "llm cli",
+      "ai agent framework"
+    ]
+  },
+  "critico": {
+    "usar": true,
+    "nota_minima": 7
+  },
+  "duracao": {
+    "modo": "testar"
+  },
+  "esquete": {
+    "a_cada": 2,
+    "gl": "angle",
+    "concorrencia": 2,
+    "voz": "chatterbox"
+  },
+  "funil_padrao": {
+    "palavra": "KIT",
+    "chamada": "SEGUE PRA MAIS SOFRIMENTO DE DEV",
+    "legenda": "💬 comenta KIT que eu te mando o kit grátis de vibecoder (skills pra codar com IA)",
+    "texto_extra": "kit vibecoder grátis 🐙 2 skills pro Claude Code (tela sem cara de IA + economizar token), template de CLAUDE.md/AGENTS.md e os garimpos dos vídeos. no link, clica em Code → Download ZIP e segue o README.",
+    "link": "https://github.com/joaozitoito/kit-skills",
+    "prompt_antigo": "🧠 o prompt que faz a IA trabalhar igual o Claude da ponte (pergunta antes, faz depois):\n\n\"Antes de escrever qualquer código, me faça até 5 perguntas sobre o que você precisa saber pra fazer isso direito: o objetivo, quem vai usar, os limites (tempo, dinheiro, tecnologia), os casos de erro e o que conta como 'pronto'. Só comece depois das minhas respostas. Aí me mostre o plano em tópicos e espere eu aprovar antes do código.\"\n\ncola isso no começo da conversa e vê a diferença.",
+    "palavras_antigas": [
+      "PROMPT"
+    ]
+  },
+  "edicao": {
+    "modo": "diretor"
+  },
+  "funil_textos": {
+    "respostas_publicas": [
+      "mandei na DM, olha nas solicitações 👀",
+      "tá na tua DM, confere as solicitações",
+      "enviado. se não achar, olha em solicitações",
+      "chegou no direct, confere 👊",
+      "olha a DM (ou as solicitações) 📩"
+    ]
+  },
+  "motor_voz": "omnivoice",
+  "funil_oferta": {
+    "link": ""
+  }
+}

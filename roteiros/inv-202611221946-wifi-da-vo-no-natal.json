@@ -1,0 +1,185 @@
+{
+  "id": "inv-202611221946-wifi-da-vo-no-natal",
+  "titulo": "Sou de TI, então conserto o Wi-Fi da vó",
+  "tipo": "alivio",
+  "falas": [
+    {
+      "texto": "40 MINUTOS atrás do roteador, FAMÍLIA INTEIRA assistindo",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "a TV velha da vó não achava o Wi-Fi",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "redes wi-fi",
+        "mensagem": "nenhuma rede encontrada",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      }
+    },
+    {
+      "texto": "religuei o roteador TRÊS vezes. a família contando junto",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "barra",
+        "rotulo": "reputação familiar",
+        "de": 100,
+        "ate": 35
+      }
+    },
+    {
+      "texto": "troquei a senha. caiu o celular de TODO MUNDO, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "zap_explodindo"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "a senha do roteador era admin admin. sem comentários",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "religar 3x",
+          "trocar senha",
+          "admin/admin",
+          "mudar dns da tv"
+        ]
+      }
+    },
+    {
+      "texto": "me prometeram DÓLAR, ganhei vexame na ceia. vou vender ovo",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "pedi socorro pra IA escondido no banheiro",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "tv velha não acha o wifi. me salva"
+          },
+          {
+            "de": "ia",
+            "texto": "o 2,4 ghz do roteador tá ligado?"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "o roteador NOVO só ligava o 5 GHz",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "roteador",
+        "mensagem": "banda 2,4 ghz: desativada",
+        "botoes": [
+          "ok"
+        ],
+        "repetir": 1
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "é rádio AM procurando estação FM. NUNCA vai achar",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      }
+    },
+    {
+      "texto": "anota: aparelho velho só pega 2,4. LIGA essa banda",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "roteador/config",
+        "linhas": [
+          {
+            "texto": "rede: CasaVo",
+            "tipo": " "
+          },
+          {
+            "texto": "banda_5ghz: ligada",
+            "tipo": " "
+          },
+          {
+            "texto": "banda_2.4ghz: desligada",
+            "tipo": "-"
+          },
+          {
+            "texto": "banda_2.4ghz: ligada",
+            "tipo": "+"
+          },
+          {
+            "texto": "nome_2.4ghz: CasaVo-2.4",
+            "tipo": "+"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "aí a tia trouxe a impressora de 2009 e adivinha quanto tempo eu fiquei",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "texto"
+      }
+    }
+  ],
+  "checagem_loop": "aí a tia trouxe a impressora de 2009 e adivinha quanto tempo eu fiquei 40 MINUTOS atrás do roteador, FAMÍLIA INTEIRA assistindo",
+  "legenda_post": "fama de hacker na família, derrota pra uma TV de 2014.\nTV, impressora e lâmpada antiga quase sempre só pegam 2,4 GHz. confere se essa banda tá ligada no roteador.\nqual aparelho da sua família te humilhou nas festas?",
+  "capa": {
+    "texto": "40 MINUTOS VS TV DA VÓ",
+    "destaque": [
+      "40",
+      "MINUTOS"
+    ],
+    "expressao": "prantos"
+  },
+  "hashtags": [
+    "#programacao",
+    "#wifi",
+    "#natal",
+    "#vidadeprogramador",
+    "#ti",
+    "#humordev"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "A FAMÍLIA CONTOU 3, 2, 1. NADA",
+      "ultima_fala": "aí a tia trouxe a impressora de 2009 e"
+    },
+    {
+      "gancho": "DERRUBEI O WI-FI DA CEIA INTEIRA",
+      "ultima_fala": "liguei o 2,4, fui comer o peru frio e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611221946-wifi-da-vo-no-natal.json"
+}

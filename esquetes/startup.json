@@ -1,0 +1,148 @@
+{
+ "titulo": "Como NÃO se constrói uma startup",
+ "referencia": "@eudavicezar_ (como se constrói uma startup)",
+ "cenario": "floresta",
+ "obra": "STARTUP",
+ "legenda_post": "6 meses codando um app que ninguém pediu. Quem nunca? Tu largaria o emprego por uma startup?",
+ "hashtags": [
+  "startup",
+  "programacao",
+  "dev",
+  "ia",
+  "empreendedorismo",
+  "mvp"
+ ],
+ "falas": [
+  {
+   "quem": "dev",
+   "texto": "Codex, tive uma ideia genial. Faz o app pra mim.",
+   "camera": "geral",
+   "pose": "apontar",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "IDEIA GENIAL",
+   "numero": null
+  },
+  {
+   "quem": "codex",
+   "texto": "FEITO! Modo escuro, chat, IA e delivery!",
+   "camera": "obra",
+   "pose": "parado",
+   "evento": "obra_codex",
+   "pausa_antes": 0,
+   "etiqueta": "JÁ SAI PROGRAMANDO",
+   "numero": null
+  },
+  {
+   "quem": "dev",
+   "texto": "...e quem pediu isso tudo?",
+   "camera": "close_dev",
+   "pose": "apontar",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "codex",
+   "texto": "Ninguém! Mas tá pronto!",
+   "camera": "close_codex",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": "0 USUÁRIOS"
+  },
+  {
+   "quem": "dev",
+   "texto": "SEIS MESES de código pra NINGUÉM, porra.",
+   "camera": "obra",
+   "pose": "facepalm",
+   "evento": "obra_cai",
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": "6 MESES"
+  },
+  {
+   "quem": "dev",
+   "texto": "Claude, me salva.",
+   "camera": "close_dev",
+   "pose": "surtar",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "claude",
+   "texto": "Antes de codar: fala com vinte pessoas que têm o problema.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "VALIDAÇÃO",
+   "numero": "20"
+  },
+  {
+   "quem": "claude",
+   "texto": "Aí faz só o mínimo que resolve a dor.",
+   "camera": "obra",
+   "pose": "parado",
+   "evento": "obra_claude",
+   "pausa_antes": 0,
+   "etiqueta": "MVP",
+   "numero": null
+  },
+  {
+   "quem": "claude",
+   "texto": "Mede quanto custa trazer cada cliente.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "CAC",
+   "numero": "R$ 50"
+  },
+  {
+   "quem": "claude",
+   "texto": "E quantos cancelam no primeiro mês.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "CHURN",
+   "numero": "30%"
+  },
+  {
+   "quem": "dev",
+   "texto": "Tá, e quando eu fico rico?",
+   "camera": "close_dev",
+   "pose": "apontar",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "claude",
+   "texto": "Quando eles indicam pros amigos sem tu pedir.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "PRODUCT-MARKET FIT",
+   "numero": null
+  },
+  {
+   "quem": "dev",
+   "texto": "...eu só queria um app com modo escuro, caralho.",
+   "camera": "close_dev",
+   "pose": "facepalm",
+   "evento": null,
+   "pausa_antes": 0.6,
+   "etiqueta": null,
+   "numero": null
+  }
+ ],
+ "gancho": "PEDI UM APP PRO CODEX E PRO CLAUDE"
+}

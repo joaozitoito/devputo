@@ -1,0 +1,189 @@
+{
+  "id": "inv-202611221835-economizador-de-token",
+  "titulo": "Instalei 5 economizadores de token. Acabou mais rápido",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "gastei 8% da COTA da IA falando OI",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "meia-noite, véspera da entrega, pedi pra IA arrumar UM botão",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "src/BotaoComprar.client.lua",
+        "linhas": [
+          {
+            "texto": "local botao = script.Parent",
+            "tipo": " "
+          },
+          {
+            "texto": "botao.Activated:Connect(function()",
+            "tipo": " "
+          },
+          {
+            "texto": "\tbotao.Text = \"comprar\"",
+            "tipo": "-"
+          },
+          {
+            "texto": "\t-- IA: arrumando o botão...",
+            "tipo": "+"
+          },
+          {
+            "texto": "end)",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "doze minutos depois: COTA ESGOTADA. volta às 5h52",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "erro",
+        "mensagem": "cota esgotada. volte às 5h52",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "sfx": "erro"
+    },
+    {
+      "texto": "sem por favor, pasta INTEIRA colada, CINCO economizadores instalados",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "tirar o 'por favor'",
+          "colar a pasta inteira",
+          "mesma conversa de 6h",
+          "5 economizadores"
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "o grupo: e o botão? eu: tô OTIMIZANDO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "grupo",
+            "texto": "e o botão??"
+          },
+          {
+            "de": "eu",
+            "texto": "tô otimizando"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "QUE ÓDIO. vou vender ovo. ovo não tem cota, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "aí caiu a ficha: a IA relê a conversa INTEIRA toda vez",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "pausa_antes": 0.6
+    },
+    {
+      "texto": "tipo ligação onde você repete tudo desde o alô",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "texto"
+      }
+    },
+    {
+      "texto": "e cada economizador enfia um MANUAL GIGANTE em todo pedido, {caralho}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 8,
+        "rotulo": "cota gasta num oi",
+        "prefixo": "",
+        "sufixo": "%",
+        "icone": "caveira"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "dica: conversa nova por tarefa e DESINSTALA o que não usa",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "pra cota durar",
+        "marca": "v",
+        "itens": [
+          "conversa nova a cada tarefa",
+          "aponte só o arquivo certo",
+          "desinstale o que não usa",
+          "modelo menor pra coisa simples"
+        ]
+      }
+    },
+    {
+      "texto": "aí achei um economizador NOVO, instalei na hora e",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    }
+  ],
+  "checagem_loop": "aí achei um economizador NOVO, instalei na hora e gastei 8% da COTA da IA falando OI",
+  "legenda_post": "instalei 5 economizadores e a cota acabou MAIS rápido.\no que gasta não é a sua pergunta, é tudo o que vai junto com ela.\nqual extensão você tem instalada e nem lembra que existe?",
+  "capa": {
+    "texto": "GASTEI 8% DA COTA FALANDO OI",
+    "destaque": [
+      "8%",
+      "OI"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#ia",
+    "#robloxdev",
+    "#devhumor",
+    "#vidadeprogramador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "a COTA da IA acabou em 12 MINUTOS",
+      "ultima_fala": "abri a IA de novo, pedi outro botão e"
+    },
+    {
+      "gancho": "CINCO economizadores e a cota acabou MAIS RÁPIDO",
+      "ultima_fala": "aí, pra economizar mais ainda, instalei"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611221835-economizador-de-token.json"
+}

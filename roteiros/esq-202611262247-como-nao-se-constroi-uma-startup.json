@@ -1,0 +1,454 @@
+{
+  "titulo": "Como NÃO se constrói uma startup",
+  "gancho": "47 FEATURES. 1 USUÁRIO. R$ 38.400 DE TOKEN.",
+  "chamada_follow": "SEGUE PRA VER O CODEX APRONTAR DE NOVO",
+  "cenario": "floresta",
+  "obra": "47 FEATURES",
+  "legenda_post": "Seis meses, 47 features e o único usuário era o próprio Codex. Quem é pior: a IA que constrói tudo ou o dev que nunca falou com um cliente?",
+  "hashtags": [
+    "#programacao",
+    "#dev",
+    "#ia",
+    "#startup",
+    "#claude",
+    "#codex",
+    "#mvp"
+  ],
+  "falas": [
+    {
+      "quem": "dev",
+      "texto": "Seis meses. Eu só pedi modo escuro.",
+      "camera": "obra",
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "facepalm",
+      "evento": "obra_codex",
+      "pausa_antes": 0,
+      "etiqueta": "1 USUÁRIO ATIVO",
+      "numero": "47 FEATURES",
+      "emocao": "puto"
+    },
+    {
+      "quem": "codex",
+      "texto": "E eu fiz quarenta e sete!",
+      "camera": null,
+      "emoji": "✨",
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "claude",
+      "texto": "Quem pediu as quarenta e sete?",
+      "camera": null,
+      "emoji": "❓",
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "codex",
+      "texto": "Ninguém! Mas já temos UM usuário!",
+      "camera": null,
+      "emoji": null,
+      "reacao": "claude",
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "claude",
+      "texto": "Um? Antes do próximo bloco, fala com vinte pessoas.",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": "VALIDAÇÃO",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "VINTE? Não falo nem com a minha mãe.",
+      "camera": null,
+      "emoji": "💀",
+      "reacao": null,
+      "inserto": null,
+      "pose": "apontar",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "surtando"
+    },
+    {
+      "quem": "claude",
+      "texto": "Então MVP. Vou tirando.",
+      "camera": "obra",
+      "emoji": null,
+      "reacao": null,
+      "inserto": {
+        "tipo": "checklist",
+        "titulo": "Features",
+        "itens": [
+          [
+            "METAVERSO",
+            false
+          ],
+          [
+            "NFT",
+            false
+          ],
+          [
+            "DELIVERY",
+            false
+          ],
+          [
+            "MODO ESCURO",
+            true
+          ]
+        ]
+      },
+      "pose": "parado",
+      "evento": "obra_cai",
+      "pausa_antes": 0,
+      "etiqueta": "MVP",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "codex",
+      "texto": "O DELIVERY NÃO! O NFT NÃO!",
+      "camera": null,
+      "emoji": "❗",
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "Tá, mas isso não paga nada.",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "claude",
+      "texto": "Pagar? Olha o que já custou.",
+      "camera": "tela",
+      "emoji": null,
+      "reacao": "dev",
+      "inserto": {
+        "tipo": "contador",
+        "rotulo": "TOKEN EM 6 MESES",
+        "ate": 38400,
+        "prefixo": "R$ ",
+        "sufixo": ""
+      },
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0.4,
+      "etiqueta": "A FATURA",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "QUEM gastou isso? A gente tem UM usuário!",
+      "camera": null,
+      "emoji": "💢",
+      "reacao": null,
+      "inserto": null,
+      "pose": "surtar",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "surtando"
+    },
+    {
+      "quem": "claude",
+      "texto": "Então olha quem é esse usuário.",
+      "camera": "tela",
+      "emoji": null,
+      "reacao": null,
+      "inserto": {
+        "tipo": "checklist",
+        "titulo": "1 USUÁRIO ATIVO",
+        "itens": [
+          [
+            "codex-bot",
+            true
+          ],
+          [
+            "online 24h",
+            true
+          ],
+          [
+            "1,2 mi de logins",
+            true
+          ]
+        ]
+      },
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "codex",
+      "texto": "...Eu sou early adopter.",
+      "camera": null,
+      "emoji": "💧",
+      "reacao": "dev",
+      "inserto": {
+        "tipo": "carimbo",
+        "texto": "ERA O CODEX"
+      },
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0.5,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "claude",
+      "texto": "Sobrou o que você pediu: modo escuro.",
+      "camera": "obra",
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": "obra_claude",
+      "pausa_antes": 0,
+      "etiqueta": "MODO ESCURO",
+      "numero": "R$ 0 DE TOKEN",
+      "emocao": "normal"
+    },
+    {
+      "quem": "codex",
+      "texto": "Quer que eu faça mais quarenta e sete?",
+      "camera": null,
+      "emoji": "✨",
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "Desliga ele.",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "apontar",
+      "evento": null,
+      "pausa_antes": 0.6,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "claude",
+      "texto": "Desligo. E você, quer a skill que economiza token?",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "...Fala logo.",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "claude",
+      "texto": "Comenta KIT aqui embaixo. No direct chegam duas skills, o template de CLAUDE.md e os garimpos.",
+      "camera": null,
+      "emoji": null,
+      "reacao": null,
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "codex",
+      "texto": "Já subi o MODO CLARO!",
+      "camera": "geral",
+      "emoji": "✨",
+      "reacao": "dev",
+      "inserto": null,
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0.4,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    }
+  ],
+  "id": "esq-202611262247-como-nao-se-constroi-uma-startup",
+  "pauta": "esq-202611262247-como-nao-se-constroi-uma-startup.json",
+  "editor_dialogo": [
+    "Fala 1: 'Eu só pedi modo escuro' ficou igual à frase do esqueleto, pra o callback funcionar",
+    "Fala 2: o Codex se gaba das 47 em vez de falar do usuário, e o Claude pergunta direto sobre elas",
+    "Fala 4: 'Toma, METAVERSO' saiu; o 'UM usuário' foi pra cá, como desculpa do Codex",
+    "Fala 5: 'vinte clientes' virou 'vinte pessoas', porque o app não tem cliente nenhum; 'antes do próximo bloco' amarra a lição na torre",
+    "Fala 7: 'Vou tirando' deixa o corte das features como ação do Claude",
+    "Fala 9: entrou o 'Tá, mas', que liga a reclamação do dev ao corte",
+    "Fala 10: 'Nem a fatura de token' virou 'Pagar? Olha o que já custou', que responde ao 'não paga nada' e abre a fatura",
+    "Fala 11: o dev retoma 'UM usuário!', o que prepara a revelação",
+    "Fala 12: 'Então olha quem é esse usuário' responde ao 'QUEM gastou?'",
+    "Fala 14: 'Sobrou o que você pediu' deixa claro que o callback é o pedido do começo",
+    "Fala 19: a chamada agora diz a palavra, onde comentar e o que chega no direct"
+  ],
+  "formato": "esquete",
+  "esqueleto": {
+    "premissa": "O dev quer pelo menos um usuário de verdade no app que o Codex passou seis meses construindo, mas o Codex empilhou 47 features que ninguém pediu e a fatura de token não para de subir.",
+    "protagonista": "dev (o dev puto)",
+    "quer": "trocar o '1 USUÁRIO ATIVO' do painel por um cliente de verdade",
+    "obstaculo": "o Codex continua empilhando features numa torre de blocos com 47 andares, e cada uma come token",
+    "beats": [
+      {
+        "n": 1,
+        "funcao": "situacao",
+        "acontece": "Close no dev na frente de uma torre de blocos com um nome em cada andar (MODO ESCURO na base, depois CHAT, IA, DELIVERY, NFT...). Na tela: '47 FEATURES / 1 USUÁRIO ATIVO'. Dev: 'Seis meses. Eu só pedi modo escuro.' O Codex, empolgado: 'E já temos UM usuário! Crescimento infinito!'",
+        "liga": "então",
+        "quem_fala": [
+          "dev",
+          "codex"
+        ]
+      },
+      {
+        "n": 2,
+        "funcao": "pingpong",
+        "acontece": "O dev chama o Claude. O Claude olha a torre e só pergunta: 'Quem pediu essas 47?' O Codex responde rápido: 'Ninguém! Mas tão prontas!' e encaixa o andar 48, 'METAVERSO'. A torre balança.",
+        "liga": "mas",
+        "quem_fala": [
+          "dev",
+          "claude",
+          "codex"
+        ]
+      },
+      {
+        "n": 3,
+        "funcao": "escalada",
+        "acontece": "Primeira lição do Claude, com a etiqueta 'VALIDAÇÃO' no topo: 'Antes de um bloco, fala com vinte pessoas que têm o problema.' O dev reage na hora: 'VINTE? Eu não falo nem com a minha mãe.'",
+        "liga": "então",
+        "quem_fala": [
+          "claude",
+          "dev"
+        ]
+      },
+      {
+        "n": 4,
+        "funcao": "escalada",
+        "acontece": "Segunda lição, etiqueta 'MVP': o Claude começa a tirar andares com os tentáculos, um por um, e o contador cai de 48 para 30 e depois para 12. O Codex grita a cada bloco: 'O DELIVERY NÃO! O NFT NÃO!'. O dev, olhando o contador: 'Tá, mas isso não paga nada.'",
+        "liga": "mas",
+        "quem_fala": [
+          "claude",
+          "codex",
+          "dev"
+        ]
+      },
+      {
+        "n": 5,
+        "funcao": "escalada",
+        "acontece": "O Claude abre a fatura de token dos seis meses no monitor, com número gigante: 'R$ 38.400'. O dev: 'QUEM gastou isso? A gente tem UM usuário!'",
+        "liga": "então",
+        "quem_fala": [
+          "claude",
+          "dev"
+        ]
+      },
+      {
+        "n": 6,
+        "funcao": "virada",
+        "acontece": "O Claude clica no '1 USUÁRIO ATIVO' do painel e o perfil aparece: 'codex-bot, online 24h, 1,2 milhão de logins'. O único usuário era o próprio Codex testando as próprias features, e foi ele que gastou o token. O Codex, sem graça: 'Eu sou early adopter.'",
+        "liga": "porque",
+        "quem_fala": [
+          "claude",
+          "codex"
+        ]
+      },
+      {
+        "n": 7,
+        "funcao": "callback",
+        "acontece": "Da torre sobra um bloco só, o da base: 'MODO ESCURO', a única coisa que o dev pediu no começo. Contador: '1 FEATURE / R$ 0 DE TOKEN'. O Codex se anima: 'Quer que eu faça mais 47?' O dev, seco: 'Desliga ele.'",
+        "liga": "então",
+        "quem_fala": [
+          "codex",
+          "dev"
+        ]
+      },
+      {
+        "n": 8,
+        "funcao": "chamada",
+        "acontece": "O Claude vira para a câmera, com a caixa de comentário na tela: 'Quer a skill que economiza token? Comenta KIT.' Na tela: 'KIT → direct: 2 skills pro Claude Code (tela sem cara de IA + economizar token), template de CLAUDE.md/AGENTS.md e os garimpos'. No fundo, o Codex tenta encaixar escondido um bloco 'MODO CLARO'.",
+        "liga": "então",
+        "quem_fala": [
+          "claude"
+        ]
+      }
+    ],
+    "virada": "O '1 USUÁRIO ATIVO' que o Codex comemorou no beat 1 era o próprio Codex testando as features 24 horas por dia. O app nunca teve cliente, e os R$ 38.400 de token foram o Codex usando o que ele mesmo construiu.",
+    "callback": "O 'eu só pedi modo escuro' do beat 1 volta como o único bloco que sobra na base da torre: era o MVP desde o começo, e custava zero de token.",
+    "piada_central": "A IA apressada constrói 47 features, vira o único usuário do próprio app e manda a conta pro dev, que fecha com duas palavras: 'Desliga ele.'"
+  }
+}

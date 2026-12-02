@@ -1,0 +1,195 @@
+{
+  "id": "inv-202611221930-limite-claude-40-minutos",
+  "titulo": "Meu limite do Claude acabou em 40 minutos",
+  "tipo": "sofrimento+alivio",
+  "falas": [
+    {
+      "texto": "limite do claude acabou em 40 minutos. QUARENTA.",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "esperei. outra aba. 'seja breve'. respondeu TRÊS parágrafos.",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "esperar o limite voltar",
+          "abrir outra aba",
+          "'seja breve, por favor'",
+          "fechar e reabrir"
+        ]
+      }
+    },
+    {
+      "texto": "QUE ÓDIO. quase fui vender ovo",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "tremida": true,
+      "sfx": "vinil"
+    },
+    {
+      "texto": "rodei o ccusage. token é a gasolina da IA. {caralho}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 1840000,
+        "rotulo": "tokens queimados",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "fogo"
+      },
+      "pausa_antes": 0.4,
+      "sfx": "erro"
+    },
+    {
+      "texto": "lia o terminal INTEIRO, fazia textão e código que ninguém pediu",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "RTK, rust token killer: filtra o terminal, que comia token feito CUPIM",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "barra",
+        "rotulo": "fome do cupim",
+        "de": 100,
+        "ate": 3
+      }
+    },
+    {
+      "texto": "caveman: a IA responde curto. tipo homem das cavernas",
+      "emocao": "normal",
+      "cena": {
+        "tipo": "conversa",
+        "nome_ia": "Claude",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "arruma o botão"
+          },
+          {
+            "de": "ia",
+            "texto": "UGA. CÓDIGO PRONTO."
+          }
+        ]
+      }
+    },
+    {
+      "texto": "ponytail: a IA para de criar SISTEMA INTEIRO pra um botão",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "BotaoJogar.client.lua",
+        "linhas": [
+          {
+            "texto": "local Temas = require(script.SistemaDeTemas)",
+            "tipo": "-"
+          },
+          {
+            "texto": "Temas:registrar(\"claro\", PaletaClara)",
+            "tipo": "-"
+          },
+          {
+            "texto": "Temas:registrar(\"escuro\", PaletaEscura)",
+            "tipo": "-"
+          },
+          {
+            "texto": "Temas.aoMudar:Connect(atualizarBotao)",
+            "tipo": "-"
+          },
+          {
+            "texto": "botao.BackgroundColor3 = Color3.fromRGB(0, 170, 255)",
+            "tipo": "+"
+          }
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "omniroute: bateu o limite, troca sozinho pra outra IA",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "desconfiado"
+      }
+    },
+    {
+      "texto": "o básico que eu IGNOREI: pedido curto, barra clear",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "o básico",
+        "marca": "v",
+        "itens": [
+          "pedido curto",
+          "1 assunto por conversa",
+          "/clear ao trocar de tarefa"
+        ]
+      }
+    },
+    {
+      "texto": "comenta OVO que eu te mando as 5 com o link de cada uma",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "texto"
+      }
+    },
+    {
+      "texto": "dura até de madrugada. aí abri no pc da faculdade, sem nada, e",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "continuar? instalar tudo de novo"
+      }
+    }
+  ],
+  "checagem_loop": "dura até de madrugada. aí abri no pc da faculdade, sem nada, e limite do claude acabou em 40 minutos. QUARENTA.",
+  "legenda_post": "comenta \"OVO\" que eu te mando as 5 ferramentas com o link de cada uma na DM.\nccusage, rtk, caveman, ponytail e omniroute. todas grátis. e eu queimando token à toa esse tempo todo.\nquanto tempo o seu limite dura?",
+  "capa": {
+    "texto": "LIMITE ACABOU EM 40 MINUTOS",
+    "destaque": [
+      "40",
+      "MINUTOS"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#claudecode",
+    "#ia",
+    "#programacao",
+    "#devhumor",
+    "#robloxdev",
+    "#programador"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "A IA FEZ UM SISTEMA INTEIRO PRA UM BOTÃO",
+      "ultima_fala": "agora ela obedece. aí pedi pra trocar a cor e"
+    },
+    {
+      "gancho": "PEDI 'SEJA BREVE' E ELA ESCREVEU TRÊS PARÁGRAFOS",
+      "ultima_fala": "agora ela fala igual homem das cavernas. aí desinstalei sem querer e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611221930-limite-claude-40-minutos.json"
+}

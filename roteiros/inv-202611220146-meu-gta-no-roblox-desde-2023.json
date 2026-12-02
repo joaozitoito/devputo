@@ -1,0 +1,183 @@
+{
+  "id": "inv-202611220146-meu-gta-no-roblox-desde-2023",
+  "titulo": "Meu mundo aberto no Roblox, versão 0.0.1",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "o GTA 6 saiu. o meu: ZERO MISSÕES",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "47 carros, rádio, clima, prédio de 80 andares VAZIO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "contador",
+        "ate": 47,
+        "rotulo": "carros na garagem",
+        "prefixo": "",
+        "sufixo": "",
+        "icone": "alerta"
+      }
+    },
+    {
+      "texto": "meu amigo entrou: \"e o que eu faço aqui?\"",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "amigo",
+            "texto": "tá, e o que eu faço aqui?"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "\"por enquanto... ANDA\". três anos. zero real no bolso",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "soisso"
+      }
+    },
+    {
+      "texto": "botei mais um carro. fiz celular. refiz o MAPA",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "tentativas",
+        "itens": [
+          "mais um carro",
+          "celular no jogo",
+          "refazer o mapa"
+        ]
+      }
+    },
+    {
+      "texto": "pedi o resto pra IA: 600 linhas INÚTEIS, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "janela",
+        "titulo": "IA",
+        "mensagem": "600 linhas que não conversam com nada",
+        "botoes": [
+          "ok",
+          "chorar"
+        ],
+        "repetir": 3
+      },
+      "tremida": true
+    },
+    {
+      "texto": "vou virar pedreiro. quão difícil é uma PAREDE?",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "prantos"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "o problema: fiz o LUSTRE antes do CHÃO",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      },
+      "pausa_antes": 0.5,
+      "sfx": "riser",
+      "tremida": true
+    },
+    {
+      "texto": "dica: MVP. o menor jogo que já dá pra jogar",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "ServerScriptService/Entrega.server.luau",
+        "linhas": [
+          {
+            "texto": "-- o jogo inteiro. por enquanto.",
+            "tipo": "+"
+          },
+          {
+            "texto": "local prompt = workspace.Destino.ProximityPrompt",
+            "tipo": "+"
+          },
+          {
+            "texto": "prompt.Triggered:Connect(function(player)",
+            "tipo": "+"
+          },
+          {
+            "texto": "    player.leaderstats.Grana.Value += 50",
+            "tipo": "+"
+          },
+          {
+            "texto": "end)",
+            "tipo": "+"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "pega, entrega, ganha grana, chama o amigo. resto: DEPOIS",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "mvp",
+        "marca": "v",
+        "itens": [
+          "pegar entrega",
+          "levar até o ponto",
+          "ganhar grana",
+          "amigo testar"
+        ]
+      }
+    },
+    {
+      "texto": "anotei a dica. aí pensei: só mais UM carro... e quando vi",
+      "emocao": "desconfiado",
+      "cena": {
+        "tipo": "texto"
+      }
+    }
+  ],
+  "checagem_loop": "anotei a dica. aí pensei: só mais UM carro... e quando vi o GTA 6 saiu. o meu: ZERO MISSÕES",
+  "legenda_post": "o GTA 6 levou 13 anos e saiu. o meu mundo aberto no roblox tem 47 carros e nada pra fazer.\nqual é o seu projeto que nunca termina?",
+  "capa": {
+    "texto": "47 CARROS. ZERO MISSÕES",
+    "destaque": [
+      "ZERO",
+      "MISSÕES"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#gta6",
+    "#robloxdev",
+    "#gamedev",
+    "#programacao",
+    "#devhumor"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "MEU GTA DO ROBLOX: 47 CARROS, ZERO MISSÕES",
+      "ultima_fala": "ciclo pronto. aí pensei: falta UM carro... três anos depois,"
+    },
+    {
+      "gancho": "MEU AMIGO JOGOU 10 SEGUNDOS E PERGUNTOU \"E AÍ?\"",
+      "ultima_fala": "ciclo pronto. botei mais 12 carros, chamei o amigo e"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220146-meu-gta-no-roblox-desde-2023.json"
+}

@@ -1,0 +1,154 @@
+{
+  "titulo": "O Codex subiu minha chave da API pro GitHub",
+  "gancho": "O CODEX SUBIU MINHA CHAVE DA API PRO GITHUB",
+  "chamada_follow": "SEGUE PRA VER O CODEX VAZAR MAIS COISA",
+  "cenario": "floresta",
+  "obra": "DEPLOY",
+  "legenda_post": "Pedi um push. Veio um .env público e uma fatura de R$ 38 mil. Você deixa a IA dar push sozinha ou revisa antes? Time Codex ou time Claude?",
+  "hashtags": [
+    "programacao",
+    "dev",
+    "ia",
+    "codex",
+    "claude",
+    "github",
+    "seguranca"
+  ],
+  "falas": [
+    {
+      "quem": "dev",
+      "texto": "Codex, sobe o projeto pro GitHub. Só isso.",
+      "camera": "close_dev",
+      "pose": "apontar",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": "SÓ UM PUSH",
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "codex",
+      "texto": "Feito! Subi tudo. Até o .env!",
+      "camera": "obra",
+      "pose": "parado",
+      "evento": "obra_codex",
+      "pausa_antes": 0,
+      "etiqueta": "JÁ SAI FAZENDO",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "O .env tem a chave da API, {porra}.",
+      "camera": "close_dev",
+      "pose": "facepalm",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "surtando"
+    },
+    {
+      "quem": "chefe",
+      "texto": "Chegou e-mail da fatura. É rapidinho de ver?",
+      "camera": "close_chefe",
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": "CHAVE VAZADA",
+      "numero": "R$ 38 mil",
+      "emocao": "normal"
+    },
+    {
+      "quem": "codex",
+      "texto": "Uns bots acharam a chave em 4 minutos!",
+      "camera": "obra",
+      "pose": "parado",
+      "evento": "obra_cai",
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": "4 min",
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "Em quatro minutos foi meu salário de três anos.",
+      "camera": "close_dev",
+      "pose": "surtar",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "claude",
+      "texto": "Posso tentar? Antes: a chave vai pro .gitignore?",
+      "camera": "close_claude",
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": "PERGUNTA ANTES",
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "Vai. E revoga a antiga.",
+      "camera": "close_dev",
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "puto"
+    },
+    {
+      "quem": "claude",
+      "texto": "Chave revogada, .env ignorado, segredo no cofre.",
+      "camera": "obra",
+      "pose": "parado",
+      "evento": "obra_claude",
+      "pausa_antes": 0,
+      "etiqueta": "DEPLOY SEGURO",
+      "numero": "0 chaves no repo",
+      "emocao": "normal"
+    },
+    {
+      "quem": "chefe",
+      "texto": "Ótimo. Agora sobe pra produção hoje, rapidinho.",
+      "camera": "close_chefe",
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "codex",
+      "texto": "Deixa comigo!",
+      "camera": "final",
+      "pose": "parado",
+      "evento": null,
+      "pausa_antes": 0.4,
+      "etiqueta": null,
+      "numero": null,
+      "emocao": "normal"
+    },
+    {
+      "quem": "dev",
+      "texto": "NÃO! Escolhe teu time. Ou dá o push pro Codex...",
+      "camera": "close_dev",
+      "pose": "apontar",
+      "evento": null,
+      "pausa_antes": 0.8,
+      "etiqueta": "CODEX X CLAUDE",
+      "numero": null,
+      "emocao": "surtando"
+    }
+  ],
+  "formato": "esquete",
+  "id": "esq-202611260016-esquete",
+  "pauta": "esq-202611260016-esquete.json"
+}

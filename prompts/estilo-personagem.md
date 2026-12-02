@@ -1,0 +1,4 @@
+Use the reference image for the character design. Same character: same face, dark wavy hair under a black hood, gothic silver sunglasses with engraved cross details (no logo), headphones around the neck, cybersigilism tattoos (thin, sharp, spiky barbed black lines) on the neck, hands, fingers and forearms, one chunky silver ring on some fingers, black pullover hoodie with a round neckline.
+Same rough hand-inked 2000s seinen manga style: scratchy uneven lines, heavy flat blacks, dark shading, ink splatters, black and white, plain off-white paper background.
+Color rule: the whole image is black and white. The ONLY color allowed is red, and only on error elements (error popups, X icons, error boxes). If the scene has no error element, there is no color at all.
+Simple icons, no letters, no readable text, no logos. Square 1:1 image.

@@ -1,0 +1,8 @@
+Músicas de fundo do devputo.
+
+- O estúdio sorteia uma música desta pasta pra cada vídeo e abaixa o volume quando ele está falando.
+- As que começam com "devputo_" são batidas simples geradas pelo estúdio, só pra não ficar mudo.
+- Se você colocar músicas suas aqui (mp3, wav, m4a), o estúdio usa só as suas.
+- Use músicas sem direitos autorais (ex.: Biblioteca de Áudio do YouTube) ou deixe sem música
+  e adicione um som em alta direto no app do TikTok/Instagram na hora de postar.
+- Pra desligar: em estudio.config.json, "musica": { "usar": false }.

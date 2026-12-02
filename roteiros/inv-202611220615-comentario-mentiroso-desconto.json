@@ -1,0 +1,174 @@
+{
+  "id": "inv-202611220615-comentario-mentiroso-desconto",
+  "titulo": "O comentário mentiu e eu acreditei por 3 horas",
+  "tipo": "sofrimento",
+  "falas": [
+    {
+      "texto": "CENTO E DEZ. era pra ser NOVENTA, {porra}",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "surtando"
+      },
+      "tremida": true
+    },
+    {
+      "texto": "o comentário jurava: aqui dá desconto",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "loja/carrinho.js",
+        "linhas": [
+          {
+            "texto": "// aplica 10% de desconto",
+            "tipo": " "
+          },
+          {
+            "texto": "total = preco * 1.10",
+            "tipo": " "
+          }
+        ]
+      }
+    },
+    {
+      "texto": "banco, carrinho, pagamento. revirei tudo. NADA, {caralho}",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "lista",
+        "titulo": "suspeitos",
+        "itens": [
+          "banco de dados",
+          "carrinho",
+          "pagamento"
+        ]
+      },
+      "tremida": true
+    },
+    {
+      "texto": "até a IA leu e concordou",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "chat",
+        "mensagens": [
+          {
+            "de": "eu",
+            "texto": "essa linha tá certa?"
+          },
+          {
+            "de": "ia",
+            "texto": "sim! aplica 10% de desconto corretamente"
+          },
+          {
+            "de": "eu",
+            "texto": "valeu"
+          }
+        ]
+      }
+    },
+    {
+      "texto": "três horas. vou vender OVO, ovo não mente",
+      "emocao": "cansado",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "vendendo_ovo"
+      },
+      "sfx": "vinil"
+    },
+    {
+      "texto": "li o código de verdade: ele SOMA dez por cento",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "loja/carrinho.js",
+        "linhas": [
+          {
+            "texto": "// aplica 10% de desconto",
+            "tipo": " "
+          },
+          {
+            "texto": "total = preco * 1.10",
+            "tipo": "-"
+          }
+        ]
+      },
+      "tremida": true,
+      "pausa_antes": 0.5,
+      "sfx": "riser"
+    },
+    {
+      "texto": "e quem escreveu o comentário? EU. seis meses atrás",
+      "emocao": "surtando",
+      "cena": {
+        "tipo": "pixel",
+        "modelo": "fim",
+        "texto": "GAME OVER",
+        "subtitulo": "derrotado por: você mesmo"
+      }
+    },
+    {
+      "texto": "anota: comentário é placa velha. confia na LINHA",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "expressao",
+        "arquivo": "puto"
+      }
+    },
+    {
+      "texto": "muda os dois juntos. eu mudei SÓ o comentário. e o cliente pagou",
+      "emocao": "puto",
+      "cena": {
+        "tipo": "codigo",
+        "arquivo": "loja/carrinho.js",
+        "linhas": [
+          {
+            "texto": "// aplica 10% de desconto",
+            "tipo": "-"
+          },
+          {
+            "texto": "total = preco * 1.10",
+            "tipo": "-"
+          },
+          {
+            "texto": "// regra do cliente: 10% off na loja toda",
+            "tipo": "+"
+          },
+          {
+            "texto": "total = aplicarDesconto(preco, 0.10)",
+            "tipo": "+"
+          }
+        ]
+      }
+    }
+  ],
+  "checagem_loop": "muda os dois juntos. eu mudei SÓ o comentário. e o cliente pagou CENTO E DEZ. era pra ser NOVENTA, {porra}",
+  "legenda_post": "o comentário dizia desconto. o código cobrava taxa. adivinha quem eu segui por 3 horas.\ncomentário é placa de banheiro depois da reforma: ninguém atualiza. um teste besta tipo 'preço 100 com desconto vira 90' pegava isso em 1 segundo.\nqual foi o comentário mais mentiroso que você já achou no seu código?",
+  "capa": {
+    "texto": "COBROU 110 EM VEZ DE 90",
+    "destaque": [
+      "110"
+    ],
+    "expressao": "surtando"
+  },
+  "hashtags": [
+    "#programacao",
+    "#devhumor",
+    "#programador",
+    "#codigo",
+    "#debug",
+    "#humordev"
+  ],
+  "ganchos_alternativos": [
+    {
+      "gancho": "TRÊS HORAS caçando bug na linha errada",
+      "ultima_fala": "mudou o código? muda o comentário junto. aí um colega abriu outro arquivo e passou"
+    },
+    {
+      "gancho": "a loja cobrou TAXA no lugar do desconto",
+      "ultima_fala": "mudou o código? muda o comentário junto. corrigi, subi e na segunda"
+    }
+  ],
+  "gravacoes_necessarias": [],
+  "pauta": "inv-202611220615-comentario-mentiroso-desconto.json"
+}

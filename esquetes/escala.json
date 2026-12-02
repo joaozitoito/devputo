@@ -1,0 +1,148 @@
+{
+ "titulo": "Teu app aguenta mil usuários?",
+ "referencia": "@imersaoexponencia (teste de carga / escalar é um número)",
+ "cenario": "floresta",
+ "obra": "ESCALA",
+ "legenda_post": "Testou clicando sozinho e chamou de escalável. Teu app aguenta quantos ao mesmo tempo?",
+ "hashtags": [
+  "programacao",
+  "dev",
+  "backend",
+  "vibecoding",
+  "ia",
+  "bancodedados"
+ ],
+ "falas": [
+  {
+   "quem": "dev",
+   "texto": "Codex, meu app aguenta mil usuários?",
+   "camera": "geral",
+   "pose": "apontar",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "TEU APP AGUENTA 1.000?",
+   "numero": "1.000"
+  },
+  {
+   "quem": "codex",
+   "texto": "Aguenta! Eu testei! Cliquei três vezes!",
+   "camera": "close_codex",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "SÓ VOCÊ CLICANDO",
+   "numero": "3 CLIQUES"
+  },
+  {
+   "quem": "dev",
+   "texto": "Tu testou SOZINHO, porra?",
+   "camera": "close_dev",
+   "pose": "facepalm",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "codex",
+   "texto": "Vibe coding escala sim! Confia!",
+   "camera": "obra",
+   "pose": "parado",
+   "evento": "obra_codex",
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "claude",
+   "texto": "Bora ver: teste de carga, cem pessoas ao mesmo tempo.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "TESTE DE CARGA",
+   "numero": "100"
+  },
+  {
+   "quem": "dev",
+   "texto": "Caiu com CEM? CEM, caralho?",
+   "camera": "obra",
+   "pose": "surtar",
+   "evento": "obra_cai",
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "claude",
+   "texto": "O banco lê a tabela inteira toda vez. Cria um índice.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "CREATE INDEX",
+   "numero": null
+  },
+  {
+   "quem": "claude",
+   "texto": "Cache: uma consulta em vez de mil.",
+   "camera": "obra",
+   "pose": "parado",
+   "evento": "obra_claude",
+   "pausa_antes": 0,
+   "etiqueta": "CACHE",
+   "numero": "1 vs 1.000"
+  },
+  {
+   "quem": "claude",
+   "texto": "E um alerta se a resposta passar de um segundo.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "ALERTA",
+   "numero": "1 s"
+  },
+  {
+   "quem": "dev",
+   "texto": "E agora aguenta quanto?",
+   "camera": "close_dev",
+   "pose": "apontar",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "claude",
+   "texto": "Novecentos e vinte e seis ao mesmo tempo. Escalar é um número.",
+   "camera": "close_claude",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": "ESCALAR É UM NÚMERO",
+   "numero": "926"
+  },
+  {
+   "quem": "codex",
+   "texto": "Eu teria chutado um milhão!",
+   "camera": "close_codex",
+   "pose": "parado",
+   "evento": null,
+   "pausa_antes": 0,
+   "etiqueta": null,
+   "numero": null
+  },
+  {
+   "quem": "dev",
+   "texto": "É por isso que ninguém te deixa em produção, Codex.",
+   "camera": "close_dev",
+   "pose": "apontar",
+   "evento": null,
+   "pausa_antes": 0.5,
+   "etiqueta": null,
+   "numero": null
+  }
+ ],
+ "gancho": "MEU APP AGUENTA MIL USUÁRIOS?"
+}
