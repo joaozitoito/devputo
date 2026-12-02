@@ -149,6 +149,8 @@ export async function escreverEsquete(arquivoPauta) {
     pauta.tema ? `TEMA PEDIDO PELO DONO DO CANAL: ${pauta.tema}` : 'Escolha você uma tarefa de dev reconhecível e engraçada (varie: não repita sempre o login).',
     pauta.direcao_do_dev ? `DIREÇÃO DO DONO DO CANAL (prioridade): ${pauta.direcao_do_dev}` : '',
     pauta.anotacoes_do_dev ? `ANOTAÇÕES: ${pauta.anotacoes_do_dev}` : '',
+    pauta.ferramenta?.repo ? `REPOSITÓRIO DO VÍDEO (números exatos, explique só pelo README): ${pauta.ferramenta.repo} · ${pauta.ferramenta.url ?? ''} · ⭐ ${pauta.ferramenta.estrelas ?? '?'} estrelas\nREADME:\n${pauta.ferramenta.readme ?? '(sem README na pauta: não invente funções)'}` : '',
+    pauta.referencia ? `ROTEIRO DO VÍDEO DE REFERÊNCIA (siga os mesmos beats e o mesmo tipo de frase; troque só o que seria mentira na nossa boca):\n${pauta.referencia}` : '',
     chamadaDoFunil(),
     '',
     'Escreva o esquete.',

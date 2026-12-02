@@ -53,6 +53,43 @@ function ObraClaude({ t, nasce, dura }) {
   );
 }
 
+// ---------- cena MOTION: fundo 2D + mascote pequeno de quem fala (o conteúdo vem do inserto) ----------
+function Mascote({ quem, t, falando }) {
+  const pula = falando ? Math.abs(Math.sin(t * 9)) * 14 : Math.sin(t * 2) * 4;
+  const px = (x, y, w, h, c) => <div style={{ position: 'absolute', left: x, top: y, width: w, height: h, background: c }} />;
+  if (quem === 'claude') return (
+    <div style={{ position: 'relative', width: 180, height: 170, transform: `translateY(${-pula}px)` }}>
+      {px(20, 0, 140, 110, '#e8893a')}{px(0, 30, 180, 70, '#e8893a')}
+      {px(45, 35, 30, 34, '#fff')}{px(105, 35, 30, 34, '#fff')}{px(55, 47, 18, 20, '#111')}{px(115, 47, 18, 20, '#111')}
+      {px(70, 80, 40, falando && Math.sin(t * 18) > 0 ? 16 : 6, '#5a1a0a')}
+      {[10, 50, 90, 130].map((x, i) => px(x, 110, 30, 40 + Math.sin(t * 6 + i) * 8, '#d0702a'))}
+    </div>
+  );
+  if (quem === 'codex') return (
+    <div style={{ position: 'relative', width: 170, height: 170, transform: `translateY(${-pula}px)` }}>
+      {px(20, 10, 130, 110, '#5fb8ff')}{px(80, -20, 10, 30, '#9fd8ff')}{px(40, 40, 30, 30, '#111')}{px(100, 40, 30, 30, '#111')}
+      {px(55, 90, 60, falando && Math.sin(t * 18) > 0 ? 14 : 6, '#123')}{px(45, 120, 80, 40, '#3a8fd8')}
+    </div>
+  );
+  return (
+    <div style={{ position: 'relative', width: 170, height: 190, transform: `translateY(${-pula}px)` }}>
+      {px(15, 0, 140, 130, '#2b2b35')}{px(35, 30, 100, 80, '#d9a57a')}{px(35, 45, 100, 26, '#111')}
+      {px(65, 85, 40, falando && Math.sin(t * 18) > 0 ? 14 : 5, '#5a1a0a')}{px(0, 120, 170, 70, '#2b2b35')}
+    </div>
+  );
+}
+function CenaMotion({ quem, k, t, falando }) {
+  const entra = Math.min(1, k / 0.14);
+  return (
+    <AbsoluteFill style={{ background: 'radial-gradient(circle at 50% 35%, #34245a, #1a1230 75%)', opacity: entra, transform: `scale(${1.08 - 0.08 * entra})` }}>
+      <AbsoluteFill style={{ backgroundImage: 'radial-gradient(rgba(255,255,255,.07) 2px, transparent 2px)', backgroundSize: '56px 56px', backgroundPosition: `${t * 12}px ${t * 6}px` }} />
+      <div style={{ position: 'absolute', top: 1060, width: '100%', display: 'flex', justifyContent: 'center' }}>
+        <div style={{ transform: `scale(${0.6 + 0.4 * Math.min(1, k / 0.2)})` }}><Mascote quem={quem} t={t} falando={falando} /></div>
+      </div>
+    </AbsoluteFill>
+  );
+}
+
 // ---------- matemática de câmera ----------
 const v3 = (a) => new THREE.Vector3(...a);
 const somar = (...vs) => vs.reduce((s, v) => [s[0] + v[0], s[1] + v[1], s[2] + v[2]], [0, 0, 0]);
@@ -231,6 +268,9 @@ export const Esquete3D = ({ esquete }) => {
   cams.medio = HUMANO(plano.quem)
     ? { pos: somar(H, vezes(frente(yawQ * 0.6), 3.9), vezes(direita(yawQ), -0.6 * plano.lado), [0, -0.15, 0]), alvo: somar(H, [0, -0.6, 0]) }
     : cams.close;
+  // ângulos pra variar a encenação: de baixo (contra-plongée) e de cima (plongée)
+  cams.baixo = { pos: somar(H, vezes(frente(yawQ), 2.1), vezes(direita(yawQ), 0.35 * plano.lado), [0, -1.05, 0]), alvo: somar(H, [0, 0.15, 0]) };
+  cams.cima = { pos: somar(H, vezes(frente(yawQ), 2.0), [0, 1.45, 0]), alvo: somar(H, [0, -0.4, 0]) };
   cams.geral = escritorio ? { pos: [0, 2.25, 5.3], alvo: [0, 1.45, -0.6] } : { pos: [0, 3.0, (andando || (atravessa && t > atravessa[1]) ? OUTRO_LADO - 0.8 : 0) + 7.2], alvo: [0, 1.5, -1.2] };
   cams.tela = { pos: [MONITOR[0] + 0.15, 1.5, MESA_Z + 1.25], alvo: [MONITOR[0], 1.42, MESA_Z - 0.25] };
   cams.obra = abismo ? { pos: [1.8, 4.0, 4.8], alvo: [0.3, -0.3, -4.2] } : { pos: [0, 4.0, 4.6], alvo: [X_OBRA, 1.5, Z_OBRA] };
@@ -306,6 +346,10 @@ export const Esquete3D = ({ esquete }) => {
   const iniBloco = fala.palavras?.length ? Math.floor(Math.max(0, nPal) / 3) * 3 : 0;
   const blocoLegenda = fala.palavras?.length ? palavrasLegenda.slice(iniBloco, iniBloco + 3) : palavrasLegenda;
 
+  // cena MOTION (2D, estilo explicador): cobre o 3D enquanto a fala marcada com "cena": "motion" está no ar
+  const iMotion = falas.findIndex((f, i) => f.cena === 'motion' && t >= f.inicio - 0.06 && t < (falas[i + 1]?.inicio ?? f.inicio + (f.ocupa ?? f.duracao) + 0.3) - 0.06);
+  const motion = iMotion >= 0 ? falas[iMotion] : null;
+
   // ---------- sons ----------
   const sons = (() => {
     const lista = [];
@@ -324,6 +368,8 @@ export const Esquete3D = ({ esquete }) => {
       if (f.numero) add(f.inicio + 0.05, 'impacto', 0.4);
       if (f.emoji) add(f.inicio + 0.05, f.emoji === '✨' ? 'brilho' : f.emoji === '💢' ? 'soco' : 'pop', f.emoji === '💢' ? 0.22 : 0.32);
       if (f.pose === 'surtar') add(f.inicio, 'soco', 0.3);
+      const iF = falas.indexOf(f);
+      if (iF > 0 && (f.cena === 'motion') !== (falas[iF - 1].cena === 'motion')) add(f.inicio - 0.08, 'whoosh', 0.3);
       for (const [d, nome, vol] of sonsDoInserto(f.inserto)) add(f.inicio + d, nome, vol);
       if (f.evento === 'obra_codex') add(f.inicio + 0.3, 'pop', 0.4);
       if (f.evento === 'obra_cai') { add(f.inicio + 0.35, 'crack', 0.5); add(f.inicio + 0.5, 'pedra', 0.4); }
@@ -343,6 +389,8 @@ export const Esquete3D = ({ esquete }) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#17122e' }}>
+      {/* cena motion cobrindo a tela toda: não precisa desenhar o 3D por baixo (render bem mais rápido) */}
+      {motion && t - motion.inicio > 0.2 ? null : (
       <ThreeCanvas width={width} height={height} shadows camera={{ fov: FOV }}>
         {escritorio ? <LuzesEscritorio /> : <Luzes />}
         <Camera pos={camPos} alvo={camAlvo} roll={roll} />
@@ -371,6 +419,7 @@ export const Esquete3D = ({ esquete }) => {
         {mostraCodex && !bloqueia('codex') && <Robo p={pos.codex} t={t} fala={boca('codex')} olhar={escritorio ? -0.5 : -0.4} />}
         {mostraClaude && !bloqueia('claude') && <Polvo p={pos.claude} t={t} fala={boca('claude')} olhar={escritorio ? 0.5 : 0.4} />}
       </ThreeCanvas>
+      )}
 
       {/* clima: vinheta escura nas bordas (puxa o olho pro rosto) */}
       <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 45%, rgba(8,4,24,.55) 100%)', pointerEvents: 'none' }} />
@@ -388,11 +437,16 @@ export const Esquete3D = ({ esquete }) => {
       ))}
       {esquete.trilha ? <Audio src={staticFile(esquete.trilha.arquivo)} volume={volMusica} loop /> : null}
 
+      {motion && !fimCard ? <CenaMotion quem={motion.quem} k={t - motion.inicio + 0.06} t={t} falando={noAr && fala.quem === motion.quem} /> : null}
+
       {/* inserto (a história virando coisa na tela) */}
-      {insertoFala && !fimCard ? <Inserto x={insertoFala.inserto} k={t - insertoFala.inicio} dur={insertoFala.ocupa ?? insertoFala.duracao} /> : null}
+      {insertoFala && !fimCard ? (
+        // na cena motion o inserto é o protagonista: desce pro meio da tela e cresce
+        <AbsoluteFill style={motion ? { transform: 'translateY(290px)' } : undefined}><Inserto x={insertoFala.inserto} k={t - insertoFala.inicio} dur={insertoFala.ocupa ?? insertoFala.duracao} /></AbsoluteFill>
+      ) : null}
 
       {/* emoji em cima da cabeça */}
-      {emojiPos && !fimCard ? (
+      {emojiPos && !fimCard && !motion ? (
         <div style={{ position: 'absolute', left: emojiPos[0] - 70, top: emojiPos[1] - 120 + Math.sin(t * 6) * 8, width: 140, textAlign: 'center', fontSize: 120,
           transform: `scale(${Math.min(1, kEmoji / 0.12) * (1 + Math.max(0, 0.25 - kEmoji) * 1.6)}) rotate(${Math.sin(t * 5) * 8}deg)`, filter: 'drop-shadow(0 6px 0 rgba(0,0,0,.35))' }}>
           {fala.emoji}

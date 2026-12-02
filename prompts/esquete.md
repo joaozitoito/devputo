@@ -58,7 +58,9 @@ Se a história não é "dois jeitos de construir a mesma coisa", é "escritorio"
 
 ## Direção (o estúdio faz sozinho)
 O estúdio corta pro rosto de quem está falando, faz plano de reação e coloca os efeitos. Você só marca o que muda a cena:
-- "camera" (opcional): "geral" (todo mundo, use na primeira fala ou numa virada grande), "obra" (só com eventos de obra), "tela" (close no monitor: use quando um "inserto" de tela acontece). Sem "camera", o estúdio mostra quem fala.
+- "camera" (opcional): "geral" (todo mundo, use na primeira fala ou numa virada grande), "obra" (só com eventos de obra), "tela" (close no monitor: use quando um "inserto" de tela acontece), "baixo" (câmera no chão olhando pra cima: poder, gancho, chamada), "cima" (de cima pra baixo: derrota, vergonha, susto). Sem "camera", o estúdio mostra quem fala. Varie: nunca 3 falas seguidas no mesmo ângulo.
+- "cena" (opcional): "motion" troca o 3D por uma tela 2D de explicador (fundo roxo, mascote pequeno de quem fala, o inserto grande no centro). Use nas falas que EXPLICAM algo com inserto (galeria, versus, terminal, checklist), em blocos de 1 a 3 falas, alternando com o 3D nas reações e piadas. Em formato "explicador", metade ou mais das falas é motion.
+- insertos extras: {"tipo":"galeria","em_palavras":["cena","som"],"itens":[{"rotulo":"cena"},{"rotulo":"som"}]} (etiquetas que pulam na palavra falada; com "estilo": "animado"|"celular"|"novela"|"3d" viram miniaturas animadas) e {"tipo":"versus","esquerda":{"icone":"🎞️","titulo":"IA de vídeo","sub":"...","valor":"$$$"},"direita":{...},"carimbo":"NÃO É ISSO","carimbo_na_palavra":"vídeo"}.
 - "pose" do dev: "parado", "apontar" (pedindo/acusando), "facepalm", "surtar" (braços pra cima tremendo).
 - "reacao" (opcional): quem REAGE em silêncio logo depois da fala (ex.: "dev" depois do chefe dizer o valor). O estúdio mostra o rosto dele por meio segundo antes da próxima fala. Use em 2 a 4 falas, nas mais fortes.
 - "emoji" (opcional): o que aparece em cima da cabeça de quem fala: "💢" (raiva), "❗" (susto), "❓" (confuso), "💧" (suor/nervoso), "💀" (morreu por dentro), "✨" (deu certo). Use em 3 a 5 falas.
@@ -95,6 +97,11 @@ O que todos fazem e a gente passa a fazer sempre:
 6. **Ranking ou contagem quando der.** "3º lugar... 2º... e o 1º" segura até o fim.
 7. **Loop.** A última fala emenda na primeira (a mesma palavra ou o mesmo número volta), pra quem assistiu ver de novo sem perceber.
 8. **Chamada com valor.** Antes do "comenta X", diga o que chega no direct em palavra concreta ("o link e o passo a passo de graça"), nunca só "comenta aí".
+
+## Quando o vídeo apresenta repositório, skill ou ferramenta (regra fixa)
+- **Estrelas na tela, sempre:** um inserto {"tipo":"contador","rotulo":"⭐ ESTRELAS NO GITHUB","ate": N} com o número REAL de estrelas que veio no pedido (dados do repositório). Sem número no pedido, não invente: deixe o contador de fora.
+- **Explique pelo README:** o que ela faz, como instala (o comando de verdade) e o que a pessoa pede depois. Use só o que o README diz; nada de função inventada.
+- **Siga o roteiro da referência:** quando o pedido trouxer a transcrição de um vídeo de referência, mantenha a mesma ordem de beats e o mesmo tipo de frase, trocando só o que seria mentira na nossa boca (números, "eu criei") e o elenco.
 
 ## Dois formatos (escolha pelo tema)
 - **"esquete"** (o de sempre): conversa com conflito, ping-pong e virada. Pra situação de dev, chefe, cliente, Codex apanhando.

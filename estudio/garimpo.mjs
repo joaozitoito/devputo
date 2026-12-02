@@ -84,7 +84,7 @@ for (const p of pautas ?? []) {
   const id = `fer-${carimbo}-${p.id}`.slice(0, 80);
   const arquivo = `pautas/${id}.json`;
   // números e link sempre do GitHub, não do texto do Claude
-  const ferramenta = { ...p.ferramenta, repo: ficha.repo, url: ficha.url, estrelas: ficha.estrelas, linguagem: ficha.linguagem, licenca: ficha.licenca };
+  const ferramenta = { ...p.ferramenta, repo: ficha.repo, url: ficha.url, estrelas: ficha.estrelas, linguagem: ficha.linguagem, licenca: ficha.licenca, readme: ficha.readme.slice(0, 2500) };
   // a palavra do funil é o plano B da vez (OVO, TIJOLO...), não o nome da ferramenta
   const planoB = config.funil?.usar_planos_b === false ? null : proximoPlanoB();
   const funil = p.funil?.mensagem ? {

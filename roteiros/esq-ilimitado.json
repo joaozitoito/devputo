@@ -1,0 +1,183 @@
+{
+  "titulo": "Uma skill do Claude faz Reels animados infinitos",
+  "formato": "explicador",
+  "gancho": "UMA SKILL DO CLAUDE FAZ REELS INFINITOS",
+  "chamada_follow": "SEGUE PRA MAIS IA QUE TRABALHA POR TI",
+  "cenario": "escritorio",
+  "legenda_post": "O Claude escreve o Reel inteiro em código: cena, som e legenda. Não é IA de vídeo, então não gasta crédito. 💬 Comenta ILIMITADO que eu te mando o link da skill. Tu pagaria crédito ou escreveria o vídeo?",
+  "hashtags": [
+    "#claude",
+    "#ia",
+    "#programacao",
+    "#reels",
+    "#dev"
+  ],
+  "funil": {
+    "palavra": "ILIMITADO",
+    "link": "https://github.com/mromidev/claude-animated-shorts",
+    "texto_extra": "a skill que faz o Claude escrever Reels animados em código (Remotion), grátis. instala no Claude Code, pede o Reel e ele monta cena, som e legenda. lê o README antes."
+  },
+  "falas": [
+    {
+      "quem": "dev",
+      "texto": "Uma skill do Claude faz Reels animados infinitos.",
+      "etiqueta": "REELS INFINITOS",
+      "emoji": "❗",
+      "camera": "baixo"
+    },
+    {
+      "quem": "dev",
+      "texto": "Esse vídeo aqui? Foi ele que fez.",
+      "pose": "apontar",
+      "etiqueta": "FEITO PELO CLAUDE",
+      "emoji": "✨",
+      "camera": "cima"
+    },
+    {
+      "quem": "claude",
+      "texto": "Eu escrevo o vídeo inteiro em código.",
+      "etiqueta": "O VÍDEO É CÓDIGO",
+      "inserto": {
+        "tipo": "terminal",
+        "linhas": [
+          "> faz um reel sobre wi-fi lento",
+          "Write(cena.jsx)",
+          "Write(sons.py)",
+          "Write(legenda.jsx) ✔"
+        ]
+      },
+      "cena": "motion"
+    },
+    {
+      "quem": "claude",
+      "texto": "Cena, som e legenda.",
+      "inserto": {
+        "tipo": "galeria",
+        "em_palavras": [
+          "cena",
+          "som",
+          "legenda"
+        ],
+        "itens": [
+          {
+            "rotulo": "cena"
+          },
+          {
+            "rotulo": "som"
+          },
+          {
+            "rotulo": "legenda"
+          }
+        ]
+      },
+      "cena": "motion"
+    },
+    {
+      "quem": "claude",
+      "texto": "Não é IA de vídeo. É código.",
+      "etiqueta": "NÃO É IA DE VÍDEO",
+      "inserto": {
+        "tipo": "versus",
+        "carimbo": "NÃO É ISSO",
+        "carimbo_na_palavra": "vídeo",
+        "esquerda": {
+          "icone": "🎞️",
+          "titulo": "IA de vídeo",
+          "sub": "crédito acaba a cada vídeo",
+          "valor": "$$$"
+        },
+        "direita": {
+          "icone": "</>",
+          "titulo": "código",
+          "sub": "créditos gastos",
+          "valor": "0"
+        }
+      },
+      "cena": "motion"
+    },
+    {
+      "quem": "dev",
+      "texto": "Então não gasta crédito.",
+      "numero": "R$ 0",
+      "etiqueta": "ZERO CRÉDITO",
+      "emoji": "❗"
+    },
+    {
+      "quem": "claude",
+      "texto": "Qualquer estilo: animado, tela de celular, novela... até 3D.",
+      "etiqueta": "QUALQUER ESTILO",
+      "inserto": {
+        "tipo": "galeria",
+        "em_palavras": [
+          "animado",
+          "celular",
+          "novela",
+          "3D"
+        ],
+        "itens": [
+          {
+            "rotulo": "animado",
+            "estilo": "animado"
+          },
+          {
+            "rotulo": "celular",
+            "estilo": "celular"
+          },
+          {
+            "rotulo": "novela",
+            "estilo": "novela"
+          },
+          {
+            "rotulo": "3D",
+            "estilo": "3d"
+          }
+        ]
+      },
+      "cena": "motion"
+    },
+    {
+      "quem": "dev",
+      "texto": "Esse perfil inteiro é feito assim. Quase vinte mil views.",
+      "etiqueta": "ESSE PERFIL INTEIRO",
+      "inserto": {
+        "tipo": "contador",
+        "rotulo": "VIEWS",
+        "ate": 20000
+      },
+      "camera": "geral"
+    },
+    {
+      "quem": "claude",
+      "texto": "Tá numa skill pronta e grátis. É só instalar e pedir o teu Reel.",
+      "etiqueta": "É SÓ INSTALAR",
+      "inserto": {
+        "tipo": "galeria",
+        "em_palavras": [
+          "grátis",
+          "instalar",
+          "Reel"
+        ],
+        "itens": [
+          {
+            "rotulo": "skill grátis"
+          },
+          {
+            "rotulo": "instala"
+          },
+          {
+            "rotulo": "pede o Reel"
+          }
+        ]
+      },
+      "cena": "motion"
+    },
+    {
+      "quem": "dev",
+      "texto": "Comenta ILIMITADO que eu te mando o link.",
+      "pose": "apontar",
+      "etiqueta": "COMENTA ILIMITADO",
+      "emoji": "❗",
+      "camera": "baixo"
+    }
+  ]
+}

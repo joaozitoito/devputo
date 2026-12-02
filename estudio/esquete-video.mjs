@@ -72,7 +72,7 @@ const falas = roteiro.falas.map((f, i) => {
   let reacao_de = null;
   if (f.reacao) { reacao_de = t - RESPIRO + 0.05; t += REACAO; }
   return {
-    quem: f.quem, texto: f.texto, pose: f.pose, camera: f.camera ?? null, evento: f.evento ?? null,
+    quem: f.quem, texto: f.texto, pose: f.pose, camera: f.camera ?? null, cena: f.cena ?? null, evento: f.evento ?? null,
     etiqueta: f.etiqueta ?? null, numero: f.numero ?? null, emoji: f.emoji ?? null,
     reacao: f.reacao ?? null, reacao_de: reacao_de == null ? null : n3(reacao_de), inserto: f.inserto ?? null,
     pausa_antes: f.pausa_antes ?? 0, inicio: n3(inicio), duracao, ocupa: n3(ocupa),
