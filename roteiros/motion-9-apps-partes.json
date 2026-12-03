@@ -1,0 +1,37 @@
+[
+ {
+  "quem": "dev",
+  "frases": [
+   "Tu paga quase dois mil reais por mês em app que tem versão de graça no GitHub.",
+   "Eu somei nove assinaturas que todo criador usa: mil setecentos e sessenta e sete reais.",
+   "Por mês.",
+   "Em cinco anos, mais de cem mil.",
+   "Bora trocar.",
+   "Notion? AppFlowy.",
+   "Mesma coisa, com IA rodando no teu PC.",
+   "Calendly vira Cal.com, link de agenda no teu domínio.",
+   "Asana vira OpenProject, e ninguém te cobra por usuário.",
+   "Wispr Flow? OpenWhispr.",
+   "Tu fala, ele digita.",
+   "Loom vira Cap: grava a tela e já sai com o link.",
+   "ElevenLabs tem o VoiceStudio, que clona voz offline.",
+   "E sim, eu tô usando o pago pra te contar isso.",
+   "Intercom vira Chatwoot: WhatsApp, Insta e e-mail numa caixa só.",
+   "Higgsfield? Open Generative AI, mais de oitocentos modelos de imagem e vídeo.",
+   "E o mais caro de todos: Semrush, oitocentos e quatro reais por mês.",
+   "O OpenSEO faz de graça.",
+   "Conta zerada.",
+   "Comenta NOVE que eu te mando os nove links e como instalar cada um."
+  ],
+  "pausas": {
+   "0": 0.5,
+   "1": 0.3,
+   "2": 0.7,
+   "3": 0.9,
+   "4": 0.5,
+   "16": 0.6,
+   "17": 0.5,
+   "18": 0.9
+  }
+ }
+]

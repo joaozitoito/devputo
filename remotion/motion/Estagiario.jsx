@@ -23,7 +23,7 @@ export function sonsEstagiario(linha) {
   return s;
 }
 
-function quando(linha) {
+export function quando(linha) {
   return (i, palavra, n = 0) => {
     const f = linha.frases[i];
     const achou = f.palavras.filter((p) => norm(p.w).startsWith(norm(palavra)));
@@ -263,7 +263,7 @@ export const Estagiario = ({ linha }) => {
 };
 
 // card final: foto do perfil num círculo neon + SEGUIR clicado
-function Final({ k }) {
+export function Final({ k }) {
   const clique = k - 0.9;
   const ok = clique > 0.1;
   const giro = k * 30;
