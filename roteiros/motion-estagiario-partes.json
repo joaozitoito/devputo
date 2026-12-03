@@ -1,5 +1,49 @@
 [
- {"quem":"dev","frases":["Meu Claude Code arrumou um estagiário.","E quem paga é o Google.","Essa semana o Google mudou os termos: o Claude Code agora pode chamar o Antigravity.","Tá escrito lá, com o nome do Claude.","Antes disso? Era motivo de ban.","Na prática, o Claude passa o trabalho chato pro Gemini: revisar código, caçar bug, ler aquele log de duas mil linhas."]},
- {"quem":"claude","frases":["E isso gasta a cota do Google. Não a minha."]},
- {"quem":"dev","frases":["No plano grátis, a cota volta toda semana.","Eu tenho o de estudante: volta a cada cinco horas.","O que dá ban é programa que copia o teu login.","Usa o Antigravity oficial e pronto.","Pra instalar, nem precisa de mim: pede pro Claude Code instalar, e entra com o Google uma vez.","Comenta GEMINI, que eu te mando o link oficial e o passo a passo.","Meu Claude ganhou um estagiário.","E o teu, vai trabalhar sozinho?"]}
+ {
+  "quem": "dev",
+  "frases": [
+   "Meu Claude Code arrumou um estagiário.",
+   "E quem paga é o Google.",
+   "Essa semana o Google mudou os termos: o Claude Code agora pode chamar o Antigravity.",
+   "Tá escrito lá, com o nome do Claude.",
+   "Antes disso? Era motivo de ban.",
+   "Na prática, o Claude passa o trabalho chato pro Gemini: revisar código, caçar bug, ler aquele log de duas mil linhas."
+  ],
+  "pausas": {
+   "0": 0.6,
+   "1": 1.1,
+   "3": 0.7,
+   "4": 1.2,
+   "5": 0.7
+  }
+ },
+ {
+  "quem": "claude",
+  "frases": [
+   "E isso gasta a cota do Google. Não a minha."
+  ],
+  "pausas": {
+   "0": 0.8
+  }
+ },
+ {
+  "quem": "dev",
+  "frases": [
+   "No plano grátis, a cota volta toda semana.",
+   "Eu tenho o de estudante: volta a cada cinco horas.",
+   "O que dá ban é programa que copia o teu login.",
+   "Usa o Antigravity oficial e pronto.",
+   "Pra instalar, nem precisa de mim: pede pro Claude Code instalar, e entra com o Google uma vez.",
+   "Comenta GEMINI, que eu te mando o link oficial e o passo a passo.",
+   "Meu Claude ganhou um estagiário.",
+   "E o teu, vai trabalhar sozinho?"
+  ],
+  "pausas": {
+   "1": 0.8,
+   "2": 1.3,
+   "3": 0.6,
+   "4": 0.8,
+   "5": 1.0
+  }
+ }
 ]

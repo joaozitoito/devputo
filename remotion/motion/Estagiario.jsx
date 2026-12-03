@@ -1,9 +1,8 @@
 // "Meu Claude Code arrumou um estagiário" — explicador em motion neon (Antigravity/Gemini no Claude Code).
 // linha = { total, frases: [{ texto, quem, ini, fim, palavras: [{ w, ini, fim }] }] } (estudio/linha-do-tempo.py)
 import React from 'react';
-import { AbsoluteFill, useCurrentFrame } from 'remotion';
-import { Mascote } from '../tres/Esquete3D.jsx';
-import { Anel, Barra, BotaoGoogle, Card, Carimbo, cl, entra, Fundo, Google, IconeClaude, IconeGemini, Legenda, LIMA, Manchete, MONO, pop, ROXO, Rotulo, sai, SANS, Selo, Sub, Terminal, Titulo, VERM } from './kit.jsx';
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
+import { Anel, Barra, BotaoGoogle, Card, Carimbo, cl, entra, suave, Polvo, Fundo, Google, IconeClaude, IconeGemini, Legenda, LIMA, Manchete, MONO, pop, ROXO, Rotulo, sai, SANS, Selo, Sub, Terminal, Titulo, VERM } from './kit.jsx';
 
 const FPS = 30;
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w]/g, '');
@@ -12,12 +11,15 @@ const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').rep
 export function sonsEstagiario(linha) {
   const F = linha.frases, W = quando(linha);
   const s = [];
-  F.forEach((f, i) => s.push([f.ini - 0.1, 'whoosh', 0.22]));
+  F.forEach((f, i) => s.push([f.ini - 0.12, i % 2 ? 'swish' : 'whoosh', 0.38]));
+  // antes dos golpes: sobe o riser e a trilha some ('_mudo' é lido pelo mixar.py), aí vem o soco
+  [[4, 'ban'], [9, 'login']].forEach(([i, p]) => { const q = W(i, p); s.push([q - 0.9, 'riser', 0.35], [q - 0.55, '_mudo', 0], [q, 'soco', 0.5]); });
+  s.push([W(1, 'google'), 'soco', 0.35], [W(6, 'isso') - 0.1, 'pop', 0.5]);
   s.push([W(0, 'estagiario'), 'pop', 0.4], [W(1, 'google'), 'impacto', 0.35], [W(2, 'chamar'), 'swish', 0.3], [W(3, 'nome'), 'ding', 0.35], [W(4, 'ban'), 'impacto', 0.55], [W(4, 'ban'), 'glitch', 0.3]);
   ['revisar', 'cacar', 'log'].forEach((p) => s.push([W(5, p), 'pop', 0.35]));
-  s.push([W(6, 'minha'), 'ding', 0.4], [W(8, 'cinco'), 'brilho', 0.35], [W(9, 'login'), 'erro', 0.4], [W(9, 'login') + 0.4, 'impacto', 0.5], [W(10, 'oficial'), 'ding', 0.35]);
+  s.push([W(6, 'minha'), 'ding', 0.4], [W(8, 'cinco'), 'brilho', 0.35], [W(9, 'login'), 'erro', 0.4], [W(9, 'login') + 0.1, 'impacto', 0.5], [W(10, 'oficial'), 'ding', 0.35]);
   s.push([W(11, 'google') - 0.05, 'toc', 0.5], [W(12, 'gemini'), 'teclado', 0.3], [W(12, 'link'), 'pop', 0.35], [W(12, 'passo'), 'pop', 0.35], [W(13, 'estagiario'), 'pop', 0.4]);
-  s.push([linha.total + 0.6, 'toc', 0.5], [linha.total + 0.65, 'brilho', 0.4]);
+  s.push([linha.total + 1.25, 'toc', 0.5], [linha.total + 1.3, 'brilho', 0.4]);
   return s;
 }
 
@@ -38,13 +40,10 @@ export const Estagiario = ({ linha }) => {
   const fimVideo = linha.total + 0.35;
   const frase = F.find((f) => t >= f.ini - 0.03 && t <= f.fim + 0.25);
 
-  let conteudo = null, manchete = null;
-  const c = cena < 0 ? 0 : cena;
+  const cenaDe = (c) => {
   const ki = k(ini(c));
-
-  if (t >= fimVideo) {
-    conteudo = <Final k={k(fimVideo)} />;
-  } else if (c === 0 || c === 13) {
+  let conteudo = null, manchete = null;
+  if (c === 0 || c === 13) {
     // dupla: Claude Code + Gemini "estagiário"
     const kE = k(W(c, 'estagiario'));
     conteudo = <>
@@ -135,10 +134,10 @@ export const Estagiario = ({ linha }) => {
         <Barra de={100} ate={100} k={1} />
       </Card>
       {/* o clawdzinho falando */}
-      <div style={{ position: 'absolute', top: 900, width: '100%', display: 'flex', justifyContent: 'center' }}>
-        <div style={{ transform: `scale(${2.4 * pop(ki + 0.05)})`, transformOrigin: 'top center' }}><Mascote quem="claude" t={t} falando={t < F[6].fim} /></div>
+      <div style={{ position: 'absolute', top: 690, width: '100%', display: 'flex', justifyContent: 'center' }}>
+        <div style={{ transform: `scale(${pop(ki + 0.05)})`, transformOrigin: 'bottom center' }}><Polvo t={t} px={26} falando={(() => { const w = F[6].palavras.find((p) => t >= p.ini && t < p.fim); return w ? Math.abs(Math.sin(((t - w.ini) / Math.max(0.08, w.fim - w.ini)) * Math.PI)) : 0; })()} /></div>
       </div>
-      <div style={{ position: 'absolute', top: 890, left: 650, ...entra(kM) }}><div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 40, background: 'white', color: '#111', padding: '14px 24px', borderRadius: 22, borderBottomLeftRadius: 4 }}>não a minha 😌</div></div>
+      <div style={{ position: 'absolute', top: 820, left: 700, ...entra(kM) }}><div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 40, background: 'white', color: '#111', padding: '14px 24px', borderRadius: 22, borderBottomLeftRadius: 4 }}>não a minha 😌</div></div>
     </>;
     manchete = ['QUEM GASTA?', ki];
   } else if (c === 7) {
@@ -179,8 +178,8 @@ export const Estagiario = ({ linha }) => {
           <span style={{ padding: '10px 18px', borderRadius: 10, border: `2px dashed ${VERM}`, color: VERM, opacity: cl((kL + 0.1) / 0.2) }}>☠ ???</span>
         </div>
       </Card>
-      <Carimbo texto="ACESSO SUSPENSO" sub="QUEM BURLA PERDE" k={kL - 0.4} y={960} size={88} />
-      <Anel k={kL - 0.4} y={960} r={340} cor={VERM} />
+      <Carimbo texto="ACESSO SUSPENSO" sub="QUEM BURLA PERDE" k={kL - 0.1} y={960} size={88} />
+      <Anel k={kL - 0.1} y={960} r={340} cor={VERM} />
     </>;
     manchete = ['⚠ O QUE DÁ BAN', ki, VERM];
   } else if (c === 10) {
@@ -229,30 +228,57 @@ export const Estagiario = ({ linha }) => {
     </>;
     manchete = ['E O TEU?', ki];
   }
+  return [conteudo, manchete];
+  };
 
+  // troca de cena "depth push": a que sai afunda e desfoca, a que entra vem da frente (0,45 s)
+  const c = cena < 0 ? 0 : cena;
+  const [conteudo, manchete] = cenaDe(c);
+  const kT = k(ini(c));
+  const TROCA = 0.45;
+  const e = suave(cl(kT / TROCA));
+  const saindo = c > 0 && kT < TROCA ? cenaDe(c - 1)[0] : null;
   const m = manchete;
+  // câmera: base 1,1x (cards ocupam mais a tela), empurra 5% ao longo da cena, soco de zoom + tremida no impacto
+  const impactos = sonsEstagiario(linha).filter(([, som]) => ['impacto', 'soco', 'erro', 'crack'].includes(som)).map(([q]) => q);
+  const ultimo = impactos.filter((q) => q <= t).pop();
+  const dI = ultimo === undefined ? 9 : t - ultimo;
+  const soco = dI < 0.5 ? Math.exp(-dI * 9) : 0;
+  const drift = Math.sin(t * 0.7) * 6;
+  const camera = `translate(${drift + (soco ? Math.sin(t * 90) * 18 * soco : 0)}px, ${(soco ? Math.cos(t * 77) * 14 * soco : 0)}px) scale(${1.06 + 0.03 * suave(cl(kT / 4)) + 0.08 * soco}) rotate(${soco * Math.sin(t * 60) * 1.2}deg)`;
+  const flash = soco * 0.6;
   return (
     <AbsoluteFill style={{ overflow: 'hidden' }}>
       <Fundo t={t} />
-      {conteudo}
+      <AbsoluteFill style={{ transform: `translateY(150px) ${camera}`, transformOrigin: '50% 0%' }}>
+      {saindo ? <AbsoluteFill style={{ opacity: 1 - e, transform: `scale(${1 - 0.08 * e})`, filter: `blur(${10 * e}px)` }}>{saindo}</AbsoluteFill> : null}
+      {t >= fimVideo ? null : <AbsoluteFill style={saindo ? { opacity: e, transform: `scale(${1.06 - 0.06 * e})` } : undefined}>{conteudo}</AbsoluteFill>}
+      </AbsoluteFill>
+      {t >= fimVideo ? <Final k={k(fimVideo)} /> : null}
+      {flash > 0 ? <AbsoluteFill style={{ background: 'white', opacity: flash, mixBlendMode: 'overlay' }} /> : null}
       {m && t < fimVideo ? <Manchete texto={m[0]} k={m[1]} cor={m[2]} /> : null}
       {t < fimVideo ? <Legenda frase={frase} t={t} /> : null}
     </AbsoluteFill>
   );
 };
 
-// card final: segue @devputo (botão clicado)
+// card final: foto do perfil num círculo neon + SEGUIR clicado
 function Final({ k }) {
-  const clique = k - 0.6;
+  const clique = k - 0.9;
   const ok = clique > 0.1;
+  const giro = k * 30;
   return (
-    <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, ${LIMA}, #3c5d10 60%, #0b1205)`, alignItems: 'center', justifyContent: 'center', opacity: cl(k / 0.12) }}>
-      <div style={{ position: 'absolute', inset: 0, background: `repeating-conic-gradient(from ${k * 40}deg, rgba(255,255,255,.12) 0 6deg, transparent 6deg 18deg)` }} />
-      <div style={{ transform: `scale(${pop(k)})`, textAlign: 'center' }}>
-        <div style={{ transform: 'scale(2.6)', margin: '0 auto 140px', width: 170 }}><Mascote quem="dev" t={k} falando={false} /></div>
-        <div style={{ fontFamily: '"Anton", Impact, sans-serif', fontSize: 120, color: 'white', WebkitTextStroke: '8px #111', paintOrder: 'stroke fill' }}>@DEVPUTO</div>
-        <div style={{ marginTop: 30, display: 'inline-block', padding: '22px 70px', borderRadius: 999, background: ok ? 'white' : LIMA, border: '6px solid #111', fontFamily: '"Anton", Impact, sans-serif', fontSize: 80, color: '#111', transform: `scale(${clique > 0 && clique < 0.1 ? 0.92 : 1})` }}>{ok ? 'SEGUINDO ✓' : 'SEGUIR'}</div>
+    <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 42%, #9fdc2c, #2f4a0b 55%, #070b03)`, alignItems: 'center', justifyContent: 'center', opacity: suave(cl(k / 0.3)) }}>
+      <div style={{ position: 'absolute', inset: -200, background: `repeating-conic-gradient(from ${giro}deg at 50% 42%, rgba(255,255,255,.10) 0 5deg, transparent 5deg 15deg)` }} />
+      <div style={{ textAlign: 'center', transform: `scale(${0.94 + 0.06 * suave(cl(k / 0.6))})` }}>
+        <div style={{ position: 'relative', width: 560, height: 560, margin: '0 auto' }}>
+          <div style={{ position: 'absolute', inset: -18, borderRadius: '50%', border: `10px solid ${LIMA}`, boxShadow: `0 0 60px ${LIMA}, inset 0 0 40px ${LIMA}88` }} />
+          <Img src={staticFile('expressoes/puto.jpg')} style={{ width: 560, height: 560, borderRadius: '50%', objectFit: 'cover', border: '8px solid #0b0d0b' }} />
+        </div>
+        <div style={{ fontFamily: '"Anton", Impact, sans-serif', fontSize: 130, color: 'white', marginTop: 60, WebkitTextStroke: '10px #111', paintOrder: 'stroke fill', textShadow: '0 10px 0 #111' }}>@DEVPUTO</div>
+        <div style={{ marginTop: 30, display: 'inline-block', padding: '24px 80px', borderRadius: 999, background: ok ? 'white' : LIMA, border: '6px solid #111', boxShadow: '0 10px 0 #111', fontFamily: '"Anton", Impact, sans-serif', fontSize: 84, color: '#111', transform: `scale(${clique > 0 && clique < 0.1 ? 0.92 : 1})` }}>{ok ? 'SEGUINDO ✓' : 'SEGUIR'}</div>
       </div>
     </AbsoluteFill>
   );
 }
+

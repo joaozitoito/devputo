@@ -10,20 +10,23 @@ export const SANS = '"Inter", "Inter Display", system-ui, sans-serif';
 
 export const cl = (x) => Math.max(0, Math.min(1, x));
 export const sai = (x) => 1 - Math.pow(1 - cl(x), 3);
-// "pop" com passada: 0 -> 1.08 -> 1
-export const pop = (k, d = 0.32) => {
+// curva da casa (Onda): cubic-bezier(0.16, 1, 0.3, 1), aproximada por expo-out
+export const suave = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(2, -10 * x));
+// "pop" só pra momentos de destaque (selo, carimbo): sobe ~3% e assenta
+export const pop = (k, d = 0.45) => {
   if (k <= 0) return 0;
-  const x = cl(k / d), c = 1.9;
+  const x = cl(k / d), c = 1.2;
   return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2);
 };
-// estilo de entrada padrão: sobe, aparece e dá o pop
-export const entra = (k, dy = 40) => ({ opacity: cl(k / 0.12), transform: `translateY(${(1 - sai(k / 0.3)) * dy}px) scale(${0.9 + 0.1 * Math.min(1, pop(k))})` });
+// entrada padrão (0,6 s): sobe 24 px e aparece, sem quique
+export const entra = (k, dy = 24) => ({ opacity: suave(cl(k / 0.4)), transform: `translateY(${(1 - suave(cl(k / 0.6))) * dy}px) scale(${0.97 + 0.03 * suave(cl(k / 0.6))})` });
 
 export function Fundo({ t }) {
   return (
     <div style={{ position: 'absolute', inset: 0, background: '#050605', overflow: 'hidden' }}>
       <div style={{ position: 'absolute', inset: -60, backgroundImage: `linear-gradient(rgba(196,242,74,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(196,242,74,.055) 1px, transparent 1px)`, backgroundSize: '60px 60px', transform: `translateY(${(t * 8) % 60}px)` }} />
       <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 38%, rgba(196,242,74,.10), transparent 55%), radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(0,0,0,.85))' }} />
+      <svg style={{ position: 'absolute', inset: 0, opacity: 0.07, mixBlendMode: 'screen' }} width="1080" height="1920"><filter id="grao"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={Math.floor(t * 24)} /></filter><rect width="100%" height="100%" filter="url(#grao)" /></svg>
     </div>
   );
 }
@@ -156,7 +159,7 @@ export function Barra({ de = 100, ate = 100, k, cor = LIMA, h = 22 }) {
 }
 
 // legenda: até 3 palavras; a palavra da vez fica numa moldura neon (como seleção)
-export function Legenda({ frase, t, y = 1440 }) {
+export function Legenda({ frase, t, y = 1590 }) {
   if (!frase) return null;
   const ps = frase.palavras;
   let i = ps.findLastIndex((p) => t >= p.ini - 0.03);
@@ -181,4 +184,42 @@ export function Legenda({ frase, t, y = 1440 }) {
       })}
     </div>
   );
+}
+
+// polvinho em pixel art (personagem nosso): grade gerada por código, tentáculos ondulam, pisca e fala
+export function Polvo({ t, falando = 0, px = 24 }) {
+  const W = 20, H = 19, cor = { o: '#f07a3a', d: '#c4521d', h: '#ffb98a', e: '#14100e', w: '#ffffff', m: '#3a0f08', l: '#ff7d8c', c: '#4a1a08' };
+  const g = Array.from({ length: H }, () => Array(W).fill(null));
+  for (let y = 0; y < 12; y++) for (let x = 0; x < W; x++) {
+    const v = ((x - 9.5) / 8.6) ** 2 + ((y - 6.5) / 6.4) ** 2;
+    if (v < 1) g[y][x] = (x > 14 || y > 9) ? 'd' : ((x - 6) ** 2 + (y - 3) ** 2 < 4 ? 'h' : 'o');
+  }
+  // tentáculos: 6 colunas que ondulam (cada uma com fase própria) e enrolam na ponta
+  [2, 5, 8, 11, 14, 17].forEach((x0, i) => {
+    for (let y = 11; y < H; y++) {
+      const dx = Math.round(1.3 * Math.sin(t * 5 + y * 0.9 + i * 1.7) * ((y - 10) / 8));
+      const x = x0 + dx + (y === H - 1 ? (i < 3 ? -1 : 1) : 0);
+      for (const xx of [x, x + 1]) if (xx >= 0 && xx < W && (y < H - 1 || xx === x)) g[y][xx] = y > 15 ? 'd' : 'o';
+    }
+  });
+  const pisca = (t % 3.1) < 0.13;
+  const olho = Math.round(Math.sin(t * 0.8));
+  [[5, 5], [12, 5]].forEach(([ox, oy]) => {
+    if (pisca) { for (let x = ox; x < ox + 3; x++) g[oy + 1][x] = 'e'; return; }
+    for (let y = oy; y < oy + 3; y++) for (let x = ox; x < ox + 3; x++) g[y][x] = 'w';
+    g[oy + 1][ox + 1 + olho] = 'e'; g[oy + 2][ox + 1 + olho] = 'e';
+  });
+  g[8][4] = 'l'; g[8][16] = 'l';
+  if (falando > 0.15) { for (let x = 9; x < 11; x++) { g[8][x] = 'm'; if (falando > 0.55) g[9][x] = 'm'; } g[falando > 0.55 ? 9 : 8][9] = falando > 0.55 ? 'l' : 'm'; }
+  else { g[8][9] = 'm'; g[8][10] = 'm'; }
+  const rects = [];
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    if (g[y][x]) rects.push(<rect key={x + '_' + y} x={x} y={y} width="1.02" height="1.02" fill={cor[g[y][x]]} />);
+    else if ([[1, 0], [-1, 0], [0, 1], [0, -1]].some(([a, b]) => g[y + b]?.[x + a] && !['l'].includes(g[y + b][x + a]))) rects.push(<rect key={'c' + x + '_' + y} x={x} y={y} width="1.02" height="1.02" fill={cor.c} />);
+  }
+  const quica = Math.round(Math.abs(Math.sin(t * 3.2)) * 1.5);
+  return <svg width={W * px} height={(H + 2) * px} viewBox={`0 ${-2} ${W} ${H + 2}`} shapeRendering="crispEdges" style={{ overflow: 'visible', filter: 'drop-shadow(0 0 30px rgba(240,122,58,.45))' }}>
+    <ellipse cx="10" cy={H + 0.6} rx={7 - quica} ry="0.7" fill="#000" opacity=".5" />
+    <g transform={`translate(0 ${-quica})`}>{rects}</g>
+  </svg>;
 }
