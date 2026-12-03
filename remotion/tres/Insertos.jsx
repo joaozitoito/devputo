@@ -109,7 +109,7 @@ function Carimbo({ x, k }) {
 // Sem "em", entram espalhados pela fala. estilo "chip" vira etiqueta; os outros viram miniatura animada.
 const quando = (x, i, dur) => x.em?.[i] ?? 0.15 + i * Math.max(0.35, (dur - 0.4) / Math.max(1, (x.itens ?? []).length));
 
-function Mini({ estilo, k }) {
+export function Mini({ estilo, k }) {
   const base = { position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: 18 };
   if (estilo === 'animado') {
     const y = Math.abs(Math.sin(k * 5)) * 110;

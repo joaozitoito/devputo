@@ -54,7 +54,7 @@ function ObraClaude({ t, nasce, dura }) {
 }
 
 // ---------- cena MOTION: fundo 2D + mascote pequeno de quem fala (o conteúdo vem do inserto) ----------
-function Mascote({ quem, t, falando }) {
+export function Mascote({ quem, t, falando }) {
   const pula = falando ? Math.abs(Math.sin(t * 9)) * 14 : Math.sin(t * 2) * 4;
   const px = (x, y, w, h, c) => <div style={{ position: 'absolute', left: x, top: y, width: w, height: h, background: c }} />;
   if (quem === 'claude') return (
