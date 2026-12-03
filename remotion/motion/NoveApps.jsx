@@ -29,8 +29,8 @@ export function sonsNoveApps(linha) {
   const s = [];
   F.forEach((f, i) => s.push([f.ini - 0.12, i % 2 ? 'swish' : 'whoosh', 0.36]));
   APPS.forEach((a, i) => s.push([W(1, 'somei') + 0.4 + i * 0.22, 'toc', 0.3]));
-  s.push([W(2, 'mes'), 'soco', 0.45], [W(3, 'cem'), 'impacto', 0.45], [W(4, 'bora'), 'riser', 0.3]);
-  APPS.forEach((a) => { const q = W(a.f.includes(17) ? 17 : a.f[0], a.w); s.push([q - 0.05, 'crack', 0.35], [q, 'ding', 0.4]); });
+  s.push([W(2, 'mes'), 'sub', 0.6], [W(3, 'cem'), 'sub', 0.5], [W(16, 'oitocentos'), 'sub', 0.7], [W(18, 'conta'), 'sub', 0.7], [W(2, 'mes'), 'soco', 0.45], [W(3, 'cem'), 'impacto', 0.45], [W(4, 'bora'), 'riser', 0.3]);
+  APPS.forEach((a) => { const q = W(a.f.includes(17) ? 17 : a.f[0], a.w); s.push([q - 0.05, 'crack', 0.35], [q + 0.3, 'whoosh', 0.3], [q + 0.62, 'moeda', 0.45], [q + 0.6, 'pop', 0.3], [q + 0.9, 'swish', 0.25]); });
   s.push([W(13, 'pago'), 'erro', 0.35]);
   // o golpe do mais caro: riser, trilha some, soco no preço
   const q804 = W(16, 'oitocentos');
@@ -43,15 +43,16 @@ export function sonsNoveApps(linha) {
 }
 
 // placar: R$ 1.767 descendo a cada troca (rola o número em 0,5 s)
-function Placar({ t, trocas, k }) {
+const DESCONTA = 0.6;
+function Placar({ t, trocas, k, pulso }) {
   if (k <= 0) return null;
   let v = TOTAL;
-  APPS.forEach((a, i) => { v -= a.preco * suave(cl((t - trocas[i]) / 0.5)); });
+  APPS.forEach((a, i) => { v -= a.preco * suave(cl((t - trocas[i] - DESCONTA) / 0.5)); });
   const zero = v < 0.5;
-  const ultimo = trocas.filter((q) => q <= t).pop();
+  const ultimo = trocas.map((q) => q + DESCONTA).filter((q) => q <= t).pop();
   const bate = ultimo !== undefined && t - ultimo < 0.3 ? 1 - (t - ultimo) / 0.3 : 0;
   return <div style={{ position: 'absolute', top: 230, width: '100%', display: 'flex', justifyContent: 'center', ...entra(k) }}>
-    <div style={{ display: 'flex', alignItems: 'baseline', gap: 18, padding: '10px 26px', borderRadius: 14, background: '#0b0d0bdd', border: `2px solid ${zero ? LIMA : VERM}`, boxShadow: `0 0 ${24 + bate * 40}px ${zero ? LIMA : VERM}88`, transform: `scale(${1 + bate * 0.08})` }}>
+    <div style={{ display: 'flex', alignItems: 'baseline', gap: 18, padding: '10px 26px', borderRadius: 14, background: '#0b0d0bdd', border: `2px solid ${zero ? LIMA : VERM}`, boxShadow: `0 0 ${24 + bate * 40 + pulso * 20}px ${zero ? LIMA : VERM}88`, transform: `scale(${1 + bate * 0.08})` }}>
       <span style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 3, color: '#aaa' }}>CONTA DO MÊS</span>
       <span style={{ fontFamily: ANTON, fontSize: 64, color: zero ? LIMA : 'white' }}>{brl(Math.max(0, v))}</span>
     </div>
@@ -60,44 +61,67 @@ function Placar({ t, trocas, k }) {
 
 // a troca: card do pago (preço riscado) em cima, card do grátis entra embaixo com estrelas rolando
 function Troca({ a, n, k, kT, t, extra }) {
-  const risca = suave(cl(kT / 0.35));
-  const est = Math.round(a.est * suave(cl((kT - 0.2) / 1.0)));
+  const risca = suave(cl(kT / 0.3));
+  const voa = suave(cl((kT - 0.3) / 0.35)); // pago encolhe e voa pro placar
+  const sobe = suave(cl((kT - 0.6) / 0.5)); // grátis sobe pro lugar do pago
+  const entraG = suave(cl(kT / 0.45));
+  const est = Math.round(a.est * suave(cl((kT - 0.3) / 1.0)));
+  const yG = 760 - 250 * sobe;
   return <>
-    <div style={{ position: 'absolute', top: 390, left: 90, fontFamily: ANTON, fontSize: 130, color: '#ffffff14', ...entra(k) }}>{String(n + 1).padStart(2, '0')}<span style={{ fontSize: 60 }}>/09</span></div>
-    <Card y={470} k={k} cor={kT > 0 ? '#3a2226' : VERM} brilho={kT > 0 ? 0.2 : 1} style={{ padding: '22px 30px', opacity: kT > 0 ? 0.75 : 1 }}>
-      <Rotulo cor={VERM}>pago · todo mês</Rotulo>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', position: 'relative' }}>
-        <Titulo size={64}>{a.pago}</Titulo>
-        <span style={{ fontFamily: ANTON, fontSize: 70, color: kT > 0 ? '#777' : VERM }}>{kT > 0.25 ? 'R$ 0' : brl(a.preco)}</span>
-        <div style={{ position: 'absolute', left: -10, top: '50%', height: 8, width: `${risca * 104}%`, background: VERM, boxShadow: `0 0 16px ${VERM}`, transform: 'rotate(-2deg)' }} />
+    <div style={{ position: 'absolute', top: 1330, left: 70, fontFamily: ANTON, fontSize: 170, color: '#ffffff10', transform: `translateX(${(1 - suave(cl(k / 0.6))) * -200}px)` }}>{String(n + 1).padStart(2, '0')}<span style={{ fontSize: 70 }}>/09</span></div>
+    {voa < 1 ? <div style={{ position: 'absolute', inset: 0, transform: `translateY(${-230 * voa}px) scale(${1 - 0.7 * voa})`, transformOrigin: '50% 300px', opacity: 1 - voa }}>
+      <Card y={470} k={k} cor={VERM} style={{ padding: '22px 30px', transform: `translateX(${(1 - suave(cl(k / 0.5))) * 700}px) rotate(${(1 - suave(cl(k / 0.5))) * 8}deg)` }}>
+        <Rotulo cor={VERM}>pago · todo mês</Rotulo>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', position: 'relative' }}>
+          <Titulo size={64}>{a.pago}</Titulo>
+          <span style={{ fontFamily: ANTON, fontSize: 70, color: VERM }}>{brl(a.preco)}</span>
+          <div style={{ position: 'absolute', left: -10, top: '50%', height: 9, width: `${risca * 104}%`, background: VERM, boxShadow: `0 0 16px ${VERM}`, transform: 'rotate(-2deg)' }} />
+        </div>
+      </Card>
+    </div> : null}
+    {kT > 0 ? <div style={{ position: 'absolute', inset: 0, perspective: 1400 }}>
+      <div style={{ position: 'absolute', inset: 0, transform: `translateY(${(1 - entraG) * 700 + (yG - 760)}px) rotateX(${(1 - entraG) * 40}deg)`, transformOrigin: '50% 900px', opacity: entraG }}>
+        <Card y={760} k={1} style={{ padding: '26px 30px' }} brilho={1 + 0.8 * Math.max(0, 1 - kT / 0.8)}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <Rotulo>github · grátis</Rotulo>
+            <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: 32, color: '#ffd45c' }}>★ {est} mil</span>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 22, marginTop: 6 }}>
+            <div style={{ width: 96, height: 96, borderRadius: 24, background: a.cor, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: ANTON, fontSize: 58, color: '#111', transform: `scale(${pop(kT - 0.15)}) rotate(${(1 - suave(cl(kT / 0.5))) * -30}deg)` }}>{a.livre[0]}</div>
+            <div><Titulo size={a.livre.length > 12 ? 54 : 70}>{a.livre}</Titulo><div style={{ fontFamily: MONO, fontSize: 24, color: '#8f978d' }}>github.com/{a.repo}</div></div>
+          </div>
+          <div style={{ fontFamily: SANS, fontSize: 36, color: '#ddd', marginTop: 18 }}>{a.diz}</div>
+          <div style={{ display: 'flex', gap: 12, marginTop: 18, flexWrap: 'wrap' }}>
+            {a.tags.map((g, i) => <Selo key={g} k={kT - 0.5 - i * 0.12} cor="#2a2f29" style={{ color: '#cfd6cc' }}>{g}</Selo>)}
+            <Selo k={kT - 0.8}>GRÁTIS · R$ 0</Selo>
+          </div>
+          {/* brilho passando pelo card quando ele chega */}
+          <div style={{ position: 'absolute', inset: 0, borderRadius: 22, overflow: 'hidden', pointerEvents: 'none' }}><div style={{ position: 'absolute', top: -50, bottom: -50, width: 160, left: -200 + 1400 * cl((kT - 0.4) / 0.7), background: 'linear-gradient(90deg, transparent, rgba(255,255,255,.22), transparent)', transform: 'skewX(-18deg)' }} /></div>
+        </Card>
       </div>
-    </Card>
-    {kT > 0 ? <div style={{ position: 'absolute', top: 660, width: '100%', textAlign: 'center', fontSize: 70, color: LIMA, ...entra(kT, 30) }}>↓</div> : null}
-    <Card y={760} k={kT} style={{ padding: '26px 30px' }} brilho={1 + 0.6 * Math.max(0, 1 - kT / 0.6)}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <Rotulo>github · grátis</Rotulo>
-        <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: '#ffd45c' }}>★ {est} mil</span>
-      </div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 22, marginTop: 6 }}>
-        <div style={{ width: 92, height: 92, borderRadius: 22, background: a.cor, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: ANTON, fontSize: 54, color: '#111', transform: `scale(${pop(kT)})` }}>{a.livre[0]}</div>
-        <div><Titulo size={a.livre.length > 12 ? 52 : 66}>{a.livre}</Titulo><div style={{ fontFamily: MONO, fontSize: 24, color: '#8f978d' }}>github.com/{a.repo}</div></div>
-      </div>
-      <div style={{ fontFamily: SANS, fontSize: 34, color: '#ddd', marginTop: 18 }}>{a.diz}</div>
-      <div style={{ display: 'flex', gap: 12, marginTop: 18, flexWrap: 'wrap' }}>
-        {a.tags.map((g, i) => <Selo key={g} k={kT - 0.35 - i * 0.12} cor="#2a2f29" style={{ color: '#cfd6cc' }}>{g}</Selo>)}
-        <Selo k={kT - 0.6}>GRÁTIS · R$ 0</Selo>
-      </div>
-    </Card>
-    {kT > 0.3 && !extra ? <div style={{ position: 'absolute', top: 1330 - 40 * suave(cl((kT - 0.3) / 0.8)), width: '100%', textAlign: 'center', opacity: suave(cl((kT - 0.3) / 0.3)) }}>
-      <div style={{ fontFamily: ANTON, fontSize: 120, color: LIMA, textShadow: `0 0 50px ${LIMA}99`, transform: `scale(${pop(kT - 0.3)})` }}>−{brl(a.preco)}<span style={{ fontSize: 56 }}>/mês</span></div>
+    </div> : null}
+    <Confete k={kT - 0.6} x={540} y={640} />
+    {kT > 0.9 && !extra ? <div style={{ position: 'absolute', top: 1150 - 40 * suave(cl((kT - 0.9) / 0.8)), width: '100%', textAlign: 'center', opacity: suave(cl((kT - 0.9) / 0.25)) }}>
+      <div style={{ fontFamily: ANTON, fontSize: 130, color: LIMA, textShadow: `0 0 50px ${LIMA}99`, transform: `scale(${pop(kT - 0.9)}) rotate(-3deg)` }}>−{brl(a.preco)}<span style={{ fontSize: 60 }}>/mês</span></div>
     </div> : null}
     {extra}
   </>;
 }
 
+// estouro de quadradinhos (pixel) com gravidade
+function Confete({ k, x, y }) {
+  if (k <= 0 || k > 1.4) return null;
+  return <>{Array.from({ length: 26 }, (_, i) => {
+    const ang = (i * 137.5) * Math.PI / 180, vel = 520 + ((i * 53) % 400);
+    const px = x + Math.cos(ang) * vel * k, py = y + Math.sin(ang) * vel * k * 0.8 + 900 * k * k;
+    return <div key={i} style={{ position: 'absolute', left: px, top: py, width: 18, height: 18, background: i % 3 ? LIMA : 'white', opacity: 1 - k / 1.4, transform: `rotate(${k * 400 + i * 20}deg)`, boxShadow: `0 0 10px ${LIMA}` }} />;
+  })}</>;
+}
+
 export const NoveApps = ({ linha }) => {
   const t = useCurrentFrame() / FPS;
   const F = linha.frases, W = quando(linha);
+  const pulso = linha.pulso ? linha.pulso[Math.min(linha.pulso.length - 1, Math.round(t * FPS))] : 0;
   const ini = (i) => (F[i] ? F[i].ini - 0.08 : 1e9);
   const k = (x) => t - x;
   const fimVideo = linha.total + 0.35;
@@ -127,7 +151,7 @@ export const NoveApps = ({ linha }) => {
       const kM = f0 === 2 ? ki : -1;
       return [<>
         <div style={{ position: 'absolute', top: 400, left: 60, width: 960, display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 18 }}>
-          {APPS.map((a, i) => { const kk = kS - 0.4 - i * 0.22; return <div key={a.pago} style={{ padding: '22px 16px', borderRadius: 18, border: `2px solid ${kk > 0 ? VERM : '#222'}`, background: '#120c0d', textAlign: 'center', opacity: kk > 0 ? 1 : 0, transform: `scale(${pop(kk)})` }}>
+          {APPS.map((a, i) => { const kk = kS - 0.4 - i * 0.22; const ee = suave(cl(kk / 0.4)), dx = ((i % 3) - 1) * 600 || 600, dy = (Math.floor(i / 3) - 1) * 500; return <div key={a.pago} style={{ padding: '22px 16px', borderRadius: 18, border: `2px solid ${kk > 0 ? VERM : '#222'}`, background: '#120c0d', textAlign: 'center', opacity: kk > 0 ? 1 : 0, transform: `translate(${(1 - ee) * dx}px, ${(1 - ee) * dy}px) rotate(${(1 - ee) * (i % 2 ? 25 : -25)}deg) scale(${0.6 + 0.4 * ee})`, boxShadow: `0 0 ${20 * Math.max(0, 1 - kk)}px ${VERM}` }}>
             <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 36, color: 'white' }}>{a.pago}</div>
             <div style={{ fontFamily: ANTON, fontSize: 48, color: VERM }}>{brl(a.preco)}</div>
           </div>; })}
@@ -231,24 +255,25 @@ export const NoveApps = ({ linha }) => {
   // a cena 17 (OpenSEO) é a mesma tela do Semrush: sem transição entre elas
   const mesma = cenas[c][0] === 17;
   const saindo = c > 0 && kT < TROCA && !mesma ? cenaDe(c - 1)[0] : null;
+  const whip = c > 5 && c <= 13;
 
   // câmera: igual à do estagiário (push-in por cena, soco de zoom + tremida nos impactos)
   const impactos = sonsNoveApps(linha).filter(([, som]) => ['impacto', 'soco', 'crack'].includes(som)).map(([q]) => q);
   const ultimo = impactos.filter((q) => q <= t).pop();
   const dI = ultimo === undefined ? 9 : t - ultimo;
   const soco = dI < 0.5 ? Math.exp(-dI * 9) : 0;
-  const camera = `translate(${Math.sin(t * 0.7) * 6 + (soco ? Math.sin(t * 90) * 16 * soco : 0)}px, ${soco ? Math.cos(t * 77) * 12 * soco : 0}px) scale(${1.03 + 0.03 * suave(cl(kT / 4)) + 0.07 * soco}) rotate(${soco * Math.sin(t * 60)}deg)`;
+  const camera = `translate(${Math.sin(t * 0.7) * 6 + (soco ? Math.sin(t * 90) * 16 * soco : 0)}px, ${soco ? Math.cos(t * 77) * 12 * soco : 0}px) scale(${1.03 + 0.03 * suave(cl(kT / 4)) + 0.07 * soco + 0.012 * pulso}) rotate(${soco * Math.sin(t * 60)}deg)`;
 
   const fala = F.find((f) => t >= f.ini - 0.03 && t <= f.fim + 0.25);
   return (
     <AbsoluteFill style={{ background: '#050605', overflow: 'hidden' }}>
-      <Fundo t={t} />
+      <Fundo t={t} pulso={pulso} />
       <AbsoluteFill style={{ transform: camera, transformOrigin: '50% 40%' }}>
-        {saindo ? <AbsoluteFill style={{ opacity: 1 - e, transform: `scale(${1 - 0.08 * e})`, filter: `blur(${10 * e}px)` }}>{saindo}</AbsoluteFill> : null}
-        {t >= fimVideo ? null : <AbsoluteFill style={saindo ? { opacity: e, transform: `scale(${1.06 - 0.06 * e})` } : undefined}>{conteudo}</AbsoluteFill>}
+        {saindo ? <AbsoluteFill style={whip ? { transform: `translateX(${-1080 * e}px)`, filter: `blur(${18 * Math.sin(e * Math.PI)}px)` } : { opacity: 1 - e, transform: `scale(${1 - 0.08 * e})`, filter: `blur(${10 * e}px)` }}>{saindo}</AbsoluteFill> : null}
+        {t >= fimVideo ? null : <AbsoluteFill style={saindo ? (whip ? { transform: `translateX(${1080 * (1 - e)}px)`, filter: `blur(${18 * Math.sin(e * Math.PI)}px)` } : { opacity: e, transform: `scale(${1.06 - 0.06 * e})` }) : undefined}>{conteudo}</AbsoluteFill>}
       </AbsoluteFill>
       {soco > 0 ? <AbsoluteFill style={{ background: 'white', opacity: soco * 0.5, mixBlendMode: 'overlay' }} /> : null}
-      {t < fimVideo && cenas[c][0] < 18 ? <Placar t={t} trocas={trocas} k={k(W(1, 'somei'))} /> : null}
+      {t < fimVideo && cenas[c][0] < 18 ? <Placar t={t} trocas={trocas} k={k(W(1, 'somei'))} pulso={pulso} /> : null}
       {manchete && t < fimVideo ? <Manchete texto={manchete[0]} k={manchete[1]} cor={manchete[2]} /> : null}
       {t < fimVideo ? <Legenda frase={fala} t={t} /> : null}
       {t >= fimVideo ? <Final k={k(fimVideo)} /> : null}

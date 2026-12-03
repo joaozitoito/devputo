@@ -1,6 +1,6 @@
 # Linha do tempo de uma narração em tomada única: onde começa cada frase e cada palavra.
-# As frases vêm do roteiro; os limites entre frases grudam na pausa mais próxima do áudio,
-# e as palavras se espalham pelo tempo com voz (sem as pausas). Sem precisar de transcrição.
+# As frases vêm do roteiro; cada fim de frase (e cada vírgula/interrogação) cai numa pausa real do áudio,
+# escolhida por programação dinâmica pelo nº de sílabas. Palavras se espalham pelo tempo com voz. Sem transcrição.
 # uso: python linha-do-tempo.py narracao.mp3 frases.json saida.json
 import json, re, subprocess, sys
 
@@ -19,47 +19,84 @@ def pausas_e_voz(arq):
     return dur, pausas, voz
 
 
+def silabas(w):
+    return max(1, len(re.findall(r'[aeiouáéíóúâêôãõàyü]+', w.lower())))
+
+
+def voz_entre(voz, a, b):
+    return sum(max(0.0, min(b, y) - max(a, x)) for x, y in voz)
+
+
+def alinha(pesos, a, b, pausas, voz):
+    """Escolhe, entre as pausas dentro de (a, b), as len(pesos)-1 que melhor separam as unidades
+    (tempo de voz de cada unidade ~ proporcional ao peso). Devolve as bordas [a, ..., b].
+    Voz sintética sempre pausa no ponto final/vírgula, então a borda cai num silêncio de verdade."""
+    n = len(pesos)
+    if n == 1: return [a, b], []
+    cand = [(x, y) for x, y in pausas if x > a + 0.05 and y < b - 0.05]
+    if len(cand) < n - 1: return None
+    taxa = voz_entre(voz, a, b) / sum(pesos)
+    def custo(i, ini, fim, pausa):
+        e = taxa * pesos[i]; v = voz_entre(voz, ini, fim)
+        c = ((v - e) / (e + 0.4)) ** 2
+        if pausa is not None: c += 0.4 * max(0.0, 0.3 - (pausa[1] - pausa[0]))  # pausa curta = provável vírgula
+        return c
+    INF = float('inf')
+    # dp[i][j] = menor custo com a unidade i terminando na pausa j
+    dp = [[INF] * len(cand) for _ in range(n - 1)]; de = [[-1] * len(cand) for _ in range(n - 1)]
+    for j, p in enumerate(cand): dp[0][j] = custo(0, a, p[0], p)
+    for i in range(1, n - 1):
+        for j, p in enumerate(cand):
+            for q in range(j):
+                if dp[i - 1][q] == INF: continue
+                c = dp[i - 1][q] + custo(i, cand[q][1], p[0], p)
+                if c < dp[i][j]: dp[i][j], de[i][j] = c, q
+    melhor, jf = INF, -1
+    for j, p in enumerate(cand):
+        if dp[n - 2][j] < INF:
+            c = dp[n - 2][j] + custo(n - 1, p[1], b, None)
+            if c < melhor: melhor, jf = c, j
+    if jf < 0: return None
+    esc, i, j = [], n - 2, jf
+    while i >= 0: esc.append(cand[j]); j = de[i][j]; i -= 1
+    esc.reverse()
+    return [a] + [y for x, y in esc] + [b], [x for x, y in esc]
+
+
 def linha(arq, frases):
     dur, pausas, voz = pausas_e_voz(arq)
-    total_voz = sum(b - a for a, b in voz)
-
-    def real(x):  # segundos de voz acumulada -> tempo real
-        for a, b in voz:
-            if x <= b - a: return a + x
-            x -= b - a
-        return voz[-1][1]
-
-    pesos = [[len(re.sub(r'\W', '', w)) + 2 for w in f.split()] for f in frases]
-    tot = sum(map(sum, pesos))
-    # 1) estimativa proporcional de onde cada frase começa (em tempo de voz)
-    bordas, acc = [], 0.0
-    for p in pesos:
-        bordas.append(acc); acc += total_voz * sum(p) / tot
-    bordas.append(total_voz)
-    # 2) cada borda interna gruda no fim da pausa mais próxima (até 0,9 s de distância)
-    reais = [voz[0][0]] + [real(b) for b in bordas[1:-1]] + [voz[-1][1]]
-    usadas = set()
-    for i in range(1, len(reais) - 1):
-        perto = sorted((abs(b - reais[i]), j) for j, (a, b) in enumerate(pausas) if j not in usadas and b > reais[i - 1])
-        if perto and perto[0][0] < 0.9:
-            usadas.add(perto[0][1]); reais[i] = pausas[perto[0][1]][1]
-    # 3) palavras proporcionais dentro de cada frase, pulando pausas internas
+    pesos = [[silabas(w) + 0.3 for w in f.split()] for f in frases]
+    r = alinha([sum(p) for p in pesos], voz[0][0], voz[-1][1], pausas, voz)
+    assert r, 'pausas de menos no áudio pra separar as frases'
+    inis, fins = r[0], r[1] + [voz[-1][1]]
     saida = []
     for i, f in enumerate(frases):
-        a, b = reais[i], reais[i + 1]
-        trechos = [(max(a, x), min(b, y)) for x, y in voz if y > a and x < b]
-        vt = sum(y - x for x, y in trechos) or (b - a)
-        def r(x):
-            for p, q in trechos:
-                if x <= q - p: return p + x
-                x -= q - p
-            return b
-        ws, pw, t, pal = f.split(), pesos[i], 0.0, []
-        for w, p in zip(ws, pw):
-            d = vt * p / sum(pw)
-            pal.append({'w': w, 'ini': round(r(t), 3), 'fim': round(r(t + d - 1e-6), 3)}); t += d
-        fim_fala = trechos[-1][1] if trechos else b
-        saida.append({'texto': f, 'ini': pal[0]['ini'], 'fim': round(fim_fala, 3), 'palavras': pal})
+        a, b = inis[i], fins[i]
+        ws, pw = f.split(), pesos[i]
+        # pedaços entre pontuação (vírgula, ?, :) também grudam nas pausas internas, se houver
+        grupos, g = [], []
+        for k, w in enumerate(ws):
+            g.append(k)
+            if re.search(r'[,?:;!.]$', w) and k < len(ws) - 1: grupos.append(g); g = []
+        grupos.append(g)
+        rg = alinha([sum(pw[k] for k in g) for g in grupos], a, b, pausas, voz)
+        if rg: gi, gf = rg[0], rg[1] + [b]
+        else: grupos, gi, gf = [list(range(len(ws)))], [a], [b]  # menos pausas que pontuação: proporcional
+        pal = []
+        for gk, g in enumerate(grupos):
+            ga, gb = gi[gk], gf[gk]
+            trechos = [(max(ga, x), min(gb, y)) for x, y in voz if y > ga and x < gb]
+            vt = sum(y - x for x, y in trechos) or (gb - ga)
+            def real(x):
+                for p, q in trechos:
+                    if x <= q - p: return p + x
+                    x -= q - p
+                return gb
+            t, tot = 0.0, sum(pw[k] for k in g)
+            for k in g:
+                d = vt * pw[k] / tot
+                pal.append({'w': ws[k], 'ini': round(real(t), 3), 'fim': round(real(t + d - 1e-6), 3)}); t += d
+        saida.append({'texto': f, 'ini': pal[0]['ini'], 'fim': round(b, 3), 'palavras': pal})
     return {'total': round(dur, 3), 'frases': saida}
 
 

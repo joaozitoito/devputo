@@ -21,11 +21,13 @@ export const pop = (k, d = 0.45) => {
 // entrada padrão (0,6 s): sobe 24 px e aparece, sem quique
 export const entra = (k, dy = 24) => ({ opacity: suave(cl(k / 0.4)), transform: `translateY(${(1 - suave(cl(k / 0.6))) * dy}px) scale(${0.97 + 0.03 * suave(cl(k / 0.6))})` });
 
-export function Fundo({ t }) {
+// pulso: 0..1 vindo do kick da trilha (linha.pulso), faz a grade e o brilho baterem junto com a música
+export function Fundo({ t, pulso = 0 }) {
   return (
     <div style={{ position: 'absolute', inset: 0, background: '#050605', overflow: 'hidden' }}>
-      <div style={{ position: 'absolute', inset: -60, backgroundImage: `linear-gradient(rgba(196,242,74,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(196,242,74,.055) 1px, transparent 1px)`, backgroundSize: '60px 60px', transform: `translateY(${(t * 8) % 60}px)` }} />
-      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 38%, rgba(196,242,74,.10), transparent 55%), radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(0,0,0,.85))' }} />
+      <div style={{ position: 'absolute', inset: -60, backgroundImage: `linear-gradient(rgba(196,242,74,${0.05 + 0.1 * pulso}) 1px, transparent 1px), linear-gradient(90deg, rgba(196,242,74,${0.05 + 0.1 * pulso}) 1px, transparent 1px)`, backgroundSize: '60px 60px', transform: `translateY(${(t * 26) % 60}px) scale(${1 + 0.02 * pulso})` }} />
+      {[0, 1].map((i) => <div key={i} style={{ position: 'absolute', top: -400, left: ((t * 160 + i * 700) % 1900) - 500, width: 220, height: 2800, background: 'linear-gradient(90deg, transparent, rgba(196,242,74,.07), transparent)', transform: 'rotate(18deg)' }} />)}
+      <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(ellipse at 50% 38%, rgba(196,242,74,${0.09 + 0.16 * pulso}), transparent 58%), radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(0,0,0,.85))` }} />
       <svg style={{ position: 'absolute', inset: 0, opacity: 0.07, mixBlendMode: 'screen' }} width="1080" height="1920"><filter id="grao"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={Math.floor(t * 24)} /></filter><rect width="100%" height="100%" filter="url(#grao)" /></svg>
     </div>
   );
